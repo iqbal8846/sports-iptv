@@ -1,13 +1,13 @@
 {
-  "updated_at_bdt": "2026-11-28 06:39:14 PM (BDT / UTC+6)",
-  "updated_at_utc": "2026-11-28T12:39:14.134196+00:00",
-  "sources_scanned": 17,
-  "total_sports_candidates": 964,
+  "updated_at_bdt": "2026-11-29 02:42:51 AM (BDT / UTC+6)",
+  "updated_at_utc": "2026-11-28T20:42:51.021359+00:00",
+  "sources_scanned": 16,
+  "total_sports_candidates": 905,
   "working_counts": {
-    "sports_all": 752,
-    "football": 357,
-    "cricket": 327,
-    "bdix": 259
+    "sports_all": 708,
+    "football": 359,
+    "cricket": 328,
+    "bdix": 261
   },
   "files": {
     "sports_all": "sports_all.m3u",
@@ -18,241 +18,241 @@
     {
       "name": "Willow Sports",
       "category": "Cricket",
-      "latency_ms": 11,
-      "source": "Auto:iqbal8846/sports-iptv"
-    },
-    {
-      "name": "Willow Sports",
-      "category": "Cricket",
-      "latency_ms": 23,
-      "source": "Auto:iqbal8846/sports-iptv"
-    },
-    {
-      "name": "Willow Sports",
-      "category": "Cricket",
-      "latency_ms": 25,
+      "latency_ms": 116,
       "source": "Auto:iqbal8846/sports-iptv"
     },
     {
       "name": "Willow Sports (1080p)",
       "category": "Cricket",
-      "latency_ms": 33,
+      "latency_ms": 148,
       "source": "IPTV-Org Sports (Global)"
+    },
+    {
+      "name": "Willow Sports",
+      "category": "Cricket",
+      "latency_ms": 151,
+      "source": "Auto:iqbal8846/sports-iptv"
+    },
+    {
+      "name": "Willow Sports",
+      "category": "Cricket",
+      "latency_ms": 167,
+      "source": "Auto:iqbal8846/sports-iptv"
+    },
+    {
+      "name": "Willow Sports",
+      "category": "Cricket",
+      "latency_ms": 193,
+      "source": "Auto:iqbal8846/sports-iptv"
     },
     {
       "name": "Cricket Gold (1080p)",
       "category": "Cricket",
-      "latency_ms": 57,
+      "latency_ms": 195,
       "source": "IPTV-Org Sports (Global)"
     },
     {
       "name": "Willow Sports",
       "category": "Cricket",
-      "latency_ms": 80,
-      "source": "Auto:iqbal8846/sports-iptv"
-    },
-    {
-      "name": "Cricket Gold",
-      "category": "Cricket",
-      "latency_ms": 96,
-      "source": "Auto:iqbal8846/sports-iptv"
-    },
-    {
-      "name": "Willow Sports",
-      "category": "Cricket",
-      "latency_ms": 105,
-      "source": "Auto:iqbal8846/sports-iptv"
-    },
-    {
-      "name": "Willow Sports",
-      "category": "Cricket",
-      "latency_ms": 111,
-      "source": "Auto:iqbal8846/sports-iptv"
-    },
-    {
-      "name": "Cricket Gold",
-      "category": "Cricket",
-      "latency_ms": 146,
-      "source": "Auto:iqbal8846/sports-iptv"
-    },
-    {
-      "name": "Willow Sports",
-      "category": "Cricket",
-      "latency_ms": 168,
-      "source": "Auto:iqbal8846/sports-iptv"
-    },
-    {
-      "name": "Willow Sports",
-      "category": "Cricket",
-      "latency_ms": 221,
+      "latency_ms": 202,
       "source": "Auto:iqbal8846/sports-iptv"
     },
     {
       "name": "GAZI TV HD",
       "category": "Cricket",
-      "latency_ms": 272,
+      "latency_ms": 256,
+      "source": "Auto:iqbal8846/sports-iptv"
+    },
+    {
+      "name": "Willow Sports",
+      "category": "Cricket",
+      "latency_ms": 303,
+      "source": "Auto:iqbal8846/sports-iptv"
+    },
+    {
+      "name": "Willow Sports",
+      "category": "Cricket",
+      "latency_ms": 321,
+      "source": "Auto:iqbal8846/sports-iptv"
+    },
+    {
+      "name": "Cricket Gold",
+      "category": "Cricket",
+      "latency_ms": 461,
+      "source": "Auto:iqbal8846/sports-iptv"
+    },
+    {
+      "name": "Cricket Gold",
+      "category": "Cricket",
+      "latency_ms": 489,
+      "source": "Auto:iqbal8846/sports-iptv"
+    },
+    {
+      "name": "Willow Sports",
+      "category": "Cricket",
+      "latency_ms": 705,
       "source": "Auto:iqbal8846/sports-iptv"
     },
     {
       "name": "PTV Sports",
       "category": "Cricket",
-      "latency_ms": 471,
+      "latency_ms": 906,
       "source": "Auto:iqbal8846/sports-iptv"
     },
     {
       "name": "Willow 2",
       "category": "Cricket",
-      "latency_ms": 561,
+      "latency_ms": 949,
+      "source": "Auto:iqbal8846/sports-iptv"
+    },
+    {
+      "name": "Cricket Gold",
+      "category": "Cricket",
+      "latency_ms": 974,
       "source": "Auto:iqbal8846/sports-iptv"
     },
     {
       "name": "PTV Sports",
       "category": "Cricket",
-      "latency_ms": 997,
-      "source": "Auto:time2shine/Rokon-IPTV"
+      "latency_ms": 1006,
+      "source": "Auto:iqbal8846/sports-iptv"
     },
     {
       "name": "A Sports",
       "category": "Cricket",
-      "latency_ms": 1240,
-      "source": "Auto:time2shine/Rokon-IPTV"
+      "latency_ms": 1555,
+      "source": "Auto:iqbal8846/sports-iptv"
     },
     {
-      "name": "Cricket Gold",
-      "category": "Cricket",
-      "latency_ms": 1325,
+      "name": "CCTV-Storm Football (1080p)",
+      "category": "Football",
+      "latency_ms": 130,
+      "source": "IPTV-Org Sports (Global)"
+    },
+    {
+      "name": "Strongman Champions League",
+      "category": "Football",
+      "latency_ms": 145,
       "source": "Auto:iqbal8846/sports-iptv"
     },
     {
       "name": "Strongman Champions League",
       "category": "Football",
-      "latency_ms": 16,
+      "latency_ms": 149,
       "source": "Auto:iqbal8846/sports-iptv"
     },
     {
       "name": "Strongman Champions League",
       "category": "Football",
-      "latency_ms": 16,
+      "latency_ms": 161,
       "source": "Auto:iqbal8846/sports-iptv"
     },
     {
       "name": "Strongman Champions League",
       "category": "Football",
-      "latency_ms": 16,
-      "source": "Auto:iqbal8846/sports-iptv"
-    },
-    {
-      "name": "Strongman Champions League (720p)",
-      "category": "Football",
-      "latency_ms": 17,
-      "source": "Free-TV Curated IPTV"
-    },
-    {
-      "name": "Strongman Champions League",
-      "category": "Football",
-      "latency_ms": 18,
+      "latency_ms": 165,
       "source": "Auto:iqbal8846/sports-iptv"
     },
     {
       "name": "Strongman Champions League (1080p)",
       "category": "Football",
-      "latency_ms": 20,
+      "latency_ms": 170,
       "source": "IPTV-Org Sports (Global)"
     },
     {
-      "name": "Strongman Champions League",
+      "name": "Strongman Champions League (720p)",
       "category": "Football",
-      "latency_ms": 24,
-      "source": "Auto:iqbal8846/sports-iptv"
-    },
-    {
-      "name": "Strongman Champions League",
-      "category": "Football",
-      "latency_ms": 27,
-      "source": "Auto:iqbal8846/sports-iptv"
-    },
-    {
-      "name": "FIFA+ Women (720p)",
-      "category": "Football",
-      "latency_ms": 36,
-      "source": "IPTV-Org Sports (Global)"
-    },
-    {
-      "name": "FIFA+ Italy (720p)",
-      "category": "Football",
-      "latency_ms": 39,
-      "source": "IPTV-Org Sports (Global)"
-    },
-    {
-      "name": "FIFA+",
-      "category": "Football",
-      "latency_ms": 43,
-      "source": "Auto:iqbal8846/sports-iptv"
-    },
-    {
-      "name": "FIFA+ (1080p)",
-      "category": "Football",
-      "latency_ms": 45,
-      "source": "IPTV-Org Sports (Global)"
-    },
-    {
-      "name": "TOP Barca (1080p)",
-      "category": "Football",
-      "latency_ms": 88,
+      "latency_ms": 191,
       "source": "Free-TV Curated IPTV"
     },
     {
-      "name": "MUTV (720p)",
+      "name": "FIFA+",
       "category": "Football",
-      "latency_ms": 90,
-      "source": "IPTV-Org Sports (Global)"
-    },
-    {
-      "name": "UEFA Champions League",
-      "category": "Football",
-      "latency_ms": 91,
+      "latency_ms": 213,
       "source": "Auto:iqbal8846/sports-iptv"
     },
     {
       "name": "FIFA+",
       "category": "Football",
-      "latency_ms": 102,
+      "latency_ms": 215,
       "source": "Auto:iqbal8846/sports-iptv"
     },
     {
-      "name": "CBS Sports Golazo Network",
+      "name": "Golazo Network (720p)",
       "category": "Football",
-      "latency_ms": 110,
+      "latency_ms": 221,
+      "source": "IPTV-Org Sports (Global)"
+    },
+    {
+      "name": "Win+ Futbol (1080p)",
+      "category": "Football",
+      "latency_ms": 221,
+      "source": "IPTV-Org Sports (Global)"
+    },
+    {
+      "name": "Strongman Champions League",
+      "category": "Football",
+      "latency_ms": 238,
       "source": "Auto:iqbal8846/sports-iptv"
     },
     {
       "name": "FIFA+ Portuguese (720p)",
       "category": "Football",
-      "latency_ms": 119,
+      "latency_ms": 249,
       "source": "IPTV-Org Sports (Global)"
     },
     {
-      "name": "FIFA+ French (720p)",
+      "name": "FIFA+ United States (720p)",
       "category": "Football",
-      "latency_ms": 127,
+      "latency_ms": 260,
       "source": "IPTV-Org Sports (Global)"
     },
     {
-      "name": "FIFA+ Spain (720p)",
+      "name": "Real Madrid TV (1080p)",
       "category": "Football",
-      "latency_ms": 136,
+      "latency_ms": 267,
+      "source": "IPTV-Org Sports (Global)"
+    },
+    {
+      "name": "UEFA Champions League",
+      "category": "Football",
+      "latency_ms": 273,
+      "source": "Auto:iqbal8846/sports-iptv"
+    },
+    {
+      "name": "Strongman Champions League",
+      "category": "Football",
+      "latency_ms": 285,
+      "source": "Auto:iqbal8846/sports-iptv"
+    },
+    {
+      "name": "Real Madrid TV English",
+      "category": "Football",
+      "latency_ms": 304,
+      "source": "IPTV-Org Sports (Global)"
+    },
+    {
+      "name": "FIFA+ Women (720p)",
+      "category": "Football",
+      "latency_ms": 314,
+      "source": "IPTV-Org Sports (Global)"
+    },
+    {
+      "name": "FIFA+ German (720p)",
+      "category": "Football",
+      "latency_ms": 317,
       "source": "IPTV-Org Sports (Global)"
     },
     {
       "name": "FIFA+",
       "category": "Football",
-      "latency_ms": 138,
+      "latency_ms": 324,
       "source": "Auto:iqbal8846/sports-iptv"
     },
     {
-      "name": "FIFA+ German (720p)",
+      "name": "MUTV (720p)",
       "category": "Football",
-      "latency_ms": 138,
+      "latency_ms": 325,
       "source": "IPTV-Org Sports (Global)"
     }
   ]

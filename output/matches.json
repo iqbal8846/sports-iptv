@@ -1,674 +1,5 @@
 [
   {
-    "id": "crick_1525664_20261201",
-    "category": "Cricket",
-    "event_name": "Bangladesh tour of South Africa 2026/27",
-    "league_priority": 11,
-    "team1": "South Africa",
-    "team2": "Bangladesh",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/3.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/25.png",
-    "date": "2026-12-01",
-    "time": "02:00 PM",
-    "start_timestamp_ms": 1796112000000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "179/2 | South Africa require 67 runs",
-    "meta_keywords": "LIVE",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "T Sports (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/TnMn5kZz8/index.m3u8"
-      },
-      {
-        "title": "T Sports HD (11) (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "https://ay-obiram.emonsa4.workers.dev/t-sports-hd.m3u8"
-      },
-      {
-        "title": "Gazi TV (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/Ravc7gPCZpxk/index.m3u8?e=1784102565&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=36497099fc726a799b13d41016259efc"
-      },
-      {
-        "title": "Willow Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
-      },
-      {
-        "title": "Willow Sports 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/24.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "crick_1554273_20261201",
-    "category": "Cricket",
-    "event_name": "England Women Under-19s tour of India 2026/27",
-    "league_priority": 11,
-    "team1": "India Women Under-19s",
-    "team2": "England Women Under-19s",
-    "logo1": "",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/1336151.png",
-    "date": "2026-12-01",
-    "time": "06:30 PM",
-    "start_timestamp_ms": 1796128200000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "173/4 | IND-WMN U19 won toss & batted",
-    "meta_keywords": "LIVE",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Star Sports 1 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://103.114.11.37:8081/Star-sports-1/index.m3u8?token=scn"
-      },
-      {
-        "title": "Star Sports 1 Hindi (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/index.m3u8"
-      },
-      {
-        "title": "DD Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8"
-      },
-      {
-        "title": "DD Sports HD",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://cdn.pishow.tv/ott/live/1161/master.m3u8"
-      },
-      {
-        "title": "Willow Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "crick_1543984_20261201",
-    "category": "Cricket",
-    "event_name": "Women's Big Bash League",
-    "league_priority": 14,
-    "team1": "Melbourne Renegades Women",
-    "team2": "Brisbane Heat Women",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/896407.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/896397.png",
-    "date": "2026-12-01",
-    "time": "02:10 PM",
-    "start_timestamp_ms": 1796112600000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "133/7 | Match tied (Heat won the Super Over)",
-    "meta_keywords": "LIVE",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Star Sports 1 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://103.114.11.37:8081/Star-sports-1/index.m3u8?token=scn"
-      },
-      {
-        "title": "Star Sports 1 Hindi (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/index.m3u8"
-      },
-      {
-        "title": "Star Sports 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
-      },
-      {
-        "title": "Star Sports 2 Telugu (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://real-vk.proxy.nellaiiptv.com/SDMEDIA/index.m3u8"
-      },
-      {
-        "title": "Willow Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "crick_1557456_20261201",
-    "category": "Cricket",
-    "event_name": "International League T20",
-    "league_priority": 15,
-    "team1": "Sharjah Warriorz",
-    "team2": "Gulf Giants",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/1133698.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/1346030.png",
-    "date": "2026-12-01",
-    "time": "08:30 PM",
-    "start_timestamp_ms": 1796135400000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Sharjah Cricket Stadium",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Star Sports 1 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://103.114.11.37:8081/Star-sports-1/index.m3u8?token=scn"
-      },
-      {
-        "title": "Star Sports 1 Hindi (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/index.m3u8"
-      },
-      {
-        "title": "T Sports (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/TnMn5kZz8/index.m3u8"
-      },
-      {
-        "title": "T Sports HD (11) (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "https://ay-obiram.emonsa4.workers.dev/t-sports-hd.m3u8"
-      },
-      {
-        "title": "Willow Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401879221_20261202",
-    "category": "Football",
-    "event_name": "English Premier League",
-    "league_priority": 1,
-    "team1": "Coventry City",
-    "team2": "Ipswich Town",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
-    "date": "2026-12-02",
-    "time": "02:00 AM",
-    "start_timestamp_ms": 1796155200000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Coventry Building Society Arena",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [
-      "USA Net",
-      "Universo"
-    ],
-    "stream_ads": [
-      {
-        "title": "Star Sports Select 1 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/7.m3u8"
-      },
-      {
-        "title": "Star Sports Select 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/8.m3u8"
-      },
-      {
-        "title": "TNT Sports 1 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
-      },
-      {
-        "title": "beIN Sports 1 France",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
-      },
-      {
-        "title": "Bein Sports 1 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401880712_20261202",
-    "category": "Football",
-    "event_name": "English League One",
-    "league_priority": 5,
-    "team1": "Leyton Orient",
-    "team2": "Peterborough United",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/309.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/342.png",
-    "date": "2026-12-02",
-    "time": "01:00 AM",
-    "start_timestamp_ms": 1796151600000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Gaughan Group Stadium",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "CBS Sports Golazo Network",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
-      },
-      {
-        "title": "beIN SPORTS 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401880718_20261202",
-    "category": "Football",
-    "event_name": "English League One",
-    "league_priority": 5,
-    "team1": "Barnsley",
-    "team2": "Wycombe Wanderers",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/397.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/344.png",
-    "date": "2026-12-02",
-    "time": "01:45 AM",
-    "start_timestamp_ms": 1796154300000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Oakwell",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "CBS Sports Golazo Network",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
-      },
-      {
-        "title": "beIN SPORTS 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401880717_20261202",
-    "category": "Football",
-    "event_name": "English League One",
-    "league_priority": 5,
-    "team1": "Blackpool",
-    "team2": "Luton Town",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/346.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/301.png",
-    "date": "2026-12-02",
-    "time": "01:45 AM",
-    "start_timestamp_ms": 1796154300000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Bloomfield Road",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "CBS Sports Golazo Network",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
-      },
-      {
-        "title": "beIN SPORTS 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401880716_20261202",
-    "category": "Football",
-    "event_name": "English League One",
-    "league_priority": 5,
-    "team1": "Bradford City",
-    "team2": "Milton Keynes Dons",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/387.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/390.png",
-    "date": "2026-12-02",
-    "time": "01:45 AM",
-    "start_timestamp_ms": 1796154300000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Valley Parade",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "CBS Sports Golazo Network",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
-      },
-      {
-        "title": "beIN SPORTS 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401880715_20261202",
-    "category": "Football",
-    "event_name": "English League One",
-    "league_priority": 5,
-    "team1": "Burton Albion",
-    "team2": "Wigan Athletic",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/2567.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/350.png",
-    "date": "2026-12-02",
-    "time": "01:45 AM",
-    "start_timestamp_ms": 1796154300000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Pirelli Stadium",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "CBS Sports Golazo Network",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
-      },
-      {
-        "title": "beIN SPORTS 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401880714_20261202",
-    "category": "Football",
-    "event_name": "English League One",
-    "league_priority": 5,
-    "team1": "Cambridge United",
-    "team2": "Leicester City",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/351.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/375.png",
-    "date": "2026-12-02",
-    "time": "01:45 AM",
-    "start_timestamp_ms": 1796154300000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Cledara Abbey Stadium",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "CBS Sports Golazo Network",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
-      },
-      {
-        "title": "beIN SPORTS 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401880713_20261202",
-    "category": "Football",
-    "event_name": "English League One",
-    "league_priority": 5,
-    "team1": "Huddersfield Town",
-    "team2": "Stevenage",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/335.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/285.png",
-    "date": "2026-12-02",
-    "time": "01:45 AM",
-    "start_timestamp_ms": 1796154300000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "John Smith's Stadium",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "CBS Sports Golazo Network",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
-      },
-      {
-        "title": "beIN SPORTS 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401880711_20261202",
-    "category": "Football",
-    "event_name": "English League One",
-    "league_priority": 5,
-    "team1": "Mansfield Town",
-    "team2": "Stockport County",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/304.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/400.png",
-    "date": "2026-12-02",
-    "time": "01:45 AM",
-    "start_timestamp_ms": 1796154300000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "One Call Stadium",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "CBS Sports Golazo Network",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
-      },
-      {
-        "title": "beIN SPORTS 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401880710_20261202",
-    "category": "Football",
-    "event_name": "English League One",
-    "league_priority": 5,
-    "team1": "Notts County",
-    "team2": "AFC Wimbledon",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/340.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/3802.png",
-    "date": "2026-12-02",
-    "time": "01:45 AM",
-    "start_timestamp_ms": 1796154300000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Meadow Lane",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "CBS Sports Golazo Network",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
-      },
-      {
-        "title": "beIN SPORTS 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401880709_20261202",
-    "category": "Football",
-    "event_name": "English League One",
-    "league_priority": 5,
-    "team1": "Oxford United",
-    "team2": "Sheffield Wednesday",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/311.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/399.png",
-    "date": "2026-12-02",
-    "time": "01:45 AM",
-    "start_timestamp_ms": 1796154300000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "The Kassam Stadium",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "CBS Sports Golazo Network",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
-      },
-      {
-        "title": "beIN SPORTS 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401880708_20261202",
-    "category": "Football",
-    "event_name": "English League One",
-    "league_priority": 5,
-    "team1": "Plymouth Argyle",
-    "team2": "Bromley",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/307.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/3129.png",
-    "date": "2026-12-02",
-    "time": "01:45 AM",
-    "start_timestamp_ms": 1796154300000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Home Park",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "CBS Sports Golazo Network",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
-      },
-      {
-        "title": "beIN SPORTS 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401880707_20261202",
-    "category": "Football",
-    "event_name": "English League One",
-    "league_priority": 5,
-    "team1": "Reading",
-    "team2": "Doncaster Rovers",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/338.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/279.png",
-    "date": "2026-12-02",
-    "time": "02:00 AM",
-    "start_timestamp_ms": 1796155200000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Madejski Stadium",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "CBS Sports Golazo Network",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
-      },
-      {
-        "title": "beIN SPORTS 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "crick_1528710_20261202",
-    "category": "Cricket",
-    "event_name": "England tour of Australia 2026/27",
-    "league_priority": 11,
-    "team1": "Australia",
-    "team2": "England",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/2.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/1.png",
-    "date": "2026-12-02",
-    "time": "02:15 PM",
-    "start_timestamp_ms": 1796199300000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Manuka Oval, Canberra",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Star Sports 1 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://103.114.11.37:8081/Star-sports-1/index.m3u8?token=scn"
-      },
-      {
-        "title": "Star Sports 1 Hindi (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/index.m3u8"
-      },
-      {
-        "title": "Willow Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
-      },
-      {
-        "title": "Willow Sports 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/24.m3u8"
-      },
-      {
-        "title": "TNT Sports 1 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
-      }
-    ]
-  },
-  {
     "id": "crick_1557457_20261202",
     "category": "Cricket",
     "event_name": "International League T20",
@@ -681,8 +12,8 @@
     "time": "04:00 PM",
     "start_timestamp_ms": 1796205600000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Zayed Cricket Stadium, Abu Dhabi",
-    "meta_keywords": "UPCOMING",
+    "description": "138/8 | KnightRiders require 123 runs",
+    "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
       {
@@ -767,510 +98,6 @@
     ]
   },
   {
-    "id": "foot_401936411_20261202",
-    "category": "Football",
-    "event_name": "Spanish Copa del Rey",
-    "league_priority": 17,
-    "team1": "Antequera CF",
-    "team2": "Levante",
-    "logo1": "",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
-    "date": "2026-12-02",
-    "time": "12:00 AM",
-    "start_timestamp_ms": 1796148000000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Estadio El Maulí",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [
-      "ESPN+"
-    ],
-    "stream_ads": [
-      {
-        "title": "ESPN (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
-      },
-      {
-        "title": "ESPN 2 (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
-      },
-      {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "Premier Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "beIN Sports 1 France",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401936401_20261202",
-    "category": "Football",
-    "event_name": "Spanish Copa del Rey",
-    "league_priority": 17,
-    "team1": "Reus FC Reddis",
-    "team2": "Racing Santander",
-    "logo1": "",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
-    "date": "2026-12-02",
-    "time": "12:00 AM",
-    "start_timestamp_ms": 1796148000000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Camp Nou Municipal",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [
-      "ESPN+"
-    ],
-    "stream_ads": [
-      {
-        "title": "ESPN (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
-      },
-      {
-        "title": "ESPN 2 (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
-      },
-      {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "Premier Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "beIN Sports 1 France",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401936417_20261202",
-    "category": "Football",
-    "event_name": "Spanish Copa del Rey",
-    "league_priority": 17,
-    "team1": "Huesca",
-    "team2": "Girona",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/5413.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/9812.png",
-    "date": "2026-12-02",
-    "time": "12:30 AM",
-    "start_timestamp_ms": 1796149800000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Estadio El Alcoraz",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "ESPN (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
-      },
-      {
-        "title": "ESPN 2 (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
-      },
-      {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "Premier Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "beIN Sports 1 France",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401936424_20261202",
-    "category": "Football",
-    "event_name": "Spanish Copa del Rey",
-    "league_priority": 17,
-    "team1": "Albacete",
-    "team2": "Las Palmas",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/2737.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/98.png",
-    "date": "2026-12-02",
-    "time": "01:00 AM",
-    "start_timestamp_ms": 1796151600000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Carlos Belmonte",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "ESPN (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
-      },
-      {
-        "title": "ESPN 2 (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
-      },
-      {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "Premier Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "beIN Sports 1 France",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401936422_20261202",
-    "category": "Football",
-    "event_name": "Spanish Copa del Rey",
-    "league_priority": 17,
-    "team1": "Ponferradina",
-    "team2": "FC Andorra",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/5463.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/20179.png",
-    "date": "2026-12-02",
-    "time": "01:00 AM",
-    "start_timestamp_ms": 1796151600000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "El Toralín",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "ESPN (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
-      },
-      {
-        "title": "ESPN 2 (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
-      },
-      {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "Premier Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "beIN Sports 1 France",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401936406_20261202",
-    "category": "Football",
-    "event_name": "Spanish Copa del Rey",
-    "league_priority": 17,
-    "team1": "CD Extremadura",
-    "team2": "Real Betis",
-    "logo1": "",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-    "date": "2026-12-02",
-    "time": "02:00 AM",
-    "start_timestamp_ms": 1796155200000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Francisco de la Hera",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [
-      "ESPN+"
-    ],
-    "stream_ads": [
-      {
-        "title": "ESPN (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
-      },
-      {
-        "title": "ESPN 2 (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
-      },
-      {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "Premier Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "beIN Sports 1 France",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401936400_20261202",
-    "category": "Football",
-    "event_name": "Spanish Copa del Rey",
-    "league_priority": 17,
-    "team1": "CE Europa",
-    "team2": "Rayo Vallecano",
-    "logo1": "",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
-    "date": "2026-12-02",
-    "time": "02:00 AM",
-    "start_timestamp_ms": 1796155200000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Camp Municipal de Futbol Nou Sar",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [
-      "ESPN+"
-    ],
-    "stream_ads": [
-      {
-        "title": "ESPN (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
-      },
-      {
-        "title": "ESPN 2 (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
-      },
-      {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "Premier Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "beIN Sports 1 France",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401936408_20261202",
-    "category": "Football",
-    "event_name": "Spanish Copa del Rey",
-    "league_priority": 17,
-    "team1": "FC Cartagena",
-    "team2": "Elche",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/5419.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
-    "date": "2026-12-02",
-    "time": "02:00 AM",
-    "start_timestamp_ms": 1796155200000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Estadio Cartagonova",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [
-      "ESPN+"
-    ],
-    "stream_ads": [
-      {
-        "title": "ESPN (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
-      },
-      {
-        "title": "ESPN 2 (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
-      },
-      {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "Premier Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "beIN Sports 1 France",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401936397_20261202",
-    "category": "Football",
-    "event_name": "Spanish Copa del Rey",
-    "league_priority": 17,
-    "team1": "Gimnástica Torrelavega",
-    "team2": "Alavés",
-    "logo1": "",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-    "date": "2026-12-02",
-    "time": "02:00 AM",
-    "start_timestamp_ms": 1796155200000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "El Malecon",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [
-      "ESPN+"
-    ],
-    "stream_ads": [
-      {
-        "title": "ESPN (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
-      },
-      {
-        "title": "ESPN 2 (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
-      },
-      {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "Premier Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "beIN Sports 1 France",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401936399_20261202",
-    "category": "Football",
-    "event_name": "Spanish Copa del Rey",
-    "league_priority": 17,
-    "team1": "Numancia",
-    "team2": "Athletic Club",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/100.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-    "date": "2026-12-02",
-    "time": "02:00 AM",
-    "start_timestamp_ms": 1796155200000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Los Pajaritos",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [
-      "ESPN+"
-    ],
-    "stream_ads": [
-      {
-        "title": "ESPN (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
-      },
-      {
-        "title": "ESPN 2 (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
-      },
-      {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "Premier Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "beIN Sports 1 France",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
-      }
-    ]
-  },
-  {
     "id": "foot_401936412_20261202",
     "category": "Football",
     "event_name": "Spanish Copa del Rey",
@@ -1294,12 +121,6 @@
         "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
       },
       {
-        "title": "ESPN 2 (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
-      },
-      {
         "title": "Premier Sports 2",
         "quality": "1080p",
         "type": "m3u8",
@@ -1316,6 +137,12 @@
         "quality": "HD",
         "type": "m3u8",
         "url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
       }
     ]
   },
@@ -2425,12 +1252,6 @@
         "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
       },
       {
-        "title": "ESPN 2 (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
-      },
-      {
         "title": "Premier Sports 2",
         "quality": "1080p",
         "type": "m3u8",
@@ -2447,6 +1268,12 @@
         "quality": "HD",
         "type": "m3u8",
         "url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
       }
     ]
   },
@@ -2478,12 +1305,6 @@
         "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
       },
       {
-        "title": "ESPN 2 (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
-      },
-      {
         "title": "Premier Sports 2",
         "quality": "1080p",
         "type": "m3u8",
@@ -2500,6 +1321,12 @@
         "quality": "HD",
         "type": "m3u8",
         "url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
       }
     ]
   },
@@ -2529,12 +1356,6 @@
         "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
       },
       {
-        "title": "ESPN 2 (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
-      },
-      {
         "title": "Premier Sports 2",
         "quality": "1080p",
         "type": "m3u8",
@@ -2551,6 +1372,12 @@
         "quality": "HD",
         "type": "m3u8",
         "url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
       }
     ]
   },
@@ -2578,12 +1405,6 @@
         "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
       },
       {
-        "title": "ESPN 2 (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
-      },
-      {
         "title": "Premier Sports 2",
         "quality": "1080p",
         "type": "m3u8",
@@ -2600,6 +1421,12 @@
         "quality": "HD",
         "type": "m3u8",
         "url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
       }
     ]
   },
@@ -2627,12 +1454,6 @@
         "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
       },
       {
-        "title": "ESPN 2 (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
-      },
-      {
         "title": "Premier Sports 2",
         "quality": "1080p",
         "type": "m3u8",
@@ -2649,6 +1470,12 @@
         "quality": "HD",
         "type": "m3u8",
         "url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
       }
     ]
   },
@@ -2676,12 +1503,6 @@
         "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
       },
       {
-        "title": "ESPN 2 (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
-      },
-      {
         "title": "Premier Sports 2",
         "quality": "1080p",
         "type": "m3u8",
@@ -2698,6 +1519,12 @@
         "quality": "HD",
         "type": "m3u8",
         "url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
       }
     ]
   },
@@ -2725,12 +1552,6 @@
         "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
       },
       {
-        "title": "ESPN 2 (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
-      },
-      {
         "title": "Premier Sports 2",
         "quality": "1080p",
         "type": "m3u8",
@@ -2747,6 +1568,12 @@
         "quality": "HD",
         "type": "m3u8",
         "url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
       }
     ]
   },
@@ -2774,12 +1601,6 @@
         "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
       },
       {
-        "title": "ESPN 2 (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
-      },
-      {
         "title": "Premier Sports 2",
         "quality": "1080p",
         "type": "m3u8",
@@ -2796,6 +1617,12 @@
         "quality": "HD",
         "type": "m3u8",
         "url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
       }
     ]
   },
@@ -2823,12 +1650,6 @@
         "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
       },
       {
-        "title": "ESPN 2 (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
-      },
-      {
         "title": "Premier Sports 2",
         "quality": "1080p",
         "type": "m3u8",
@@ -2845,6 +1666,12 @@
         "quality": "HD",
         "type": "m3u8",
         "url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
       }
     ]
   },
@@ -2872,12 +1699,6 @@
         "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
       },
       {
-        "title": "ESPN 2 (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
-      },
-      {
         "title": "Premier Sports 2",
         "quality": "1080p",
         "type": "m3u8",
@@ -2894,6 +1715,12 @@
         "quality": "HD",
         "type": "m3u8",
         "url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
       }
     ]
   },
@@ -2923,12 +1750,6 @@
         "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
       },
       {
-        "title": "ESPN 2 (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
-      },
-      {
         "title": "Premier Sports 2",
         "quality": "1080p",
         "type": "m3u8",
@@ -2945,6 +1766,12 @@
         "quality": "HD",
         "type": "m3u8",
         "url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
       }
     ]
   },
@@ -2972,12 +1799,6 @@
         "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
       },
       {
-        "title": "ESPN 2 (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
-      },
-      {
         "title": "Premier Sports 2",
         "quality": "1080p",
         "type": "m3u8",
@@ -2994,6 +1815,12 @@
         "quality": "HD",
         "type": "m3u8",
         "url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
       }
     ]
   },
@@ -3023,12 +1850,6 @@
         "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
       },
       {
-        "title": "ESPN 2 (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
-      },
-      {
         "title": "Premier Sports 2",
         "quality": "1080p",
         "type": "m3u8",
@@ -3045,6 +1866,12 @@
         "quality": "HD",
         "type": "m3u8",
         "url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
       }
     ]
   },
@@ -3616,12 +2443,6 @@
         "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
       },
       {
-        "title": "ESPN 2 (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
-      },
-      {
         "title": "Premier Sports 2",
         "quality": "1080p",
         "type": "m3u8",
@@ -3638,6 +2459,12 @@
         "quality": "HD",
         "type": "m3u8",
         "url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
       }
     ]
   },
@@ -3667,12 +2494,6 @@
         "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
       },
       {
-        "title": "ESPN 2 (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
-      },
-      {
         "title": "Premier Sports 2",
         "quality": "1080p",
         "type": "m3u8",
@@ -3689,6 +2510,12 @@
         "quality": "HD",
         "type": "m3u8",
         "url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
       }
     ]
   },
@@ -3718,12 +2545,6 @@
         "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
       },
       {
-        "title": "ESPN 2 (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
-      },
-      {
         "title": "Premier Sports 2",
         "quality": "1080p",
         "type": "m3u8",
@@ -3740,6 +2561,12 @@
         "quality": "HD",
         "type": "m3u8",
         "url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
       }
     ]
   },
@@ -3769,12 +2596,6 @@
         "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
       },
       {
-        "title": "ESPN 2 (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
-      },
-      {
         "title": "Premier Sports 2",
         "quality": "1080p",
         "type": "m3u8",
@@ -3791,6 +2612,12 @@
         "quality": "HD",
         "type": "m3u8",
         "url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
       }
     ]
   },
@@ -3820,12 +2647,6 @@
         "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
       },
       {
-        "title": "ESPN 2 (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
-      },
-      {
         "title": "Premier Sports 2",
         "quality": "1080p",
         "type": "m3u8",
@@ -3842,6 +2663,12 @@
         "quality": "HD",
         "type": "m3u8",
         "url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
       }
     ]
   },
@@ -3871,12 +2698,6 @@
         "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
       },
       {
-        "title": "ESPN 2 (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
-      },
-      {
         "title": "Premier Sports 2",
         "quality": "1080p",
         "type": "m3u8",
@@ -3893,6 +2714,12 @@
         "quality": "HD",
         "type": "m3u8",
         "url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
       }
     ]
   },
@@ -5071,16 +3898,16 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "Sony Sports Ten 3 Hindi",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8"
-      },
-      {
         "title": "Sony Sports Ten 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/12.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/13.m3u8"
       },
       {
         "title": "TNT Sports 1 (BDIX)",
@@ -5120,16 +3947,16 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "Sony Sports Ten 3 Hindi",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8"
-      },
-      {
         "title": "Sony Sports Ten 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/12.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/13.m3u8"
       },
       {
         "title": "TNT Sports 1 (BDIX)",
@@ -5169,16 +3996,16 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "Sony Sports Ten 3 Hindi",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8"
-      },
-      {
         "title": "Sony Sports Ten 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/12.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/13.m3u8"
       },
       {
         "title": "TNT Sports 1 (BDIX)",
@@ -5218,16 +4045,16 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "Sony Sports Ten 3 Hindi",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8"
-      },
-      {
         "title": "Sony Sports Ten 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/12.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/13.m3u8"
       },
       {
         "title": "TNT Sports 1 (BDIX)",
@@ -5267,16 +4094,16 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "Sony Sports Ten 3 Hindi",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8"
-      },
-      {
         "title": "Sony Sports Ten 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/12.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/13.m3u8"
       },
       {
         "title": "TNT Sports 1 (BDIX)",
@@ -5316,16 +4143,16 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "Sony Sports Ten 3 Hindi",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8"
-      },
-      {
         "title": "Sony Sports Ten 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/12.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/13.m3u8"
       },
       {
         "title": "TNT Sports 1 (BDIX)",
@@ -5365,16 +4192,16 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "Sony Sports Ten 3 Hindi",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8"
-      },
-      {
         "title": "Sony Sports Ten 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/12.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/13.m3u8"
       },
       {
         "title": "TNT Sports 1 (BDIX)",
@@ -5414,16 +4241,16 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "Sony Sports Ten 3 Hindi",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8"
-      },
-      {
         "title": "Sony Sports Ten 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/12.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/13.m3u8"
       },
       {
         "title": "TNT Sports 1 (BDIX)",
@@ -5463,16 +4290,16 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "Sony Sports Ten 3 Hindi",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8"
-      },
-      {
         "title": "Sony Sports Ten 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/12.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/13.m3u8"
       },
       {
         "title": "TNT Sports 1 (BDIX)",
@@ -5512,16 +4339,16 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "Sony Sports Ten 3 Hindi",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8"
-      },
-      {
         "title": "Sony Sports Ten 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/12.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/13.m3u8"
       },
       {
         "title": "TNT Sports 1 (BDIX)",
@@ -5561,16 +4388,16 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "Sony Sports Ten 3 Hindi",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8"
-      },
-      {
         "title": "Sony Sports Ten 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/12.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/13.m3u8"
       },
       {
         "title": "TNT Sports 1 (BDIX)",
@@ -5610,16 +4437,16 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "Sony Sports Ten 3 Hindi",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8"
-      },
-      {
         "title": "Sony Sports Ten 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/12.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/13.m3u8"
       },
       {
         "title": "TNT Sports 1 (BDIX)",
@@ -5659,16 +4486,16 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "Sony Sports Ten 3 Hindi",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8"
-      },
-      {
         "title": "Sony Sports Ten 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/12.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/13.m3u8"
       },
       {
         "title": "TNT Sports 1 (BDIX)",
@@ -5710,16 +4537,16 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "Sony Sports Ten 3 Hindi",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8"
-      },
-      {
         "title": "Sony Sports Ten 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/12.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/13.m3u8"
       },
       {
         "title": "TNT Sports 1 (BDIX)",
@@ -6148,12 +4975,6 @@
         "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
       },
       {
-        "title": "ESPN 2 (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
-      },
-      {
         "title": "Premier Sports 2",
         "quality": "1080p",
         "type": "m3u8",
@@ -6170,6 +4991,12 @@
         "quality": "HD",
         "type": "m3u8",
         "url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
       }
     ]
   },
@@ -6200,12 +5027,6 @@
         "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
       },
       {
-        "title": "ESPN 2 (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
-      },
-      {
         "title": "Premier Sports 2",
         "quality": "1080p",
         "type": "m3u8",
@@ -6222,6 +5043,12 @@
         "quality": "HD",
         "type": "m3u8",
         "url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
       }
     ]
   },
@@ -6252,12 +5079,6 @@
         "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
       },
       {
-        "title": "ESPN 2 (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
-      },
-      {
         "title": "Premier Sports 2",
         "quality": "1080p",
         "type": "m3u8",
@@ -6274,6 +5095,12 @@
         "quality": "HD",
         "type": "m3u8",
         "url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
       }
     ]
   },
@@ -6304,12 +5131,6 @@
         "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
       },
       {
-        "title": "ESPN 2 (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
-      },
-      {
         "title": "Premier Sports 2",
         "quality": "1080p",
         "type": "m3u8",
@@ -6326,6 +5147,12 @@
         "quality": "HD",
         "type": "m3u8",
         "url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
       }
     ]
   },
@@ -6497,7 +5324,9 @@
     "timezone": "Asia/Dhaka (UTC+6)",
     "description": "Allianz Arena",
     "meta_keywords": "UPCOMING",
-    "official_tv": [],
+    "official_tv": [
+      "Fandango"
+    ],
     "stream_ads": [
       {
         "title": "Sony Ten Sports 1 HD (BDIX)",
@@ -6546,7 +5375,9 @@
     "timezone": "Asia/Dhaka (UTC+6)",
     "description": "Stadion An der Alten Försterei",
     "meta_keywords": "UPCOMING",
-    "official_tv": [],
+    "official_tv": [
+      "Fandango"
+    ],
     "stream_ads": [
       {
         "title": "Sony Ten Sports 1 HD (BDIX)",
@@ -6595,7 +5426,9 @@
     "timezone": "Asia/Dhaka (UTC+6)",
     "description": "BayArena",
     "meta_keywords": "UPCOMING",
-    "official_tv": [],
+    "official_tv": [
+      "Fandango"
+    ],
     "stream_ads": [
       {
         "title": "Sony Ten Sports 1 HD (BDIX)",
@@ -6644,7 +5477,9 @@
     "timezone": "Asia/Dhaka (UTC+6)",
     "description": "WWK Arena",
     "meta_keywords": "UPCOMING",
-    "official_tv": [],
+    "official_tv": [
+      "Fandango"
+    ],
     "stream_ads": [
       {
         "title": "Sony Ten Sports 1 HD (BDIX)",
@@ -6693,7 +5528,9 @@
     "timezone": "Asia/Dhaka (UTC+6)",
     "description": "Red Bull Arena",
     "meta_keywords": "UPCOMING",
-    "official_tv": [],
+    "official_tv": [
+      "Fandango"
+    ],
     "stream_ads": [
       {
         "title": "Sony Ten Sports 1 HD (BDIX)",
@@ -6742,7 +5579,9 @@
     "timezone": "Asia/Dhaka (UTC+6)",
     "description": "Europa-Park Stadion",
     "meta_keywords": "UPCOMING",
-    "official_tv": [],
+    "official_tv": [
+      "Fandango"
+    ],
     "stream_ads": [
       {
         "title": "Sony Ten Sports 1 HD (BDIX)",
@@ -6791,7 +5630,9 @@
     "timezone": "Asia/Dhaka (UTC+6)",
     "description": "Deutsche Bank Park",
     "meta_keywords": "UPCOMING",
-    "official_tv": [],
+    "official_tv": [
+      "Fandango"
+    ],
     "stream_ads": [
       {
         "title": "Sony Ten Sports 1 HD (BDIX)",
@@ -6840,7 +5681,9 @@
     "timezone": "Asia/Dhaka (UTC+6)",
     "description": "Stadium Municipal de Toulouse",
     "meta_keywords": "UPCOMING",
-    "official_tv": [],
+    "official_tv": [
+      "beIn Sports"
+    ],
     "stream_ads": [
       {
         "title": "beIN Sports 1 France",
@@ -6890,7 +5733,9 @@
     "timezone": "Asia/Dhaka (UTC+6)",
     "description": "Decathlon Arena - Stade Pierre-Mauroy",
     "meta_keywords": "UPCOMING",
-    "official_tv": [],
+    "official_tv": [
+      "beIn Sports"
+    ],
     "stream_ads": [
       {
         "title": "beIN Sports 1 France",
@@ -7204,16 +6049,16 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "Sony Sports Ten 3 Hindi",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8"
-      },
-      {
         "title": "Sony Sports Ten 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/12.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/13.m3u8"
       },
       {
         "title": "TNT Sports 1 (BDIX)",
@@ -7255,16 +6100,16 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "Sony Sports Ten 3 Hindi",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8"
-      },
-      {
         "title": "Sony Sports Ten 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/12.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/13.m3u8"
       },
       {
         "title": "TNT Sports 1 (BDIX)",
@@ -7306,16 +6151,16 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "Sony Sports Ten 3 Hindi",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8"
-      },
-      {
         "title": "Sony Sports Ten 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/12.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/13.m3u8"
       },
       {
         "title": "TNT Sports 1 (BDIX)",
@@ -7357,16 +6202,16 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "Sony Sports Ten 3 Hindi",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8"
-      },
-      {
         "title": "Sony Sports Ten 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/12.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/13.m3u8"
       },
       {
         "title": "TNT Sports 1 (BDIX)",
@@ -7408,16 +6253,16 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "Sony Sports Ten 3 Hindi",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8"
-      },
-      {
         "title": "Sony Sports Ten 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/12.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/13.m3u8"
       },
       {
         "title": "TNT Sports 1 (BDIX)",
@@ -7948,12 +6793,6 @@
         "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
       },
       {
-        "title": "ESPN 2 (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
-      },
-      {
         "title": "Premier Sports 2",
         "quality": "1080p",
         "type": "m3u8",
@@ -7970,6 +6809,12 @@
         "quality": "HD",
         "type": "m3u8",
         "url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
       }
     ]
   },
@@ -8000,12 +6845,6 @@
         "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
       },
       {
-        "title": "ESPN 2 (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
-      },
-      {
         "title": "Premier Sports 2",
         "quality": "1080p",
         "type": "m3u8",
@@ -8022,6 +6861,12 @@
         "quality": "HD",
         "type": "m3u8",
         "url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
       }
     ]
   },
@@ -8052,12 +6897,6 @@
         "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
       },
       {
-        "title": "ESPN 2 (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
-      },
-      {
         "title": "Premier Sports 2",
         "quality": "1080p",
         "type": "m3u8",
@@ -8074,6 +6913,12 @@
         "quality": "HD",
         "type": "m3u8",
         "url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
       }
     ]
   },
@@ -8104,12 +6949,6 @@
         "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
       },
       {
-        "title": "ESPN 2 (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
-      },
-      {
         "title": "Premier Sports 2",
         "quality": "1080p",
         "type": "m3u8",
@@ -8126,6 +6965,12 @@
         "quality": "HD",
         "type": "m3u8",
         "url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
       }
     ]
   },
@@ -8196,7 +7041,7 @@
     "description": "Stadio Luigi Ferraris",
     "meta_keywords": "UPCOMING",
     "official_tv": [
-      "Paramount+"
+      "CBSSN"
     ],
     "stream_ads": [
       {
@@ -8247,7 +7092,7 @@
     "description": "Olimpico",
     "meta_keywords": "UPCOMING",
     "official_tv": [
-      "Paramount+"
+      "CBSSN"
     ],
     "stream_ads": [
       {
@@ -8348,7 +7193,10 @@
     "timezone": "Asia/Dhaka (UTC+6)",
     "description": "Veltins Arena",
     "meta_keywords": "UPCOMING",
-    "official_tv": [],
+    "official_tv": [
+      "USA Net",
+      "Fandango"
+    ],
     "stream_ads": [
       {
         "title": "Sony Ten Sports 1 HD (BDIX)",
@@ -8397,7 +7245,9 @@
     "timezone": "Asia/Dhaka (UTC+6)",
     "description": "URSAPHARM-Arena an der Kaiserlinde",
     "meta_keywords": "UPCOMING",
-    "official_tv": [],
+    "official_tv": [
+      "Fandango"
+    ],
     "stream_ads": [
       {
         "title": "Sony Ten Sports 1 HD (BDIX)",
@@ -8446,7 +7296,9 @@
     "timezone": "Asia/Dhaka (UTC+6)",
     "description": "Stade Louis II",
     "meta_keywords": "UPCOMING",
-    "official_tv": [],
+    "official_tv": [
+      "beIn Sports"
+    ],
     "stream_ads": [
       {
         "title": "beIN Sports 1 France",
@@ -8646,7 +7498,9 @@
     "timezone": "Asia/Dhaka (UTC+6)",
     "description": "Stade de l'Aube",
     "meta_keywords": "UPCOMING",
-    "official_tv": [],
+    "official_tv": [
+      "beIn Sports"
+    ],
     "stream_ads": [
       {
         "title": "beIN Sports 1 France",
@@ -8748,7 +7602,6 @@
     "meta_keywords": "UPCOMING",
     "official_tv": [
       "FS1",
-      "FOX Deportes",
       "Apple TV"
     ],
     "stream_ads": [
@@ -9107,12 +7960,6 @@
         "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
       },
       {
-        "title": "ESPN 2 (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
-      },
-      {
         "title": "Premier Sports 2",
         "quality": "1080p",
         "type": "m3u8",
@@ -9129,6 +7976,12 @@
         "quality": "HD",
         "type": "m3u8",
         "url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
       }
     ]
   },
@@ -9249,7 +8102,9 @@
     "timezone": "Asia/Dhaka (UTC+6)",
     "description": "Stade Vélodrome",
     "meta_keywords": "UPCOMING",
-    "official_tv": [],
+    "official_tv": [
+      "beIn Sports"
+    ],
     "stream_ads": [
       {
         "title": "beIN Sports 1 France",
@@ -9365,16 +8220,16 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "Sony Sports Ten 3 Hindi",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8"
-      },
-      {
         "title": "Sony Sports Ten 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/12.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/13.m3u8"
       },
       {
         "title": "TNT Sports 1 (BDIX)",
@@ -9416,16 +8271,16 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "Sony Sports Ten 3 Hindi",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8"
-      },
-      {
         "title": "Sony Sports Ten 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/12.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/13.m3u8"
       },
       {
         "title": "TNT Sports 1 (BDIX)",
@@ -9467,16 +8322,16 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "Sony Sports Ten 3 Hindi",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8"
-      },
-      {
         "title": "Sony Sports Ten 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/12.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/13.m3u8"
       },
       {
         "title": "TNT Sports 1 (BDIX)",
@@ -9599,12 +8454,6 @@
         "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
       },
       {
-        "title": "ESPN 2 (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
-      },
-      {
         "title": "Premier Sports 2",
         "quality": "1080p",
         "type": "m3u8",
@@ -9621,6 +8470,12 @@
         "quality": "HD",
         "type": "m3u8",
         "url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
       }
     ]
   },
@@ -10105,16 +8960,16 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "Sony Sports Ten 3 Hindi",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8"
-      },
-      {
         "title": "Sony Sports Ten 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/12.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/13.m3u8"
       },
       {
         "title": "TNT Sports 1 (BDIX)",
@@ -10156,16 +9011,16 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "Sony Sports Ten 3 Hindi",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8"
-      },
-      {
         "title": "Sony Sports Ten 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/12.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/13.m3u8"
       },
       {
         "title": "TNT Sports 1 (BDIX)",
@@ -10207,16 +9062,16 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "Sony Sports Ten 3 Hindi",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8"
-      },
-      {
         "title": "Sony Sports Ten 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/12.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/13.m3u8"
       },
       {
         "title": "TNT Sports 1 (BDIX)",
@@ -10258,16 +9113,16 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "Sony Sports Ten 3 Hindi",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8"
-      },
-      {
         "title": "Sony Sports Ten 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/12.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/13.m3u8"
       },
       {
         "title": "TNT Sports 1 (BDIX)",
@@ -10309,16 +9164,16 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "Sony Sports Ten 3 Hindi",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8"
-      },
-      {
         "title": "Sony Sports Ten 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/12.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/13.m3u8"
       },
       {
         "title": "TNT Sports 1 (BDIX)",
@@ -10360,16 +9215,16 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "Sony Sports Ten 3 Hindi",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8"
-      },
-      {
         "title": "Sony Sports Ten 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/12.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/13.m3u8"
       },
       {
         "title": "TNT Sports 1 (BDIX)",
@@ -10411,16 +9266,118 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "Sony Sports Ten 3 Hindi",
-        "quality": "1080p",
+        "title": "Sony Sports Ten 1 (BDIX)",
+        "quality": "BDIX · Live",
         "type": "m3u8",
-        "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8"
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/12.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/13.m3u8"
+      },
+      {
+        "title": "TNT Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401915283_20261209",
+    "category": "Football",
+    "event_name": "UEFA Champions League",
+    "league_priority": 5,
+    "team1": "Real Betis",
+    "team2": "Como",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+    "date": "2026-12-09",
+    "time": "11:45 PM",
+    "start_timestamp_ms": 1796838300000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Estadio La Cartuja",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [
+      "Paramount+"
+    ],
+    "stream_ads": [
+      {
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Ten Sports 5 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
         "title": "Sony Sports Ten 1 (BDIX)",
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/12.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/13.m3u8"
+      },
+      {
+        "title": "TNT Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401915282_20261209",
+    "category": "Football",
+    "event_name": "UEFA Champions League",
+    "league_priority": 5,
+    "team1": "Slovan Bratislava",
+    "team2": "Shakhtar Donetsk",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/521.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png",
+    "date": "2026-12-09",
+    "time": "11:45 PM",
+    "start_timestamp_ms": 1796838300000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Národny Futbalovy Stadión",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [
+      "Paramount+"
+    ],
+    "stream_ads": [
+      {
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Ten Sports 5 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/12.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/13.m3u8"
       },
       {
         "title": "TNT Sports 1 (BDIX)",
@@ -10476,6 +9433,1007 @@
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "https://tvsen5.aynaott.com/TnMn5kZz8/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "crick_1528711_20261209",
+    "category": "Cricket",
+    "event_name": "New Zealand tour of Australia 2026/27",
+    "league_priority": 11,
+    "team1": "Australia",
+    "team2": "New Zealand",
+    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/2.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/5.png",
+    "date": "2026-12-09",
+    "time": "08:20 AM",
+    "start_timestamp_ms": 1796782800000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Perth Stadium",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Star Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://103.114.11.37:8081/Star-sports-1/index.m3u8?token=scn"
+      },
+      {
+        "title": "Star Sports 1 Hindi (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://starsportshindiii.pages.dev/index.m3u8"
+      },
+      {
+        "title": "Willow Sports",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+      },
+      {
+        "title": "Willow Sports 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/24.m3u8"
+      },
+      {
+        "title": "TNT Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "crick_1561108_20261209",
+    "category": "Cricket",
+    "event_name": "ICC Cricket World Cup Qualifier Play-off",
+    "league_priority": 11,
+    "team1": "Canada",
+    "team2": "Italy",
+    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/17.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/31.png",
+    "date": "2026-12-09",
+    "time": "09:30 AM",
+    "start_timestamp_ms": 1796787000000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Tribhuvan University International Cricket Ground, Kirtipur",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Star Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://103.114.11.37:8081/Star-sports-1/index.m3u8?token=scn"
+      },
+      {
+        "title": "Star Sports 1 Hindi (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://starsportshindiii.pages.dev/index.m3u8"
+      },
+      {
+        "title": "T Sports (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/TnMn5kZz8/index.m3u8"
+      },
+      {
+        "title": "T Sports HD (11) (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://ay-obiram.emonsa4.workers.dev/t-sports-hd.m3u8"
+      },
+      {
+        "title": "Gazi TV (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/Ravc7gPCZpxk/index.m3u8?e=1784102565&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=36497099fc726a799b13d41016259efc"
+      }
+    ]
+  },
+  {
+    "id": "crick_1561109_20261209",
+    "category": "Cricket",
+    "event_name": "ICC Cricket World Cup Qualifier Play-off",
+    "league_priority": 11,
+    "team1": "Jersey",
+    "team2": "Uganda",
+    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/218211.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/35.png",
+    "date": "2026-12-09",
+    "time": "09:30 AM",
+    "start_timestamp_ms": 1796787000000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Mulpani Cricket Ground",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Star Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://103.114.11.37:8081/Star-sports-1/index.m3u8?token=scn"
+      },
+      {
+        "title": "Star Sports 1 Hindi (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://starsportshindiii.pages.dev/index.m3u8"
+      },
+      {
+        "title": "T Sports (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/TnMn5kZz8/index.m3u8"
+      },
+      {
+        "title": "T Sports HD (11) (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://ay-obiram.emonsa4.workers.dev/t-sports-hd.m3u8"
+      },
+      {
+        "title": "Gazi TV (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/Ravc7gPCZpxk/index.m3u8?e=1784102565&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=36497099fc726a799b13d41016259efc"
+      }
+    ]
+  },
+  {
+    "id": "crick_1564326_20261209",
+    "category": "Cricket",
+    "event_name": "England Under-19s tour of Pakistan 2026/27",
+    "league_priority": 11,
+    "team1": "Pakistan Under-19s",
+    "team2": "England Under-19s",
+    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/2964.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/971.png",
+    "date": "2026-12-09",
+    "time": "10:30 AM",
+    "start_timestamp_ms": 1796790600000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Rawalpindi Cricket Stadium",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "PTV Sports (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen7.aynaott.com/zY3hJ7pQ2vM5gD8s/index.m3u8?e=1784102651&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&ip=52.157.32.49&token=258517a6abcacd20116947f2c3132059"
+      },
+      {
+        "title": "A sports (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/index.m3u8?e=1784102512&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=968935df4fd0678de5d7fe392c0610d9"
+      },
+      {
+        "title": "Willow Sports",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+      },
+      {
+        "title": "Willow Sports 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/24.m3u8"
+      },
+      {
+        "title": "Willow TV (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/willowhd/index.m3u8?e=1784102512&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=7058af1b60fb3bcfd7f687bf5b7866aa"
+      }
+    ]
+  },
+  {
+    "id": "crick_1543896_20261209",
+    "category": "Cricket",
+    "event_name": "India Women tour of South Africa 2026/27",
+    "league_priority": 11,
+    "team1": "South Africa Women",
+    "team2": "India Women",
+    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/3328.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/1812.png",
+    "date": "2026-12-09",
+    "time": "02:00 PM",
+    "start_timestamp_ms": 1796803200000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "St George's Park, Gqeberha",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Star Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://103.114.11.37:8081/Star-sports-1/index.m3u8?token=scn"
+      },
+      {
+        "title": "Star Sports 1 Hindi (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://starsportshindiii.pages.dev/index.m3u8"
+      },
+      {
+        "title": "Willow Sports",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+      },
+      {
+        "title": "Willow Sports 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/24.m3u8"
+      },
+      {
+        "title": "T Sports (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/TnMn5kZz8/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "crick_1557466_20261209",
+    "category": "Cricket",
+    "event_name": "International League T20",
+    "league_priority": 15,
+    "team1": "Sharjah Warriorz",
+    "team2": "Abu Dhabi Knight Riders",
+    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/1133698.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/1346027.png",
+    "date": "2026-12-09",
+    "time": "08:30 PM",
+    "start_timestamp_ms": 1796826600000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Sharjah Cricket Stadium",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Star Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://103.114.11.37:8081/Star-sports-1/index.m3u8?token=scn"
+      },
+      {
+        "title": "Star Sports 1 Hindi (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://starsportshindiii.pages.dev/index.m3u8"
+      },
+      {
+        "title": "T Sports (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/TnMn5kZz8/index.m3u8"
+      },
+      {
+        "title": "T Sports HD (11) (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://ay-obiram.emonsa4.workers.dev/t-sports-hd.m3u8"
+      },
+      {
+        "title": "Willow Sports",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401925395_20261209",
+    "category": "Football",
+    "event_name": "Indian Super League (ISL)",
+    "league_priority": 22,
+    "team1": "Odisha FC",
+    "team2": "FC GOA",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/17998.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/18003.png",
+    "date": "2026-12-09",
+    "time": "05:30 PM",
+    "start_timestamp_ms": 1796815800000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Kalinga Stadium",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Star Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://103.114.11.37:8081/Star-sports-1/index.m3u8?token=scn"
+      },
+      {
+        "title": "Star Sports 1 Hindi (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://starsportshindiii.pages.dev/index.m3u8"
+      },
+      {
+        "title": "Star Sports 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
+      },
+      {
+        "title": "Star Sports 2 Telugu (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://real-vk.proxy.nellaiiptv.com/SDMEDIA/index.m3u8"
+      },
+      {
+        "title": "DD Sports",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401925394_20261209",
+    "category": "Football",
+    "event_name": "Indian Super League (ISL)",
+    "league_priority": 22,
+    "team1": "Mohun Bagan Super Giant",
+    "team2": "Bengaluru FC",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/20774.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/18851.png",
+    "date": "2026-12-09",
+    "time": "08:00 PM",
+    "start_timestamp_ms": 1796824800000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Vivekananda Yuba Bharati Krirang",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Star Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://103.114.11.37:8081/Star-sports-1/index.m3u8?token=scn"
+      },
+      {
+        "title": "Star Sports 1 Hindi (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://starsportshindiii.pages.dev/index.m3u8"
+      },
+      {
+        "title": "Star Sports 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
+      },
+      {
+        "title": "Star Sports 2 Telugu (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://real-vk.proxy.nellaiiptv.com/SDMEDIA/index.m3u8"
+      },
+      {
+        "title": "DD Sports",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401880104_20261210",
+    "category": "Football",
+    "event_name": "EFL Championship",
+    "league_priority": 2,
+    "team1": "Derby County",
+    "team2": "Bristol City",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/374.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/333.png",
+    "date": "2026-12-10",
+    "time": "01:45 AM",
+    "start_timestamp_ms": 1796845500000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Pride Park",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "CBS Sports Golazo Network",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 France",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
+      },
+      {
+        "title": "beIN SPORTS 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
+      },
+      {
+        "title": "Setanta Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://cdntv.online/low/9mlxywika2/1021.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401880103_20261210",
+    "category": "Football",
+    "event_name": "EFL Championship",
+    "league_priority": 2,
+    "team1": "Lincoln City",
+    "team2": "Stoke City",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/314.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/336.png",
+    "date": "2026-12-10",
+    "time": "01:45 AM",
+    "start_timestamp_ms": 1796845500000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "LNER Stadium",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [
+      "Paramount+"
+    ],
+    "stream_ads": [
+      {
+        "title": "CBS Sports Golazo Network",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 France",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
+      },
+      {
+        "title": "beIN SPORTS 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
+      },
+      {
+        "title": "Setanta Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://cdntv.online/low/9mlxywika2/1021.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401880102_20261210",
+    "category": "Football",
+    "event_name": "EFL Championship",
+    "league_priority": 2,
+    "team1": "Preston North End",
+    "team2": "Portsmouth",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/394.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/385.png",
+    "date": "2026-12-10",
+    "time": "01:45 AM",
+    "start_timestamp_ms": 1796845500000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Deepdale",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "CBS Sports Golazo Network",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 France",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
+      },
+      {
+        "title": "beIN SPORTS 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
+      },
+      {
+        "title": "Setanta Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://cdntv.online/low/9mlxywika2/1021.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401880101_20261210",
+    "category": "Football",
+    "event_name": "EFL Championship",
+    "league_priority": 2,
+    "team1": "Southampton",
+    "team2": "Burnley",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/376.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/379.png",
+    "date": "2026-12-10",
+    "time": "02:00 AM",
+    "start_timestamp_ms": 1796846400000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "St. Mary's Stadium",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [
+      "Paramount+"
+    ],
+    "stream_ads": [
+      {
+        "title": "CBS Sports Golazo Network",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 France",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
+      },
+      {
+        "title": "beIN SPORTS 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
+      },
+      {
+        "title": "Setanta Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://cdntv.online/low/9mlxywika2/1021.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401915367_20261210",
+    "category": "Football",
+    "event_name": "UEFA Champions League",
+    "league_priority": 5,
+    "team1": "Arsenal",
+    "team2": "Real Madrid",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+    "date": "2026-12-10",
+    "time": "02:00 AM",
+    "start_timestamp_ms": 1796846400000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Emirates Stadium",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [
+      "Paramount+"
+    ],
+    "stream_ads": [
+      {
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Ten Sports 5 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/12.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/13.m3u8"
+      },
+      {
+        "title": "TNT Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401915368_20261210",
+    "category": "Football",
+    "event_name": "UEFA Champions League",
+    "league_priority": 5,
+    "team1": "Borussia Dortmund",
+    "team2": "Internazionale",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+    "date": "2026-12-10",
+    "time": "02:00 AM",
+    "start_timestamp_ms": 1796846400000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Signal Iduna Park",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [
+      "Paramount+"
+    ],
+    "stream_ads": [
+      {
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Ten Sports 5 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/12.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/13.m3u8"
+      },
+      {
+        "title": "TNT Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401915281_20261210",
+    "category": "Football",
+    "event_name": "UEFA Champions League",
+    "league_priority": 5,
+    "team1": "LASK Linz",
+    "team2": "Fenerbahce",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
+    "date": "2026-12-10",
+    "time": "02:00 AM",
+    "start_timestamp_ms": 1796846400000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Raiffeisen Arena (Linz)",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [
+      "Paramount+"
+    ],
+    "stream_ads": [
+      {
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Ten Sports 5 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/12.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/13.m3u8"
+      },
+      {
+        "title": "TNT Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401915370_20261210",
+    "category": "Football",
+    "event_name": "UEFA Champions League",
+    "league_priority": 5,
+    "team1": "Lens",
+    "team2": "Bodo/Glimt",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
+    "date": "2026-12-10",
+    "time": "02:00 AM",
+    "start_timestamp_ms": 1796846400000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Stade Bollaert-Delelis",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [
+      "Paramount+"
+    ],
+    "stream_ads": [
+      {
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Ten Sports 5 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/12.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/13.m3u8"
+      },
+      {
+        "title": "TNT Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401915369_20261210",
+    "category": "Football",
+    "event_name": "UEFA Champions League",
+    "league_priority": 5,
+    "team1": "Liverpool",
+    "team2": "FC Porto",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
+    "date": "2026-12-10",
+    "time": "02:00 AM",
+    "start_timestamp_ms": 1796846400000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Anfield",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [
+      "Paramount+"
+    ],
+    "stream_ads": [
+      {
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Ten Sports 5 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/12.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/13.m3u8"
+      },
+      {
+        "title": "TNT Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401915366_20261210",
+    "category": "Football",
+    "event_name": "UEFA Champions League",
+    "league_priority": 5,
+    "team1": "PSV Eindhoven",
+    "team2": "Atlético Madrid",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+    "date": "2026-12-10",
+    "time": "02:00 AM",
+    "start_timestamp_ms": 1796846400000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Philips Stadion",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [
+      "Paramount+"
+    ],
+    "stream_ads": [
+      {
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Ten Sports 5 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/12.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/13.m3u8"
+      },
+      {
+        "title": "TNT Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401915365_20261210",
+    "category": "Football",
+    "event_name": "UEFA Champions League",
+    "league_priority": 5,
+    "team1": "VfB Stuttgart",
+    "team2": "Lille",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
+    "date": "2026-12-10",
+    "time": "02:00 AM",
+    "start_timestamp_ms": 1796846400000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "MHPArena",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [
+      "Paramount+"
+    ],
+    "stream_ads": [
+      {
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Ten Sports 5 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/12.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/13.m3u8"
+      },
+      {
+        "title": "TNT Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401882849_20261210",
+    "category": "Football",
+    "event_name": "Spanish LaLiga",
+    "league_priority": 16,
+    "team1": "Rayo Vallecano",
+    "team2": "Athletic Club",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+    "date": "2026-12-10",
+    "time": "01:00 AM",
+    "start_timestamp_ms": 1796842800000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Estadio de Vallecas",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [
+      "ESPN Deportes",
+      "ESPN+"
+    ],
+    "stream_ads": [
+      {
+        "title": "ESPN (United States) HD",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
+      },
+      {
+        "title": "Premier Sports 2",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+      },
+      {
+        "title": "Premier Sports",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 France",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "http://92.118.39.47:8081/bein1fr/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
       }
     ]
   }

@@ -12,7 +12,7 @@
     "time": "05:30 AM",
     "start_timestamp_ms": 1796340600000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "260/6 | West Aust trail by 145 runs",
+    "description": "405 & 64/4 | NSW lead by 18 runs",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -23,69 +23,17 @@
         "url": "https://starsportshindiii.pages.dev/720p.m3u8"
       },
       {
-        "title": "STAR SPORTS 1 HINDI HD",
+        "title": "STAR SPORTS 1 TELUGU HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1393/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "STAR SPORTS 2 TAMIL HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1441/master.m3u8",
-        "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
-      },
-      {
-        "title": "STAR SPORTS 2 TELUGU",
+        "title": "STAR SPORTS 2 TAMIL",
         "quality": "Live",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1329/master.m3u8",
-        "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
-      },
-      {
-        "title": "Willow Sports",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "crick_1544880_20261204",
-    "category": "Cricket",
-    "event_name": "Sheffield Shield",
-    "league_priority": 14,
-    "team1": "Victoria",
-    "team2": "Queensland",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/584.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/459.png",
-    "date": "2026-12-04",
-    "time": "05:30 AM",
-    "start_timestamp_ms": 1796340600000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "127/7 | Queensland trail by 252 runs",
-    "meta_keywords": "LIVE",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Star Sports 1 Hindi",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
-      },
-      {
-        "title": "STAR SPORTS 1 HINDI HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
-        "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
-      },
-      {
-        "title": "STAR SPORTS 2 TAMIL HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1441/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1061/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -116,7 +64,7 @@
     "time": "06:00 AM",
     "start_timestamp_ms": 1796342400000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "196/7 | Tasmania trail by 85 runs",
+    "description": "221 & 0/1 | Tasmania require 317 runs",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -127,17 +75,17 @@
         "url": "https://starsportshindiii.pages.dev/720p.m3u8"
       },
       {
-        "title": "STAR SPORTS 1 HINDI HD",
+        "title": "STAR SPORTS 1 TELUGU HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1393/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "STAR SPORTS 2 TAMIL HD",
-        "quality": "HD",
+        "title": "STAR SPORTS 2 TAMIL",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1441/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1061/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -152,6 +100,106 @@
         "quality": "Live",
         "type": "m3u8",
         "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "crick_1561103_20261205",
+    "category": "Cricket",
+    "event_name": "ICC Cricket World Cup Qualifier Play-off",
+    "league_priority": 11,
+    "team1": "Canada",
+    "team2": "Kuwait",
+    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/17.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/38.png",
+    "date": "2026-12-05",
+    "time": "09:15 AM",
+    "start_timestamp_ms": 1796440500000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "111/2 | Kuwait require 63 runs",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Star Sports 1 Hindi",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
+      },
+      {
+        "title": "STAR SPORTS 1 TELUGU HD",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "http://cdn.pishow.tv/live/1393/master.m3u8",
+        "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
+      },
+      {
+        "title": "T Sports (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/TnMn5kZz8/index.m3u8"
+      },
+      {
+        "title": "T Sports HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://ay-obiram.emonsa4.workers.dev/t-sports-hd.m3u8"
+      },
+      {
+        "title": "Gazi TV (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/Ravc7gPCZpxk/index.m3u8?e=1784102565&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=36497099fc726a799b13d41016259efc"
+      }
+    ]
+  },
+  {
+    "id": "crick_1564324_20261205",
+    "category": "Cricket",
+    "event_name": "England Under-19s tour of Pakistan 2026/27",
+    "league_priority": 11,
+    "team1": "Pakistan Under-19s",
+    "team2": "England Under-19s",
+    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/2964.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/971.png",
+    "date": "2026-12-05",
+    "time": "10:30 AM",
+    "start_timestamp_ms": 1796445000000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "LIVE | Starts at 09:30 local time",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "PTV Sports",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://ay-obiram.emonsa4.workers.dev/ptv-sports.m3u8",
+        "referer": "https://obiramtvlive.pages.dev/"
+      },
+      {
+        "title": "PTV Sports (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen7.aynaott.com/zY3hJ7pQ2vM5gD8s/index.m3u8?e=1784102651&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&ip=52.157.32.49&token=258517a6abcacd20116947f2c3132059"
+      },
+      {
+        "title": "A sports (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/index.m3u8?e=1784102512&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=968935df4fd0678de5d7fe392c0610d9"
+      },
+      {
+        "title": "Willow Sports",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
+      },
+      {
+        "title": "Willow Sports 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/24.m3u8"
       }
     ]
   },
@@ -168,7 +216,7 @@
     "time": "05:30 AM",
     "start_timestamp_ms": 1796427000000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "260/6 | West Aust trail by 145 runs",
+    "description": "405 & 64/4 | NSW lead by 18 runs",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -179,69 +227,17 @@
         "url": "https://starsportshindiii.pages.dev/720p.m3u8"
       },
       {
-        "title": "STAR SPORTS 1 HINDI HD",
+        "title": "STAR SPORTS 1 TELUGU HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1393/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "STAR SPORTS 2 TAMIL HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1441/master.m3u8",
-        "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
-      },
-      {
-        "title": "STAR SPORTS 2 TELUGU",
+        "title": "STAR SPORTS 2 TAMIL",
         "quality": "Live",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1329/master.m3u8",
-        "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
-      },
-      {
-        "title": "Willow Sports",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "crick_1544880_20261205",
-    "category": "Cricket",
-    "event_name": "Sheffield Shield",
-    "league_priority": 14,
-    "team1": "Victoria",
-    "team2": "Queensland",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/584.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/459.png",
-    "date": "2026-12-05",
-    "time": "05:30 AM",
-    "start_timestamp_ms": 1796427000000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "127/7 | Queensland trail by 252 runs",
-    "meta_keywords": "LIVE",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Star Sports 1 Hindi",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
-      },
-      {
-        "title": "STAR SPORTS 1 HINDI HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
-        "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
-      },
-      {
-        "title": "STAR SPORTS 2 TAMIL HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1441/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1061/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -272,7 +268,7 @@
     "time": "06:00 AM",
     "start_timestamp_ms": 1796428800000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "196/7 | Tasmania trail by 85 runs",
+    "description": "221 & 0/1 | Tasmania require 317 runs",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -283,17 +279,69 @@
         "url": "https://starsportshindiii.pages.dev/720p.m3u8"
       },
       {
-        "title": "STAR SPORTS 1 HINDI HD",
+        "title": "STAR SPORTS 1 TELUGU HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1393/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "STAR SPORTS 2 TAMIL HD",
+        "title": "STAR SPORTS 2 TAMIL",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "http://cdn.pishow.tv/live/1061/master.m3u8",
+        "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
+      },
+      {
+        "title": "STAR SPORTS 2 TELUGU",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "http://cdn.pishow.tv/live/1329/master.m3u8",
+        "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
+      },
+      {
+        "title": "Willow Sports",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "crick_1543986_20261205",
+    "category": "Cricket",
+    "event_name": "Women's Big Bash League",
+    "league_priority": 14,
+    "team1": "Sydney Sixers Women",
+    "team2": "Perth Scorchers Women",
+    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/896403.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/896405.png",
+    "date": "2026-12-05",
+    "time": "02:20 PM",
+    "start_timestamp_ms": 1796458800000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "43/2 | Sixers won toss & fielded",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Star Sports 1 Hindi",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
+      },
+      {
+        "title": "STAR SPORTS 1 TELUGU HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1441/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1393/master.m3u8",
+        "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
+      },
+      {
+        "title": "STAR SPORTS 2 TAMIL",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "http://cdn.pishow.tv/live/1061/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -598,8 +646,8 @@
     "description": "The City Ground",
     "meta_keywords": "UPCOMING",
     "official_tv": [
-      "Universo",
-      "NBC"
+      "NBC",
+      "Universo"
     ],
     "stream_ads": [
       {
@@ -1171,17 +1219,17 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "SONY SPORTS TEN 2 HD",
+        "title": "SONY SPORTS TEN 5 HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/337/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/335/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "SONY SPORTS TEN 5",
+        "title": "SONY SPORTS TEN 3 HINDI",
         "quality": "Live",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/305/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/303/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -1222,17 +1270,17 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "SONY SPORTS TEN 2 HD",
+        "title": "SONY SPORTS TEN 5 HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/337/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/335/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "SONY SPORTS TEN 5",
+        "title": "SONY SPORTS TEN 3 HINDI",
         "quality": "Live",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/305/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/303/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -1273,17 +1321,17 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "SONY SPORTS TEN 2 HD",
+        "title": "SONY SPORTS TEN 5 HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/337/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/335/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "SONY SPORTS TEN 5",
+        "title": "SONY SPORTS TEN 3 HINDI",
         "quality": "Live",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/305/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/303/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -1324,17 +1372,17 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "SONY SPORTS TEN 2 HD",
+        "title": "SONY SPORTS TEN 5 HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/337/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/335/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "SONY SPORTS TEN 5",
+        "title": "SONY SPORTS TEN 3 HINDI",
         "quality": "Live",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/305/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/303/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -1375,17 +1423,17 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "SONY SPORTS TEN 2 HD",
+        "title": "SONY SPORTS TEN 5 HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/337/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/335/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "SONY SPORTS TEN 5",
+        "title": "SONY SPORTS TEN 3 HINDI",
         "quality": "Live",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/305/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/303/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -1426,17 +1474,17 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "SONY SPORTS TEN 2 HD",
+        "title": "SONY SPORTS TEN 5 HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/337/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/335/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "SONY SPORTS TEN 5",
+        "title": "SONY SPORTS TEN 3 HINDI",
         "quality": "Live",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/305/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/303/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -1477,17 +1525,17 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "SONY SPORTS TEN 2 HD",
+        "title": "SONY SPORTS TEN 5 HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/337/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/335/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "SONY SPORTS TEN 5",
+        "title": "SONY SPORTS TEN 3 HINDI",
         "quality": "Live",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/305/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/303/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -1528,17 +1576,17 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "SONY SPORTS TEN 2 HD",
+        "title": "SONY SPORTS TEN 5 HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/337/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/335/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "SONY SPORTS TEN 5",
+        "title": "SONY SPORTS TEN 3 HINDI",
         "quality": "Live",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/305/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/303/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -1579,17 +1627,17 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "SONY SPORTS TEN 2 HD",
+        "title": "SONY SPORTS TEN 5 HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/337/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/335/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "SONY SPORTS TEN 5",
+        "title": "SONY SPORTS TEN 3 HINDI",
         "quality": "Live",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/305/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/303/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -1630,17 +1678,17 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "SONY SPORTS TEN 2 HD",
+        "title": "SONY SPORTS TEN 5 HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/337/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/335/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "SONY SPORTS TEN 5",
+        "title": "SONY SPORTS TEN 3 HINDI",
         "quality": "Live",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/305/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/303/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -1681,17 +1729,17 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "SONY SPORTS TEN 2 HD",
+        "title": "SONY SPORTS TEN 5 HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/337/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/335/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "SONY SPORTS TEN 5",
+        "title": "SONY SPORTS TEN 3 HINDI",
         "quality": "Live",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/305/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/303/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -1734,17 +1782,17 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "SONY SPORTS TEN 2 HD",
+        "title": "SONY SPORTS TEN 5 HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/337/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/335/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "SONY SPORTS TEN 5",
+        "title": "SONY SPORTS TEN 3 HINDI",
         "quality": "Live",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/305/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/303/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -1752,208 +1800,6 @@
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "crick_1561102_20261205",
-    "category": "Cricket",
-    "event_name": "ICC Cricket World Cup Qualifier Play-off",
-    "league_priority": 11,
-    "team1": "Jersey",
-    "team2": "United Arab Emirates",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/218211.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/27.png",
-    "date": "2026-12-05",
-    "time": "09:30 AM",
-    "start_timestamp_ms": 1796441400000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Tribhuvan University International Cricket Ground, Kirtipur",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Star Sports 1 Hindi",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
-      },
-      {
-        "title": "STAR SPORTS 1 HINDI HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
-        "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
-      },
-      {
-        "title": "T Sports (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/TnMn5kZz8/index.m3u8"
-      },
-      {
-        "title": "T Sports HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "https://ay-obiram.emonsa4.workers.dev/t-sports-hd.m3u8"
-      },
-      {
-        "title": "Gazi TV (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/Ravc7gPCZpxk/index.m3u8?e=1784102565&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=36497099fc726a799b13d41016259efc"
-      }
-    ]
-  },
-  {
-    "id": "crick_1561103_20261205",
-    "category": "Cricket",
-    "event_name": "ICC Cricket World Cup Qualifier Play-off",
-    "league_priority": 11,
-    "team1": "Canada",
-    "team2": "Kuwait",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/17.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/38.png",
-    "date": "2026-12-05",
-    "time": "09:30 AM",
-    "start_timestamp_ms": 1796441400000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Mulpani Cricket Ground",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Star Sports 1 Hindi",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
-      },
-      {
-        "title": "STAR SPORTS 1 HINDI HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
-        "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
-      },
-      {
-        "title": "T Sports (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/TnMn5kZz8/index.m3u8"
-      },
-      {
-        "title": "T Sports HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "https://ay-obiram.emonsa4.workers.dev/t-sports-hd.m3u8"
-      },
-      {
-        "title": "Gazi TV (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/Ravc7gPCZpxk/index.m3u8?e=1784102565&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=36497099fc726a799b13d41016259efc"
-      }
-    ]
-  },
-  {
-    "id": "crick_1564324_20261205",
-    "category": "Cricket",
-    "event_name": "England Under-19s tour of Pakistan 2026/27",
-    "league_priority": 11,
-    "team1": "Pakistan Under-19s",
-    "team2": "England Under-19s",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/2964.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/971.png",
-    "date": "2026-12-05",
-    "time": "10:30 AM",
-    "start_timestamp_ms": 1796445000000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Rawalpindi Cricket Stadium",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "PTV Sports",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://ay-obiram.emonsa4.workers.dev/ptv-sports.m3u8",
-        "referer": "https://obiramtvlive.pages.dev/"
-      },
-      {
-        "title": "PTV Sports (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen7.aynaott.com/zY3hJ7pQ2vM5gD8s/index.m3u8?e=1784102651&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&ip=52.157.32.49&token=258517a6abcacd20116947f2c3132059"
-      },
-      {
-        "title": "A sports (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/index.m3u8?e=1784102512&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=968935df4fd0678de5d7fe392c0610d9"
-      },
-      {
-        "title": "Willow Sports",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
-      },
-      {
-        "title": "Willow Sports 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/24.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "crick_1543986_20261205",
-    "category": "Cricket",
-    "event_name": "Women's Big Bash League",
-    "league_priority": 14,
-    "team1": "Sydney Sixers Women",
-    "team2": "Perth Scorchers Women",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/896403.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/896405.png",
-    "date": "2026-12-05",
-    "time": "02:20 PM",
-    "start_timestamp_ms": 1796458800000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "North Sydney Oval, Sydney",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Star Sports 1 Hindi",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
-      },
-      {
-        "title": "STAR SPORTS 1 HINDI HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
-        "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
-      },
-      {
-        "title": "STAR SPORTS 2 TAMIL HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1441/master.m3u8",
-        "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
-      },
-      {
-        "title": "STAR SPORTS 2 TELUGU",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1329/master.m3u8",
-        "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
-      },
-      {
-        "title": "Willow Sports",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
       }
     ]
   },
@@ -1981,10 +1827,10 @@
         "url": "https://starsportshindiii.pages.dev/720p.m3u8"
       },
       {
-        "title": "STAR SPORTS 1 HINDI HD",
+        "title": "STAR SPORTS 1 TELUGU HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1393/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -2230,6 +2076,7 @@
     "description": "Stadio Benito Stirpe",
     "meta_keywords": "UPCOMING",
     "official_tv": [
+      "CBS",
       "Paramount+"
     ],
     "stream_ads": [
@@ -2636,7 +2483,7 @@
     "time": "05:30 AM",
     "start_timestamp_ms": 1796513400000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "260/6 | West Aust trail by 145 runs",
+    "description": "405 & 64/4 | NSW lead by 18 runs",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -2647,69 +2494,17 @@
         "url": "https://starsportshindiii.pages.dev/720p.m3u8"
       },
       {
-        "title": "STAR SPORTS 1 HINDI HD",
+        "title": "STAR SPORTS 1 TELUGU HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1393/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "STAR SPORTS 2 TAMIL HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1441/master.m3u8",
-        "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
-      },
-      {
-        "title": "STAR SPORTS 2 TELUGU",
+        "title": "STAR SPORTS 2 TAMIL",
         "quality": "Live",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1329/master.m3u8",
-        "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
-      },
-      {
-        "title": "Willow Sports",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "crick_1544880_20261206",
-    "category": "Cricket",
-    "event_name": "Sheffield Shield",
-    "league_priority": 14,
-    "team1": "Victoria",
-    "team2": "Queensland",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/584.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/459.png",
-    "date": "2026-12-06",
-    "time": "05:30 AM",
-    "start_timestamp_ms": 1796513400000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "127/7 | Queensland trail by 252 runs",
-    "meta_keywords": "LIVE",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Star Sports 1 Hindi",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
-      },
-      {
-        "title": "STAR SPORTS 1 HINDI HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
-        "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
-      },
-      {
-        "title": "STAR SPORTS 2 TAMIL HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1441/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1061/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -2740,7 +2535,7 @@
     "time": "06:00 AM",
     "start_timestamp_ms": 1796515200000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "196/7 | Tasmania trail by 85 runs",
+    "description": "221 & 0/1 | Tasmania require 317 runs",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -2751,17 +2546,17 @@
         "url": "https://starsportshindiii.pages.dev/720p.m3u8"
       },
       {
-        "title": "STAR SPORTS 1 HINDI HD",
+        "title": "STAR SPORTS 1 TELUGU HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1393/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "STAR SPORTS 2 TAMIL HD",
-        "quality": "HD",
+        "title": "STAR SPORTS 2 TAMIL",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1441/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1061/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -3079,17 +2874,17 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "SONY SPORTS TEN 2 HD",
+        "title": "SONY SPORTS TEN 5 HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/337/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/335/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "SONY SPORTS TEN 5",
+        "title": "SONY SPORTS TEN 3 HINDI",
         "quality": "Live",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/305/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/303/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -3132,17 +2927,17 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "SONY SPORTS TEN 2 HD",
+        "title": "SONY SPORTS TEN 5 HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/337/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/335/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "SONY SPORTS TEN 5",
+        "title": "SONY SPORTS TEN 3 HINDI",
         "quality": "Live",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/305/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/303/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -3185,17 +2980,17 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "SONY SPORTS TEN 2 HD",
+        "title": "SONY SPORTS TEN 5 HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/337/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/335/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "SONY SPORTS TEN 5",
+        "title": "SONY SPORTS TEN 3 HINDI",
         "quality": "Live",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/305/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/303/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -3238,17 +3033,17 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "SONY SPORTS TEN 2 HD",
+        "title": "SONY SPORTS TEN 5 HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/337/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/335/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "SONY SPORTS TEN 5",
+        "title": "SONY SPORTS TEN 3 HINDI",
         "quality": "Live",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/305/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/303/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -3291,17 +3086,17 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "SONY SPORTS TEN 2 HD",
+        "title": "SONY SPORTS TEN 5 HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/337/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/335/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "SONY SPORTS TEN 5",
+        "title": "SONY SPORTS TEN 3 HINDI",
         "quality": "Live",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/305/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/303/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -3438,10 +3233,10 @@
         "url": "https://starsportshindiii.pages.dev/720p.m3u8"
       },
       {
-        "title": "STAR SPORTS 1 HINDI HD",
+        "title": "STAR SPORTS 1 TELUGU HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1393/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -3488,10 +3283,10 @@
         "url": "https://starsportshindiii.pages.dev/720p.m3u8"
       },
       {
-        "title": "STAR SPORTS 1 HINDI HD",
+        "title": "STAR SPORTS 1 TELUGU HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1393/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -3538,10 +3333,10 @@
         "url": "https://starsportshindiii.pages.dev/720p.m3u8"
       },
       {
-        "title": "STAR SPORTS 1 HINDI HD",
+        "title": "STAR SPORTS 1 TELUGU HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1393/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -3588,10 +3383,10 @@
         "url": "https://starsportshindiii.pages.dev/720p.m3u8"
       },
       {
-        "title": "STAR SPORTS 1 HINDI HD",
+        "title": "STAR SPORTS 1 TELUGU HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1393/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -3638,10 +3433,10 @@
         "url": "https://starsportshindiii.pages.dev/720p.m3u8"
       },
       {
-        "title": "STAR SPORTS 1 HINDI HD",
+        "title": "STAR SPORTS 1 TELUGU HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1393/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -4610,10 +4405,10 @@
         "url": "https://starsportshindiii.pages.dev/720p.m3u8"
       },
       {
-        "title": "STAR SPORTS 1 HINDI HD",
+        "title": "STAR SPORTS 1 TELUGU HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1393/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -4660,10 +4455,10 @@
         "url": "https://starsportshindiii.pages.dev/720p.m3u8"
       },
       {
-        "title": "STAR SPORTS 1 HINDI HD",
+        "title": "STAR SPORTS 1 TELUGU HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1393/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -4809,10 +4604,10 @@
         "url": "https://starsportshindiii.pages.dev/720p.m3u8"
       },
       {
-        "title": "STAR SPORTS 1 HINDI HD",
+        "title": "STAR SPORTS 1 TELUGU HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1393/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -5122,17 +4917,17 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "SONY SPORTS TEN 2 HD",
+        "title": "SONY SPORTS TEN 5 HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/337/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/335/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "SONY SPORTS TEN 5",
+        "title": "SONY SPORTS TEN 3 HINDI",
         "quality": "Live",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/305/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/303/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -5175,17 +4970,17 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "SONY SPORTS TEN 2 HD",
+        "title": "SONY SPORTS TEN 5 HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/337/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/335/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "SONY SPORTS TEN 5",
+        "title": "SONY SPORTS TEN 3 HINDI",
         "quality": "Live",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/305/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/303/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -5228,17 +5023,17 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "SONY SPORTS TEN 2 HD",
+        "title": "SONY SPORTS TEN 5 HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/337/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/335/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "SONY SPORTS TEN 5",
+        "title": "SONY SPORTS TEN 3 HINDI",
         "quality": "Live",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/305/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/303/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -5310,10 +5105,10 @@
         "url": "https://starsportshindiii.pages.dev/720p.m3u8"
       },
       {
-        "title": "STAR SPORTS 1 HINDI HD",
+        "title": "STAR SPORTS 1 TELUGU HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1393/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -5869,17 +5664,17 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "SONY SPORTS TEN 2 HD",
+        "title": "SONY SPORTS TEN 5 HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/337/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/335/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "SONY SPORTS TEN 5",
+        "title": "SONY SPORTS TEN 3 HINDI",
         "quality": "Live",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/305/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/303/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -5922,17 +5717,17 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "SONY SPORTS TEN 2 HD",
+        "title": "SONY SPORTS TEN 5 HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/337/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/335/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "SONY SPORTS TEN 5",
+        "title": "SONY SPORTS TEN 3 HINDI",
         "quality": "Live",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/305/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/303/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -5975,17 +5770,17 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "SONY SPORTS TEN 2 HD",
+        "title": "SONY SPORTS TEN 5 HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/337/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/335/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "SONY SPORTS TEN 5",
+        "title": "SONY SPORTS TEN 3 HINDI",
         "quality": "Live",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/305/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/303/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -6028,17 +5823,17 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "SONY SPORTS TEN 2 HD",
+        "title": "SONY SPORTS TEN 5 HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/337/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/335/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "SONY SPORTS TEN 5",
+        "title": "SONY SPORTS TEN 3 HINDI",
         "quality": "Live",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/305/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/303/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -6081,17 +5876,17 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "SONY SPORTS TEN 2 HD",
+        "title": "SONY SPORTS TEN 5 HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/337/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/335/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "SONY SPORTS TEN 5",
+        "title": "SONY SPORTS TEN 3 HINDI",
         "quality": "Live",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/305/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/303/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -6134,17 +5929,17 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "SONY SPORTS TEN 2 HD",
+        "title": "SONY SPORTS TEN 5 HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/337/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/335/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "SONY SPORTS TEN 5",
+        "title": "SONY SPORTS TEN 3 HINDI",
         "quality": "Live",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/305/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/303/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -6187,17 +5982,17 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "SONY SPORTS TEN 2 HD",
+        "title": "SONY SPORTS TEN 5 HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/337/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/335/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "SONY SPORTS TEN 5",
+        "title": "SONY SPORTS TEN 3 HINDI",
         "quality": "Live",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/305/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/303/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -6240,17 +6035,17 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "SONY SPORTS TEN 2 HD",
+        "title": "SONY SPORTS TEN 5 HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/337/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/335/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "SONY SPORTS TEN 5",
+        "title": "SONY SPORTS TEN 3 HINDI",
         "quality": "Live",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/305/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/303/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -6293,17 +6088,17 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "SONY SPORTS TEN 2 HD",
+        "title": "SONY SPORTS TEN 5 HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/337/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/335/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "SONY SPORTS TEN 5",
+        "title": "SONY SPORTS TEN 3 HINDI",
         "quality": "Live",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/305/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/303/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -6387,10 +6182,10 @@
         "url": "https://starsportshindiii.pages.dev/720p.m3u8"
       },
       {
-        "title": "STAR SPORTS 1 HINDI HD",
+        "title": "STAR SPORTS 1 TELUGU HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1393/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -6437,10 +6232,10 @@
         "url": "https://starsportshindiii.pages.dev/720p.m3u8"
       },
       {
-        "title": "STAR SPORTS 1 HINDI HD",
+        "title": "STAR SPORTS 1 TELUGU HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1393/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -6487,10 +6282,10 @@
         "url": "https://starsportshindiii.pages.dev/720p.m3u8"
       },
       {
-        "title": "STAR SPORTS 1 HINDI HD",
+        "title": "STAR SPORTS 1 TELUGU HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1393/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -6587,10 +6382,10 @@
         "url": "https://starsportshindiii.pages.dev/720p.m3u8"
       },
       {
-        "title": "STAR SPORTS 1 HINDI HD",
+        "title": "STAR SPORTS 1 TELUGU HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1393/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -6637,10 +6432,10 @@
         "url": "https://starsportshindiii.pages.dev/720p.m3u8"
       },
       {
-        "title": "STAR SPORTS 1 HINDI HD",
+        "title": "STAR SPORTS 1 TELUGU HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1393/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -6687,17 +6482,17 @@
         "url": "https://starsportshindiii.pages.dev/720p.m3u8"
       },
       {
-        "title": "STAR SPORTS 1 HINDI HD",
+        "title": "STAR SPORTS 1 TELUGU HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1393/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "STAR SPORTS 2 TAMIL HD",
-        "quality": "HD",
+        "title": "STAR SPORTS 2 TAMIL",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1441/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1061/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -6739,17 +6534,17 @@
         "url": "https://starsportshindiii.pages.dev/720p.m3u8"
       },
       {
-        "title": "STAR SPORTS 1 HINDI HD",
+        "title": "STAR SPORTS 1 TELUGU HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1393/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "STAR SPORTS 2 TAMIL HD",
-        "quality": "HD",
+        "title": "STAR SPORTS 2 TAMIL",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1441/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1061/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -6999,17 +6794,17 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "SONY SPORTS TEN 2 HD",
+        "title": "SONY SPORTS TEN 5 HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/337/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/335/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "SONY SPORTS TEN 5",
+        "title": "SONY SPORTS TEN 3 HINDI",
         "quality": "Live",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/305/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/303/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -7052,17 +6847,17 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "SONY SPORTS TEN 2 HD",
+        "title": "SONY SPORTS TEN 5 HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/337/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/335/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "SONY SPORTS TEN 5",
+        "title": "SONY SPORTS TEN 3 HINDI",
         "quality": "Live",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/305/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/303/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -7105,17 +6900,17 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "SONY SPORTS TEN 2 HD",
+        "title": "SONY SPORTS TEN 5 HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/337/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/335/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "SONY SPORTS TEN 5",
+        "title": "SONY SPORTS TEN 3 HINDI",
         "quality": "Live",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/305/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/303/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -7158,17 +6953,17 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "SONY SPORTS TEN 2 HD",
+        "title": "SONY SPORTS TEN 5 HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/337/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/335/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "SONY SPORTS TEN 5",
+        "title": "SONY SPORTS TEN 3 HINDI",
         "quality": "Live",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/305/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/303/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -7211,17 +7006,17 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "SONY SPORTS TEN 2 HD",
+        "title": "SONY SPORTS TEN 5 HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/337/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/335/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "SONY SPORTS TEN 5",
+        "title": "SONY SPORTS TEN 3 HINDI",
         "quality": "Live",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/305/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/303/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -7264,17 +7059,17 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "SONY SPORTS TEN 2 HD",
+        "title": "SONY SPORTS TEN 5 HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/337/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/335/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "SONY SPORTS TEN 5",
+        "title": "SONY SPORTS TEN 3 HINDI",
         "quality": "Live",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/305/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/303/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -7317,17 +7112,17 @@
         "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "SONY SPORTS TEN 2 HD",
+        "title": "SONY SPORTS TEN 5 HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/337/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/335/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "SONY SPORTS TEN 5",
+        "title": "SONY SPORTS TEN 3 HINDI",
         "quality": "Live",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/305/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/303/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -8271,10 +8066,10 @@
         "url": "https://starsportshindiii.pages.dev/720p.m3u8"
       },
       {
-        "title": "STAR SPORTS 1 HINDI HD",
+        "title": "STAR SPORTS 1 TELUGU HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1393/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -8370,10 +8165,10 @@
         "url": "https://starsportshindiii.pages.dev/720p.m3u8"
       },
       {
-        "title": "STAR SPORTS 1 HINDI HD",
+        "title": "STAR SPORTS 1 TELUGU HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1393/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -8420,10 +8215,10 @@
         "url": "https://starsportshindiii.pages.dev/720p.m3u8"
       },
       {
-        "title": "STAR SPORTS 1 HINDI HD",
+        "title": "STAR SPORTS 1 TELUGU HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1393/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -8470,10 +8265,10 @@
         "url": "https://starsportshindiii.pages.dev/720p.m3u8"
       },
       {
-        "title": "STAR SPORTS 1 HINDI HD",
+        "title": "STAR SPORTS 1 TELUGU HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1393/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -8569,10 +8364,10 @@
         "url": "https://starsportshindiii.pages.dev/720p.m3u8"
       },
       {
-        "title": "STAR SPORTS 1 HINDI HD",
+        "title": "STAR SPORTS 1 TELUGU HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1393/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -8818,17 +8613,17 @@
         "url": "https://starsportshindiii.pages.dev/720p.m3u8"
       },
       {
-        "title": "STAR SPORTS 1 HINDI HD",
+        "title": "STAR SPORTS 1 TELUGU HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1393/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "STAR SPORTS 2 TAMIL HD",
-        "quality": "HD",
+        "title": "STAR SPORTS 2 TAMIL",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1441/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1061/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -8870,17 +8665,17 @@
         "url": "https://starsportshindiii.pages.dev/720p.m3u8"
       },
       {
-        "title": "STAR SPORTS 1 HINDI HD",
+        "title": "STAR SPORTS 1 TELUGU HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1393/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "STAR SPORTS 2 TAMIL HD",
-        "quality": "HD",
+        "title": "STAR SPORTS 2 TAMIL",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1441/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1061/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -9821,10 +9616,10 @@
         "url": "https://starsportshindiii.pages.dev/720p.m3u8"
       },
       {
-        "title": "STAR SPORTS 1 HINDI HD",
+        "title": "STAR SPORTS 1 TELUGU HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1393/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -9871,10 +9666,10 @@
         "url": "https://starsportshindiii.pages.dev/720p.m3u8"
       },
       {
-        "title": "STAR SPORTS 1 HINDI HD",
+        "title": "STAR SPORTS 1 TELUGU HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1393/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -9921,10 +9716,10 @@
         "url": "https://starsportshindiii.pages.dev/720p.m3u8"
       },
       {
-        "title": "STAR SPORTS 1 HINDI HD",
+        "title": "STAR SPORTS 1 TELUGU HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1393/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -11037,10 +10832,10 @@
         "url": "https://starsportshindiii.pages.dev/720p.m3u8"
       },
       {
-        "title": "STAR SPORTS 1 HINDI HD",
+        "title": "STAR SPORTS 1 TELUGU HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1393/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -11087,10 +10882,10 @@
         "url": "https://starsportshindiii.pages.dev/720p.m3u8"
       },
       {
-        "title": "STAR SPORTS 1 HINDI HD",
+        "title": "STAR SPORTS 1 TELUGU HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1393/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -11137,10 +10932,10 @@
         "url": "https://starsportshindiii.pages.dev/720p.m3u8"
       },
       {
-        "title": "STAR SPORTS 1 HINDI HD",
+        "title": "STAR SPORTS 1 TELUGU HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1393/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -11187,10 +10982,10 @@
         "url": "https://starsportshindiii.pages.dev/720p.m3u8"
       },
       {
-        "title": "STAR SPORTS 1 HINDI HD",
+        "title": "STAR SPORTS 1 TELUGU HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1393/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -11286,17 +11081,17 @@
         "url": "https://starsportshindiii.pages.dev/720p.m3u8"
       },
       {
-        "title": "STAR SPORTS 1 HINDI HD",
+        "title": "STAR SPORTS 1 TELUGU HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1393/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
-        "title": "STAR SPORTS 2 TAMIL HD",
-        "quality": "HD",
+        "title": "STAR SPORTS 2 TAMIL",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1441/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1061/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {
@@ -11338,10 +11133,10 @@
         "url": "https://starsportshindiii.pages.dev/720p.m3u8"
       },
       {
-        "title": "STAR SPORTS 1 HINDI HD",
+        "title": "STAR SPORTS 1 TELUGU HD",
         "quality": "HD",
         "type": "m3u8",
-        "url": "http://cdn.pishow.tv/live/1165/master.m3u8",
+        "url": "http://cdn.pishow.tv/live/1393/master.m3u8",
         "user_agent": "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
       },
       {

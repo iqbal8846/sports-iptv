@@ -1,299 +1,5 @@
 [
   {
-    "id": "crick_1545782_20261216",
-    "category": "Cricket",
-    "event_name": "Women's National Cricket League",
-    "league_priority": 11,
-    "team1": "South Australia Women",
-    "team2": "Western Australia Women",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/532.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/630.png",
-    "date": "2026-12-16",
-    "time": "06:00 AM",
-    "start_timestamp_ms": 1797379200000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "LIVE | Starts at 10:30 local time",
-    "meta_keywords": "LIVE",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Star Sports 1 Hindi (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/index.m3u8"
-      },
-      {
-        "title": "Willow Sports",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
-      },
-      {
-        "title": "Willow Sports 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/24.m3u8"
-      },
-      {
-        "title": "TNT Sports 1 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
-      },
-      {
-        "title": "PTV Sports (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen7.aynaott.com/zY3hJ7pQ2vM5gD8s/index.m3u8?e=1784102651&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&ip=52.157.32.49&token=258517a6abcacd20116947f2c3132059"
-      }
-    ]
-  },
-  {
-    "id": "crick_1566126_20261216",
-    "category": "Cricket",
-    "event_name": "Under-19 Women's T20 Asia Cup",
-    "league_priority": 11,
-    "team1": "United Arab Emirates Women Under-19s",
-    "team2": "Bangladesh Women Under-19s",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/1336143.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/1336139.png",
-    "date": "2026-12-16",
-    "time": "11:00 AM",
-    "start_timestamp_ms": 1797397200000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "89/6 | UAE-WMN U19 won toss & fielded",
-    "meta_keywords": "LIVE",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Star Sports 1 Hindi (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/index.m3u8"
-      },
-      {
-        "title": "T Sports (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://27.124.71.27/T-Sports/index.m3u8"
-      },
-      {
-        "title": "T Sports HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "https://ay-obiram.emonsa4.workers.dev/t-sports-hd.m3u8"
-      },
-      {
-        "title": "Gazi TV",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8"
-      },
-      {
-        "title": "Gazi TV (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/Ravc7gPCZpxk/index.m3u8?e=1784102565&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=36497099fc726a799b13d41016259efc"
-      }
-    ]
-  },
-  {
-    "id": "crick_1543893_20261216",
-    "category": "Cricket",
-    "event_name": "India Women tour of South Africa 2026/27",
-    "league_priority": 11,
-    "team1": "South Africa Women",
-    "team2": "India Women",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/3328.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/1812.png",
-    "date": "2026-12-16",
-    "time": "02:00 PM",
-    "start_timestamp_ms": 1797408000000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Boland Park, Paarl",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Star Sports 1 Hindi (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/index.m3u8"
-      },
-      {
-        "title": "Willow Sports",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
-      },
-      {
-        "title": "Willow Sports 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/24.m3u8"
-      },
-      {
-        "title": "T Sports (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://27.124.71.27/T-Sports/index.m3u8"
-      },
-      {
-        "title": "T Sports HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "https://ay-obiram.emonsa4.workers.dev/t-sports-hd.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "crick_1529236_20261216",
-    "category": "Cricket",
-    "event_name": "Sri Lanka tour of India 2026/27",
-    "league_priority": 11,
-    "team1": "India",
-    "team2": "Sri Lanka",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/6.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/8.png",
-    "date": "2026-12-16",
-    "time": "02:30 PM",
-    "start_timestamp_ms": 1797409800000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "M.Chinnaswamy Stadium, Bengaluru",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Star Sports 1 Hindi (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/index.m3u8"
-      },
-      {
-        "title": "DD Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8"
-      },
-      {
-        "title": "DD Sports HD",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://cdn.pishow.tv/ott/live/1161/master.m3u8"
-      },
-      {
-        "title": "Willow Sports",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
-      },
-      {
-        "title": "Willow Sports 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/24.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "crick_1566127_20261216",
-    "category": "Cricket",
-    "event_name": "Under-19 Women's T20 Asia Cup",
-    "league_priority": 11,
-    "team1": "Nepal Women Under-19s",
-    "team2": "Sri Lanka Women Under-19s",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/385281.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/1336146.png",
-    "date": "2026-12-16",
-    "time": "03:00 PM",
-    "start_timestamp_ms": 1797411600000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "ICC Academy Ground No 2, Dubai",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Star Sports 1 Hindi (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/index.m3u8"
-      },
-      {
-        "title": "T Sports (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://27.124.71.27/T-Sports/index.m3u8"
-      },
-      {
-        "title": "T Sports HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "https://ay-obiram.emonsa4.workers.dev/t-sports-hd.m3u8"
-      },
-      {
-        "title": "Gazi TV",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8"
-      },
-      {
-        "title": "Gazi TV (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/Ravc7gPCZpxk/index.m3u8?e=1784102565&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=36497099fc726a799b13d41016259efc"
-      }
-    ]
-  },
-  {
-    "id": "crick_1545500_20261216",
-    "category": "Cricket",
-    "event_name": "Big Bash League",
-    "league_priority": 14,
-    "team1": "Sydney Thunder",
-    "team2": "Adelaide Strikers",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/509674.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/509667.png",
-    "date": "2026-12-16",
-    "time": "02:15 PM",
-    "start_timestamp_ms": 1797408900000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Manuka Oval, Canberra",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Star Sports 1 Hindi (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/index.m3u8"
-      },
-      {
-        "title": "Star Sports 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/6.m3u8"
-      },
-      {
-        "title": "Star Sports 2 Telugu (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://real-vk.proxy.nellaiiptv.com/SDMEDIA/index.m3u8"
-      },
-      {
-        "title": "Willow Sports",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
-      },
-      {
-        "title": "Willow Sports 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/24.m3u8"
-      }
-    ]
-  },
-  {
     "id": "crick_1557473_20261216",
     "category": "Cricket",
     "event_name": "International League T20",
@@ -306,8 +12,8 @@
     "time": "08:30 PM",
     "start_timestamp_ms": 1797431400000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Zayed Cricket Stadium, Abu Dhabi",
-    "meta_keywords": "UPCOMING",
+    "description": "133/5 | Giants require 88 runs",
+    "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
       {
@@ -339,104 +45,6 @@
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/24.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401900853_20261216",
-    "category": "Football",
-    "event_name": "Saudi Pro League",
-    "league_priority": 21,
-    "team1": "Al Fateh",
-    "team2": "Al Kholood",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/13033.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/22028.png",
-    "date": "2026-12-16",
-    "time": "08:30 PM",
-    "start_timestamp_ms": 1797431400000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Al Fateh Club Stadium",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Sony Ten Sports 1 HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
-      },
-      {
-        "title": "Fox Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8"
-      },
-      {
-        "title": "Fox Sports 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen7.aynaott.com/foxsports2/index.m3u8?e=1784102513&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=d99d64707b3804bb93d8e2a7dc7c2ec3"
-      },
-      {
-        "title": "T Sports (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://27.124.71.27/T-Sports/index.m3u8"
-      },
-      {
-        "title": "T Sports HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "https://ay-obiram.emonsa4.workers.dev/t-sports-hd.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401900847_20261216",
-    "category": "Football",
-    "event_name": "Saudi Pro League",
-    "league_priority": 21,
-    "team1": "Al Shabab",
-    "team2": "Neom SC",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/793.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/130899.png",
-    "date": "2026-12-16",
-    "time": "08:45 PM",
-    "start_timestamp_ms": 1797432300000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Al-Shabab Club Stadium",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Sony Ten Sports 1 HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
-      },
-      {
-        "title": "Fox Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8"
-      },
-      {
-        "title": "Fox Sports 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen7.aynaott.com/foxsports2/index.m3u8?e=1784102513&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=d99d64707b3804bb93d8e2a7dc7c2ec3"
-      },
-      {
-        "title": "T Sports (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://27.124.71.27/T-Sports/index.m3u8"
-      },
-      {
-        "title": "T Sports HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "https://ay-obiram.emonsa4.workers.dev/t-sports-hd.m3u8"
       }
     ]
   },
@@ -453,8 +61,8 @@
     "time": "10:00 PM",
     "start_timestamp_ms": 1797436800000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Al Majma'a Sport City Stadium",
-    "meta_keywords": "UPCOMING",
+    "description": "2 : 4 | 84'",
+    "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
       {
@@ -486,104 +94,6 @@
         "quality": "BDIX · HD",
         "type": "m3u8",
         "url": "https://ay-obiram.emonsa4.workers.dev/t-sports-hd.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401925387_20261216",
-    "category": "Football",
-    "event_name": "Indian Super League (ISL)",
-    "league_priority": 22,
-    "team1": "Chennaiyin FC",
-    "team2": "Inter Kashi",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/18000.png",
-    "logo2": "",
-    "date": "2026-12-16",
-    "time": "05:30 PM",
-    "start_timestamp_ms": 1797420600000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Jawaharlal Nehru Stadium (Chenna",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Star Sports 1 Hindi (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/index.m3u8"
-      },
-      {
-        "title": "Star Sports 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/6.m3u8"
-      },
-      {
-        "title": "Star Sports 2 Telugu (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://real-vk.proxy.nellaiiptv.com/SDMEDIA/index.m3u8"
-      },
-      {
-        "title": "DD Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8"
-      },
-      {
-        "title": "DD Sports HD",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://cdn.pishow.tv/ott/live/1161/master.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401925386_20261216",
-    "category": "Football",
-    "event_name": "Indian Super League (ISL)",
-    "league_priority": 22,
-    "team1": "Odisha FC",
-    "team2": "Sporting Club Delhi",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/17998.png",
-    "logo2": "",
-    "date": "2026-12-16",
-    "time": "08:00 PM",
-    "start_timestamp_ms": 1797429600000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Kalinga Stadium",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Star Sports 1 Hindi (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/index.m3u8"
-      },
-      {
-        "title": "Star Sports 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/6.m3u8"
-      },
-      {
-        "title": "Star Sports 2 Telugu (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://real-vk.proxy.nellaiiptv.com/SDMEDIA/index.m3u8"
-      },
-      {
-        "title": "DD Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8"
-      },
-      {
-        "title": "DD Sports HD",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://cdn.pishow.tv/ott/live/1161/master.m3u8"
       }
     ]
   },
@@ -729,16 +239,16 @@
         "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       },
       {
-        "title": "Eurosport 1 Germany",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "http://90.183.52.46:4000/play/a06v/index.m3u8"
-      },
-      {
         "title": "Eurosport 1 Czechia",
         "quality": "Live",
         "type": "m3u8",
         "url": "http://88.212.7.14/live/test_esp1_hevc_tizen/playlist.m3u8"
+      },
+      {
+        "title": "Eurosport 1 Germany",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "http://90.183.52.46:4000/play/a06v/index.m3u8"
       }
     ]
   },
@@ -774,16 +284,16 @@
         "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       },
       {
-        "title": "Eurosport 1 Germany",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "http://90.183.52.46:4000/play/a06v/index.m3u8"
-      },
-      {
         "title": "Eurosport 1 Czechia",
         "quality": "Live",
         "type": "m3u8",
         "url": "http://88.212.7.14/live/test_esp1_hevc_tizen/playlist.m3u8"
+      },
+      {
+        "title": "Eurosport 1 Germany",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "http://90.183.52.46:4000/play/a06v/index.m3u8"
       }
     ]
   },
@@ -820,16 +330,16 @@
         "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       },
       {
-        "title": "Eurosport 1 Germany",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "http://90.183.52.46:4000/play/a06v/index.m3u8"
-      },
-      {
         "title": "Eurosport 1 Czechia",
         "quality": "Live",
         "type": "m3u8",
         "url": "http://88.212.7.14/live/test_esp1_hevc_tizen/playlist.m3u8"
+      },
+      {
+        "title": "Eurosport 1 Germany",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "http://90.183.52.46:4000/play/a06v/index.m3u8"
       }
     ]
   },
@@ -865,16 +375,16 @@
         "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       },
       {
-        "title": "Eurosport 1 Germany",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "http://90.183.52.46:4000/play/a06v/index.m3u8"
-      },
-      {
         "title": "Eurosport 1 Czechia",
         "quality": "Live",
         "type": "m3u8",
         "url": "http://88.212.7.14/live/test_esp1_hevc_tizen/playlist.m3u8"
+      },
+      {
+        "title": "Eurosport 1 Germany",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "http://90.183.52.46:4000/play/a06v/index.m3u8"
       }
     ]
   },
@@ -911,16 +421,16 @@
         "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       },
       {
-        "title": "Eurosport 1 Germany",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "http://90.183.52.46:4000/play/a06v/index.m3u8"
-      },
-      {
         "title": "Eurosport 1 Czechia",
         "quality": "Live",
         "type": "m3u8",
         "url": "http://88.212.7.14/live/test_esp1_hevc_tizen/playlist.m3u8"
+      },
+      {
+        "title": "Eurosport 1 Germany",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "http://90.183.52.46:4000/play/a06v/index.m3u8"
       }
     ]
   },
@@ -957,16 +467,16 @@
         "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       },
       {
-        "title": "Eurosport 1 Germany",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "http://90.183.52.46:4000/play/a06v/index.m3u8"
-      },
-      {
         "title": "Eurosport 1 Czechia",
         "quality": "Live",
         "type": "m3u8",
         "url": "http://88.212.7.14/live/test_esp1_hevc_tizen/playlist.m3u8"
+      },
+      {
+        "title": "Eurosport 1 Germany",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "http://90.183.52.46:4000/play/a06v/index.m3u8"
       }
     ]
   },
@@ -1003,16 +513,16 @@
         "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       },
       {
-        "title": "Eurosport 1 Germany",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "http://90.183.52.46:4000/play/a06v/index.m3u8"
-      },
-      {
         "title": "Eurosport 1 Czechia",
         "quality": "Live",
         "type": "m3u8",
         "url": "http://88.212.7.14/live/test_esp1_hevc_tizen/playlist.m3u8"
+      },
+      {
+        "title": "Eurosport 1 Germany",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "http://90.183.52.46:4000/play/a06v/index.m3u8"
       }
     ]
   },
@@ -1049,16 +559,16 @@
         "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       },
       {
-        "title": "Eurosport 1 Germany",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "http://90.183.52.46:4000/play/a06v/index.m3u8"
-      },
-      {
         "title": "Eurosport 1 Czechia",
         "quality": "Live",
         "type": "m3u8",
         "url": "http://88.212.7.14/live/test_esp1_hevc_tizen/playlist.m3u8"
+      },
+      {
+        "title": "Eurosport 1 Germany",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "http://90.183.52.46:4000/play/a06v/index.m3u8"
       }
     ]
   },
@@ -1094,16 +604,16 @@
         "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       },
       {
-        "title": "Eurosport 1 Germany",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "http://90.183.52.46:4000/play/a06v/index.m3u8"
-      },
-      {
         "title": "Eurosport 1 Czechia",
         "quality": "Live",
         "type": "m3u8",
         "url": "http://88.212.7.14/live/test_esp1_hevc_tizen/playlist.m3u8"
+      },
+      {
+        "title": "Eurosport 1 Germany",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "http://90.183.52.46:4000/play/a06v/index.m3u8"
       }
     ]
   },
@@ -1157,19 +667,19 @@
     ]
   },
   {
-    "id": "crick_1561121_20261217",
+    "id": "crick_1561120_20261217",
     "category": "Cricket",
     "event_name": "ICC Cricket World Cup Qualifier Play-off",
     "league_priority": 11,
-    "team1": "Canada",
-    "team2": "Jersey",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/17.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/218211.png",
+    "team1": "Italy",
+    "team2": "Kuwait",
+    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/31.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/38.png",
     "date": "2026-12-17",
     "time": "09:15 AM",
     "start_timestamp_ms": 1797477300000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Mulpani Cricket Ground",
+    "description": "Tribhuvan University International Cricket Ground, Kirtipur",
     "meta_keywords": "UPCOMING",
     "official_tv": [],
     "stream_ads": [
@@ -1206,19 +716,19 @@
     ]
   },
   {
-    "id": "crick_1561120_20261217",
+    "id": "crick_1561121_20261217",
     "category": "Cricket",
     "event_name": "ICC Cricket World Cup Qualifier Play-off",
     "league_priority": 11,
-    "team1": "Italy",
-    "team2": "Kuwait",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/31.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/38.png",
+    "team1": "Canada",
+    "team2": "Jersey",
+    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/17.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/218211.png",
     "date": "2026-12-17",
     "time": "09:15 AM",
     "start_timestamp_ms": 1797477300000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Tribhuvan University International Cricket Ground, Kirtipur",
+    "description": "Mulpani Cricket Ground",
     "meta_keywords": "UPCOMING",
     "official_tv": [],
     "stream_ads": [

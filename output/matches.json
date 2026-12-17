@@ -30,9 +30,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
       },
       {
         "title": "Willow Sports 2 (BDIX)",
@@ -61,7 +61,7 @@
     "time": "02:00 PM",
     "start_timestamp_ms": 1797494400000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "181/1 | England won toss & batted",
+    "description": "342/9 | England won toss & batted",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -79,9 +79,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
       },
       {
         "title": "Willow Sports 2 (BDIX)",
@@ -98,55 +98,6 @@
     ]
   },
   {
-    "id": "crick_1545501_20261217",
-    "category": "Cricket",
-    "event_name": "Big Bash League",
-    "league_priority": 14,
-    "team1": "Hobart Hurricanes",
-    "team2": "Brisbane Heat",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/509669.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/509668.png",
-    "date": "2026-12-17",
-    "time": "02:15 PM",
-    "start_timestamp_ms": 1797495300000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "124/4 | Heat require 34 runs",
-    "meta_keywords": "LIVE",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "155.Star Sports 1 Hindi (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://87.117.234.107:1935/live/StarSports1FHD/playlists.m3u8"
-      },
-      {
-        "title": "Star Sports 1 Hindi (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/index.m3u8"
-      },
-      {
-        "title": "Star Sports 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/6.m3u8"
-      },
-      {
-        "title": "Star Sports 2 Telugu (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://real-vk.proxy.nellaiiptv.com/SDMEDIA/index.m3u8"
-      },
-      {
-        "title": "Willow Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
-      }
-    ]
-  },
-  {
     "id": "crick_1557474_20261217",
     "category": "Cricket",
     "event_name": "International League T20",
@@ -159,8 +110,8 @@
     "time": "08:30 PM",
     "start_timestamp_ms": 1797517800000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Dubai International Cricket Stadium",
-    "meta_keywords": "UPCOMING",
+    "description": "67/6 | MI Emirates require 102 runs",
+    "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
       {
@@ -189,58 +140,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401900848_20261217",
-    "category": "Football",
-    "event_name": "Saudi Pro League",
-    "league_priority": 21,
-    "team1": "Al Riyadh",
-    "team2": "Al Ittihad",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/21965.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png",
-    "date": "2026-12-17",
-    "time": "08:45 PM",
-    "start_timestamp_ms": 1797518700000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Prince Faisal bin Fahd Stadium",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Sony Ten Sports 1 HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
-      },
-      {
-        "title": "Fox Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8"
-      },
-      {
-        "title": "Fox Sports 1 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://160.119.77.116:8081/iptv/hd-foxsports1.stream/playlist.m3u8?@ShamimHossainOfficial"
-      },
-      {
-        "title": "Fox Sports 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen7.aynaott.com/foxsports2/index.m3u8?e=1784102513&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=d99d64707b3804bb93d8e2a7dc7c2ec3"
-      },
-      {
-        "title": "151.T Sports (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://10.16.100.207:8082/sports/sportst.m3u8"
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
       }
     ]
   },
@@ -257,8 +159,8 @@
     "time": "10:00 PM",
     "start_timestamp_ms": 1797523200000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Kingdom Arena",
-    "meta_keywords": "UPCOMING",
+    "description": "0 : 0 | 70'",
+    "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
       {
@@ -290,104 +192,6 @@
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://10.16.100.207:8082/sports/sportst.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401925385_20261217",
-    "category": "Football",
-    "event_name": "Indian Super League (ISL)",
-    "league_priority": 22,
-    "team1": "Mumbai City FC",
-    "team2": "Mohun Bagan Super Giant",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/18002.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/20774.png",
-    "date": "2026-12-17",
-    "time": "05:30 PM",
-    "start_timestamp_ms": 1797507000000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Mumbai Football Arena",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "155.Star Sports 1 Hindi (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://87.117.234.107:1935/live/StarSports1FHD/playlists.m3u8"
-      },
-      {
-        "title": "Star Sports 1 Hindi (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/index.m3u8"
-      },
-      {
-        "title": "Star Sports 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/6.m3u8"
-      },
-      {
-        "title": "Star Sports 2 Telugu (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://real-vk.proxy.nellaiiptv.com/SDMEDIA/index.m3u8"
-      },
-      {
-        "title": "DD Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401925384_20261217",
-    "category": "Football",
-    "event_name": "Indian Super League (ISL)",
-    "league_priority": 22,
-    "team1": "Bengaluru FC",
-    "team2": "East Bengal FC",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/18851.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/8897.png",
-    "date": "2026-12-17",
-    "time": "08:00 PM",
-    "start_timestamp_ms": 1797516000000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Sree Kanteerava Stadium",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "155.Star Sports 1 Hindi (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://87.117.234.107:1935/live/StarSports1FHD/playlists.m3u8"
-      },
-      {
-        "title": "Star Sports 1 Hindi (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/index.m3u8"
-      },
-      {
-        "title": "Star Sports 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/6.m3u8"
-      },
-      {
-        "title": "Star Sports 2 Telugu (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://real-vk.proxy.nellaiiptv.com/SDMEDIA/index.m3u8"
-      },
-      {
-        "title": "DD Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8"
       }
     ]
   },
@@ -422,9 +226,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
       },
       {
         "title": "Willow Sports 2 (BDIX)",
@@ -453,7 +257,7 @@
     "time": "02:00 PM",
     "start_timestamp_ms": 1797580800000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "177/1 | England won toss & batted",
+    "description": "342/9 | England won toss & batted",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -471,9 +275,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
       },
       {
         "title": "Willow Sports 2 (BDIX)",
@@ -1490,9 +1294,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
       },
       {
         "title": "Willow Sports 2 (BDIX)",
@@ -1545,9 +1349,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
       },
       {
         "title": "Willow Sports 2 (BDIX)",
@@ -1686,9 +1490,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
       },
       {
         "title": "Willow Sports 2 (BDIX)",
@@ -1845,9 +1649,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
       }
     ]
   },
@@ -1894,9 +1698,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
       }
     ]
   },
@@ -2285,9 +2089,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
       },
       {
         "title": "Willow Sports 2 (BDIX)",
@@ -2316,7 +2120,7 @@
     "time": "02:00 PM",
     "start_timestamp_ms": 1797667200000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "177/1 | England won toss & batted",
+    "description": "342/9 | England won toss & batted",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -2334,9 +2138,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
       },
       {
         "title": "Willow Sports 2 (BDIX)",
@@ -3496,9 +3300,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
       }
     ]
   },
@@ -3533,9 +3337,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
       },
       {
         "title": "Willow Sports 2 (BDIX)",
@@ -3594,9 +3398,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
       }
     ]
   },
@@ -4246,9 +4050,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
       },
       {
         "title": "Willow Sports 2 (BDIX)",
@@ -4277,7 +4081,7 @@
     "time": "02:00 PM",
     "start_timestamp_ms": 1797753600000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "177/1 | England won toss & batted",
+    "description": "342/9 | England won toss & batted",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -4295,9 +4099,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
       },
       {
         "title": "Willow Sports 2 (BDIX)",
@@ -4722,9 +4526,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
       },
       {
         "title": "Willow Sports 2 (BDIX)",
@@ -4783,9 +4587,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
       }
     ]
   },
@@ -4832,9 +4636,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
       }
     ]
   },
@@ -5485,9 +5289,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
       },
       {
         "title": "Willow Sports 2 (BDIX)",
@@ -5516,7 +5320,7 @@
     "time": "02:00 PM",
     "start_timestamp_ms": 1797840000000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "177/1 | England won toss & batted",
+    "description": "342/9 | England won toss & batted",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -5534,9 +5338,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
       },
       {
         "title": "Willow Sports 2 (BDIX)",
@@ -5583,9 +5387,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
       },
       {
         "title": "Willow Sports 2 (BDIX)",
@@ -5638,9 +5442,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
       },
       {
         "title": "Willow Sports 2 (BDIX)",
@@ -5791,9 +5595,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
       }
     ]
   },
@@ -6181,9 +5985,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
       },
       {
         "title": "Willow Sports 2 (BDIX)",
@@ -6242,9 +6046,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
       }
     ]
   },
@@ -6291,9 +6095,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
       }
     ]
   },
@@ -6520,9 +6324,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
       },
       {
         "title": "Willow Sports 2 (BDIX)",
@@ -6575,9 +6379,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
       }
     ]
   },
@@ -6624,9 +6428,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
       }
     ]
   },
@@ -6673,9 +6477,9 @@
       },
       {
         "title": "Willow Sports",
-        "quality": "1080p",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
       }
     ]
   }

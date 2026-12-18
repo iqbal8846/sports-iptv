@@ -12,7 +12,7 @@
     "time": "06:30 AM",
     "start_timestamp_ms": 1797467400000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "261/5 | New Zealand won toss & batted",
+    "description": "98/2 | Australia trail by 286 runs",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -98,19 +98,117 @@
     ]
   },
   {
-    "id": "crick_1564612_20261218",
+    "id": "crick_1528712_20261218",
     "category": "Cricket",
-    "event_name": "Pakistan Women tour of West Indies 2026/27",
+    "event_name": "New Zealand tour of Australia 2026/27",
     "league_priority": 11,
-    "team1": "West Indies Women",
-    "team2": "Pakistan Women",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/3816.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/2971.png",
+    "team1": "Australia",
+    "team2": "New Zealand",
+    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/2.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/5.png",
     "date": "2026-12-18",
-    "time": "12:00 AM",
-    "start_timestamp_ms": 1797530400000,
+    "time": "06:30 AM",
+    "start_timestamp_ms": 1797553800000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "229/8 | PAK Women require 67 runs",
+    "description": "98/2 | Australia trail by 286 runs",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "155.Star Sports 1 Hindi (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://87.117.234.107:1935/live/StarSports1FHD/playlists.m3u8"
+      },
+      {
+        "title": "Star Sports 1 Hindi (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://starsportshindiii.pages.dev/index.m3u8"
+      },
+      {
+        "title": "Willow Sports",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
+      },
+      {
+        "title": "Willow Sports 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/24.m3u8"
+      },
+      {
+        "title": "TNT Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "crick_1561122_20261218",
+    "category": "Cricket",
+    "event_name": "ICC Cricket World Cup Qualifier Play-off",
+    "league_priority": 11,
+    "team1": "Nepal",
+    "team2": "Namibia",
+    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/33.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/28.png",
+    "date": "2026-12-18",
+    "time": "09:15 AM",
+    "start_timestamp_ms": 1797563700000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "24/1 | Namibia require 217 runs",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "155.Star Sports 1 Hindi (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://87.117.234.107:1935/live/StarSports1FHD/playlists.m3u8"
+      },
+      {
+        "title": "Star Sports 1 Hindi (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://starsportshindiii.pages.dev/index.m3u8"
+      },
+      {
+        "title": "151.T Sports (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://10.16.100.207:8082/sports/sportst.m3u8"
+      },
+      {
+        "title": "T Sports (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://27.124.71.27/T-Sports/index.m3u8"
+      },
+      {
+        "title": "Gazi TV (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/Ravc7gPCZpxk/index.m3u8?e=1784102565&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=36497099fc726a799b13d41016259efc"
+      }
+    ]
+  },
+  {
+    "id": "crick_1563432_20261218",
+    "category": "Cricket",
+    "event_name": "Australia Women tour of Sri Lanka 2026/27",
+    "league_priority": 11,
+    "team1": "Sri Lanka Women",
+    "team2": "Australia Women",
+    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/3621.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/238.png",
+    "date": "2026-12-18",
+    "time": "10:30 AM",
+    "start_timestamp_ms": 1797568200000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "153/1 | SL Women won toss & fielded",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -147,22 +245,34 @@
     ]
   },
   {
-    "id": "crick_1539524_20261218",
+    "id": "crick_1566128_20261218",
     "category": "Cricket",
-    "event_name": "Bangladesh Women tour of New Zealand 2026/27",
+    "event_name": "Under-19 Women's T20 Asia Cup",
     "league_priority": 11,
-    "team1": "New Zealand Women",
-    "team2": "Bangladesh Women",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/2563.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/299037.png",
+    "team1": "Pakistan Women Under-19s",
+    "team2": "Sri Lanka Women Under-19s",
+    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/1336142.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/1336146.png",
     "date": "2026-12-18",
-    "time": "04:00 AM",
-    "start_timestamp_ms": 1797544800000,
+    "time": "11:00 AM",
+    "start_timestamp_ms": 1797570000000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "173/5 | BAN Women won toss & batted",
+    "description": "66/4 | SL-WMN U19 require 18 runs",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
+      {
+        "title": "155.Star Sports 1 Hindi (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://87.117.234.107:1935/live/StarSports1FHD/playlists.m3u8"
+      },
+      {
+        "title": "Star Sports 1 Hindi (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://starsportshindiii.pages.dev/index.m3u8"
+      },
       {
         "title": "151.T Sports (BDIX)",
         "quality": "BDIX · Live",
@@ -180,67 +290,6 @@
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "https://tvsen5.aynaott.com/Ravc7gPCZpxk/index.m3u8?e=1784102565&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=36497099fc726a799b13d41016259efc"
-      },
-      {
-        "title": "Willow Sports",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
-      },
-      {
-        "title": "Willow Sports 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/24.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "crick_1528712_20261218",
-    "category": "Cricket",
-    "event_name": "New Zealand tour of Australia 2026/27",
-    "league_priority": 11,
-    "team1": "Australia",
-    "team2": "New Zealand",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/2.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/5.png",
-    "date": "2026-12-18",
-    "time": "06:30 AM",
-    "start_timestamp_ms": 1797553800000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "261/5 | New Zealand won toss & batted",
-    "meta_keywords": "LIVE",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "155.Star Sports 1 Hindi (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://87.117.234.107:1935/live/StarSports1FHD/playlists.m3u8"
-      },
-      {
-        "title": "Star Sports 1 Hindi (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/index.m3u8"
-      },
-      {
-        "title": "Willow Sports",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
-      },
-      {
-        "title": "Willow Sports 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/24.m3u8"
-      },
-      {
-        "title": "TNT Sports 1 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       }
     ]
   },
@@ -290,202 +339,6 @@
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://10.16.100.207:8082/sports/sportst.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "crick_1561122_20261218",
-    "category": "Cricket",
-    "event_name": "ICC Cricket World Cup Qualifier Play-off",
-    "league_priority": 11,
-    "team1": "Nepal",
-    "team2": "Namibia",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/33.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/28.png",
-    "date": "2026-12-18",
-    "time": "09:15 AM",
-    "start_timestamp_ms": 1797563700000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Tribhuvan University International Cricket Ground, Kirtipur",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "155.Star Sports 1 Hindi (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://87.117.234.107:1935/live/StarSports1FHD/playlists.m3u8"
-      },
-      {
-        "title": "Star Sports 1 Hindi (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/index.m3u8"
-      },
-      {
-        "title": "151.T Sports (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://10.16.100.207:8082/sports/sportst.m3u8"
-      },
-      {
-        "title": "T Sports (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://27.124.71.27/T-Sports/index.m3u8"
-      },
-      {
-        "title": "Gazi TV (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/Ravc7gPCZpxk/index.m3u8?e=1784102565&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=36497099fc726a799b13d41016259efc"
-      }
-    ]
-  },
-  {
-    "id": "crick_1561123_20261218",
-    "category": "Cricket",
-    "event_name": "ICC Cricket World Cup Qualifier Play-off",
-    "league_priority": 11,
-    "team1": "Uganda",
-    "team2": "United Arab Emirates",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/35.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/27.png",
-    "date": "2026-12-18",
-    "time": "09:15 AM",
-    "start_timestamp_ms": 1797563700000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Mulpani Cricket Ground",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "155.Star Sports 1 Hindi (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://87.117.234.107:1935/live/StarSports1FHD/playlists.m3u8"
-      },
-      {
-        "title": "Star Sports 1 Hindi (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/index.m3u8"
-      },
-      {
-        "title": "151.T Sports (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://10.16.100.207:8082/sports/sportst.m3u8"
-      },
-      {
-        "title": "T Sports (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://27.124.71.27/T-Sports/index.m3u8"
-      },
-      {
-        "title": "Gazi TV (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/Ravc7gPCZpxk/index.m3u8?e=1784102565&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=36497099fc726a799b13d41016259efc"
-      }
-    ]
-  },
-  {
-    "id": "crick_1563432_20261218",
-    "category": "Cricket",
-    "event_name": "Australia Women tour of Sri Lanka 2026/27",
-    "league_priority": 11,
-    "team1": "Sri Lanka Women",
-    "team2": "Australia Women",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/3621.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/238.png",
-    "date": "2026-12-18",
-    "time": "10:30 AM",
-    "start_timestamp_ms": 1797568200000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Rangiri Dambulla International Stadium",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Sony Ten Cricket (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/ten_cricket/playlist.m3u8"
-      },
-      {
-        "title": "TNT Sports 1 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
-      },
-      {
-        "title": "Willow Sports",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
-      },
-      {
-        "title": "Willow Sports 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/24.m3u8"
-      },
-      {
-        "title": "151.T Sports (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://10.16.100.207:8082/sports/sportst.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "crick_1566128_20261218",
-    "category": "Cricket",
-    "event_name": "Under-19 Women's T20 Asia Cup",
-    "league_priority": 11,
-    "team1": "Pakistan Women Under-19s",
-    "team2": "Sri Lanka Women Under-19s",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/1336142.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/1336146.png",
-    "date": "2026-12-18",
-    "time": "11:00 AM",
-    "start_timestamp_ms": 1797570000000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "ICC Academy Ground No 2, Dubai",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "155.Star Sports 1 Hindi (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://87.117.234.107:1935/live/StarSports1FHD/playlists.m3u8"
-      },
-      {
-        "title": "Star Sports 1 Hindi (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/index.m3u8"
-      },
-      {
-        "title": "151.T Sports (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://10.16.100.207:8082/sports/sportst.m3u8"
-      },
-      {
-        "title": "T Sports (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://27.124.71.27/T-Sports/index.m3u8"
-      },
-      {
-        "title": "Gazi TV (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/Ravc7gPCZpxk/index.m3u8?e=1784102565&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=36497099fc726a799b13d41016259efc"
       }
     ]
   },
@@ -668,16 +521,16 @@
         "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       },
       {
-        "title": "beIN Sports 1 France",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1",
         "quality": "HD",
         "type": "m3u8",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
       },
       {
         "title": "Setanta Sports 1 (BDIX)",
@@ -798,7 +651,7 @@
     "time": "06:30 AM",
     "start_timestamp_ms": 1797640200000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "261/5 | New Zealand won toss & batted",
+    "description": "98/2 | Australia trail by 286 runs",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -1167,28 +1020,28 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 1 France",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1",
         "quality": "HD",
         "type": "m3u8",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 Turk",
+        "title": "beIN Sports 1 Turk",
         "quality": "1080p",
         "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
       },
       {
         "title": "beIN Sports 2",
         "quality": "HD",
         "type": "m3u8",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 2 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
       }
     ]
   },
@@ -1218,28 +1071,28 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 1 France",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1",
         "quality": "HD",
         "type": "m3u8",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 Turk",
+        "title": "beIN Sports 1 Turk",
         "quality": "1080p",
         "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
       },
       {
         "title": "beIN Sports 2",
         "quality": "HD",
         "type": "m3u8",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 2 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
       }
     ]
   },
@@ -1267,28 +1120,28 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 1 France",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1",
         "quality": "HD",
         "type": "m3u8",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 Turk",
+        "title": "beIN Sports 1 Turk",
         "quality": "1080p",
         "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
       },
       {
         "title": "beIN Sports 2",
         "quality": "HD",
         "type": "m3u8",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 2 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
       }
     ]
   },
@@ -1316,28 +1169,28 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 1 France",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1",
         "quality": "HD",
         "type": "m3u8",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 Turk",
+        "title": "beIN Sports 1 Turk",
         "quality": "1080p",
         "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
       },
       {
         "title": "beIN Sports 2",
         "quality": "HD",
         "type": "m3u8",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 2 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
       }
     ]
   },
@@ -1368,28 +1221,28 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 1 France",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1",
         "quality": "HD",
         "type": "m3u8",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 Turk",
+        "title": "beIN Sports 1 Turk",
         "quality": "1080p",
         "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
       },
       {
         "title": "beIN Sports 2",
         "quality": "HD",
         "type": "m3u8",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 2 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
       }
     ]
   },
@@ -1417,28 +1270,28 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 1 France",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1",
         "quality": "HD",
         "type": "m3u8",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 Turk",
+        "title": "beIN Sports 1 Turk",
         "quality": "1080p",
         "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
       },
       {
         "title": "beIN Sports 2",
         "quality": "HD",
         "type": "m3u8",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 2 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
       }
     ]
   },
@@ -1468,28 +1321,28 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 1 France",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1",
         "quality": "HD",
         "type": "m3u8",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 Turk",
+        "title": "beIN Sports 1 Turk",
         "quality": "1080p",
         "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
       },
       {
         "title": "beIN Sports 2",
         "quality": "HD",
         "type": "m3u8",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 2 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
       }
     ]
   },
@@ -1517,28 +1370,28 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 1 France",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1",
         "quality": "HD",
         "type": "m3u8",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 Turk",
+        "title": "beIN Sports 1 Turk",
         "quality": "1080p",
         "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
       },
       {
         "title": "beIN Sports 2",
         "quality": "HD",
         "type": "m3u8",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 2 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
       }
     ]
   },
@@ -1568,28 +1421,28 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 1 France",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1",
         "quality": "HD",
         "type": "m3u8",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 Turk",
+        "title": "beIN Sports 1 Turk",
         "quality": "1080p",
         "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
       },
       {
         "title": "beIN Sports 2",
         "quality": "HD",
         "type": "m3u8",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 2 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
       }
     ]
   },
@@ -1620,28 +1473,28 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 1 France",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1",
         "quality": "HD",
         "type": "m3u8",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 Turk",
+        "title": "beIN Sports 1 Turk",
         "quality": "1080p",
         "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
       },
       {
         "title": "beIN Sports 2",
         "quality": "HD",
         "type": "m3u8",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 2 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
       }
     ]
   },
@@ -1671,28 +1524,28 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 1 France",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1",
         "quality": "HD",
         "type": "m3u8",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 Turk",
+        "title": "beIN Sports 1 Turk",
         "quality": "1080p",
         "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
       },
       {
         "title": "beIN Sports 2",
         "quality": "HD",
         "type": "m3u8",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 2 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
       }
     ]
   },
@@ -1722,28 +1575,28 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 1 France",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1",
         "quality": "HD",
         "type": "m3u8",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
       },
       {
-        "title": "beIN Sports 2 Turk",
+        "title": "beIN Sports 1 Turk",
         "quality": "1080p",
         "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
       },
       {
         "title": "beIN Sports 2",
         "quality": "HD",
         "type": "m3u8",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 2 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
       }
     ]
   },
@@ -1771,16 +1624,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 2 Turk",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
-      },
-      {
         "title": "beIN Sports 2",
         "quality": "HD",
         "type": "m3u8",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 2 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
       }
     ]
   },
@@ -2176,10 +2029,10 @@
         "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
       },
       {
-        "title": "beIN Sports 1 France",
-        "quality": "1080p",
+        "title": "beIN Sports 1",
+        "quality": "HD",
         "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
       }
     ]
   },
@@ -2228,10 +2081,10 @@
         "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
       },
       {
-        "title": "beIN Sports 1 France",
-        "quality": "1080p",
+        "title": "beIN Sports 1",
+        "quality": "HD",
         "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
       }
     ]
   },
@@ -2280,10 +2133,10 @@
         "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
       },
       {
-        "title": "beIN Sports 1 France",
-        "quality": "1080p",
+        "title": "beIN Sports 1",
+        "quality": "HD",
         "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
       }
     ]
   },
@@ -2319,16 +2172,16 @@
         "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       },
       {
-        "title": "beIN Sports 1 France",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1",
         "quality": "HD",
         "type": "m3u8",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
       },
       {
         "title": "Setanta Sports 1 (BDIX)",
@@ -2370,16 +2223,16 @@
         "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       },
       {
-        "title": "beIN Sports 1 France",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1",
         "quality": "HD",
         "type": "m3u8",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
       },
       {
         "title": "Setanta Sports 1 (BDIX)",
@@ -2421,16 +2274,16 @@
         "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       },
       {
-        "title": "beIN Sports 1 France",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1",
         "quality": "HD",
         "type": "m3u8",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
       },
       {
         "title": "Setanta Sports 1 (BDIX)",
@@ -2478,16 +2331,16 @@
         "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
       },
       {
-        "title": "beIN Sports 1 France",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1",
         "quality": "HD",
         "type": "m3u8",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
       }
     ]
   },
@@ -2529,16 +2382,16 @@
         "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
       },
       {
-        "title": "beIN Sports 1 France",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1",
         "quality": "HD",
         "type": "m3u8",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
       }
     ]
   },
@@ -2580,16 +2433,16 @@
         "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
       },
       {
-        "title": "beIN Sports 1 France",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1",
         "quality": "HD",
         "type": "m3u8",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
       }
     ]
   },
@@ -2631,16 +2484,16 @@
         "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
       },
       {
-        "title": "beIN Sports 1 France",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1",
         "quality": "HD",
         "type": "m3u8",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
       }
     ]
   },
@@ -2682,16 +2535,16 @@
         "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
       },
       {
-        "title": "beIN Sports 1 France",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1",
         "quality": "HD",
         "type": "m3u8",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
       }
     ]
   },
@@ -2733,16 +2586,16 @@
         "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
       },
       {
-        "title": "beIN Sports 1 France",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1",
         "quality": "HD",
         "type": "m3u8",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
       }
     ]
   },
@@ -2759,7 +2612,7 @@
     "time": "06:30 AM",
     "start_timestamp_ms": 1797726600000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "261/5 | New Zealand won toss & batted",
+    "description": "98/2 | Australia trail by 286 runs",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -3414,10 +3267,10 @@
         "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
       },
       {
-        "title": "beIN Sports 1 France",
-        "quality": "1080p",
+        "title": "beIN Sports 1",
+        "quality": "HD",
         "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
       }
     ]
   },
@@ -3466,10 +3319,10 @@
         "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
       },
       {
-        "title": "beIN Sports 1 France",
-        "quality": "1080p",
+        "title": "beIN Sports 1",
+        "quality": "HD",
         "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
       }
     ]
   },
@@ -3518,10 +3371,10 @@
         "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
       },
       {
-        "title": "beIN Sports 1 France",
-        "quality": "1080p",
+        "title": "beIN Sports 1",
+        "quality": "HD",
         "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
       }
     ]
   },
@@ -3570,10 +3423,10 @@
         "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
       },
       {
-        "title": "beIN Sports 1 France",
-        "quality": "1080p",
+        "title": "beIN Sports 1",
+        "quality": "HD",
         "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
       }
     ]
   },
@@ -3621,10 +3474,10 @@
         "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
       },
       {
-        "title": "beIN Sports 1 France",
-        "quality": "1080p",
+        "title": "beIN Sports 1",
+        "quality": "HD",
         "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
       }
     ]
   },
@@ -3660,16 +3513,16 @@
         "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       },
       {
-        "title": "beIN Sports 1 France",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1",
         "quality": "HD",
         "type": "m3u8",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
       },
       {
         "title": "Setanta Sports 1 (BDIX)",
@@ -3711,16 +3564,16 @@
         "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       },
       {
-        "title": "beIN Sports 1 France",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1",
         "quality": "HD",
         "type": "m3u8",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
       },
       {
         "title": "Setanta Sports 1 (BDIX)",
@@ -3762,16 +3615,16 @@
         "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       },
       {
-        "title": "beIN Sports 1 France",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1",
         "quality": "HD",
         "type": "m3u8",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
       },
       {
         "title": "Setanta Sports 1 (BDIX)",
@@ -3813,16 +3666,16 @@
         "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       },
       {
-        "title": "beIN Sports 1 France",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1",
         "quality": "HD",
         "type": "m3u8",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
       },
       {
         "title": "Setanta Sports 1 (BDIX)",
@@ -3864,16 +3717,16 @@
         "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       },
       {
-        "title": "beIN Sports 1 France",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1",
         "quality": "HD",
         "type": "m3u8",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
       },
       {
         "title": "Setanta Sports 1 (BDIX)",
@@ -3921,16 +3774,16 @@
         "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
       },
       {
-        "title": "beIN Sports 1 France",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1",
         "quality": "HD",
         "type": "m3u8",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
       }
     ]
   },
@@ -3972,16 +3825,16 @@
         "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
       },
       {
-        "title": "beIN Sports 1 France",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1",
         "quality": "HD",
         "type": "m3u8",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
       }
     ]
   },
@@ -3998,7 +3851,7 @@
     "time": "06:30 AM",
     "start_timestamp_ms": 1797813000000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "261/5 | New Zealand won toss & batted",
+    "description": "98/2 | Australia trail by 286 runs",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -4373,10 +4226,10 @@
         "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
       },
       {
-        "title": "beIN Sports 1 France",
-        "quality": "1080p",
+        "title": "beIN Sports 1",
+        "quality": "HD",
         "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
       }
     ]
   },
@@ -4412,16 +4265,16 @@
         "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       },
       {
-        "title": "beIN Sports 1 France",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1",
         "quality": "HD",
         "type": "m3u8",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
       },
       {
         "title": "Setanta Sports 1 (BDIX)",
@@ -4469,16 +4322,16 @@
         "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
       },
       {
-        "title": "beIN Sports 1 France",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
-      },
-      {
         "title": "beIN Sports 1",
         "quality": "HD",
         "type": "m3u8",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
       }
     ]
   },
@@ -4872,10 +4725,10 @@
         "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
       },
       {
-        "title": "beIN Sports 1 France",
-        "quality": "1080p",
+        "title": "beIN Sports 1",
+        "quality": "HD",
         "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8"
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
       }
     ]
   },
@@ -5001,16 +4854,16 @@
         "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
-        "title": "beIN Sports 2 Turk",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
-      },
-      {
         "title": "beIN Sports 2",
         "quality": "HD",
         "type": "m3u8",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 2 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
       }
     ]
   },

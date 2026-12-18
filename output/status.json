@@ -1,13 +1,13 @@
 {
-  "updated_at_bdt": "2026-12-17 11:33:29 PM (BDT / UTC+6)",
-  "updated_at_utc": "2026-12-17T17:33:29.973808+00:00",
-  "sources_scanned": 13,
-  "total_sports_candidates": 870,
+  "updated_at_bdt": "2026-12-18 07:11:07 AM (BDT / UTC+6)",
+  "updated_at_utc": "2026-12-18T01:11:07.326757+00:00",
+  "sources_scanned": 18,
+  "total_sports_candidates": 989,
   "working_counts": {
-    "sports_all": 684,
-    "football": 332,
-    "cricket": 344,
-    "bdix": 357
+    "sports_all": 804,
+    "football": 340,
+    "cricket": 352,
+    "bdix": 463
   },
   "files": {
     "sports_all": "sports_all.m3u",
@@ -18,241 +18,241 @@
     {
       "name": "Willow Sports",
       "category": "Cricket",
-      "latency_ms": 84,
+      "latency_ms": 16,
       "source": "Auto:iqbal8846/sports-iptv"
     },
     {
       "name": "Willow Sports (1080p)",
       "category": "Cricket",
-      "latency_ms": 106,
+      "latency_ms": 33,
       "source": "IPTV-Org Sports (Global)"
     },
     {
       "name": "Cricket Gold (1080p)",
       "category": "Cricket",
-      "latency_ms": 182,
-      "source": "IPTV-Org Sports (Global)"
-    },
-    {
-      "name": "CCTV-Storm Football (1080p)",
-      "category": "Football",
-      "latency_ms": 113,
-      "source": "IPTV-Org Sports (Global)"
-    },
-    {
-      "name": "FIFA+ (1080p)",
-      "category": "Football",
-      "latency_ms": 118,
+      "latency_ms": 50,
       "source": "IPTV-Org Sports (Global)"
     },
     {
       "name": "Strongman Champions League (1080p)",
       "category": "Football",
-      "latency_ms": 119,
+      "latency_ms": 20,
       "source": "IPTV-Org Sports (Global)"
     },
     {
       "name": "Strongman Champions League (720p)",
       "category": "Football",
-      "latency_ms": 147,
+      "latency_ms": 29,
       "source": "Free-TV Curated IPTV"
     },
     {
-      "name": "Golazo Network (720p)",
+      "name": "FIFA+ (1080p)",
       "category": "Football",
-      "latency_ms": 176,
-      "source": "IPTV-Org Sports (Global)"
-    },
-    {
-      "name": "FIFA+ United States (720p)",
-      "category": "Football",
-      "latency_ms": 196,
-      "source": "IPTV-Org Sports (Global)"
-    },
-    {
-      "name": "MUTV (720p)",
-      "category": "Football",
-      "latency_ms": 238,
-      "source": "IPTV-Org Sports (Global)"
-    },
-    {
-      "name": "FIFA+ Spain (720p)",
-      "category": "Football",
-      "latency_ms": 239,
-      "source": "IPTV-Org Sports (Global)"
-    },
-    {
-      "name": "FIFA+ (United States)",
-      "category": "Football",
-      "latency_ms": 241,
-      "source": "Auto:iqbal8846/sports-iptv"
-    },
-    {
-      "name": "Win+ Futbol (1080p)",
-      "category": "Football",
-      "latency_ms": 255,
-      "source": "IPTV-Org Sports (Global)"
-    },
-    {
-      "name": "FIFA+ Italy (720p)",
-      "category": "Football",
-      "latency_ms": 267,
-      "source": "IPTV-Org Sports (Global)"
-    },
-    {
-      "name": "El Canal del Futbol (576p)",
-      "category": "Football",
-      "latency_ms": 271,
-      "source": "IPTV-Org Sports (Global)"
-    },
-    {
-      "name": "Real Madrid TV (1080p)",
-      "category": "Football",
-      "latency_ms": 307,
-      "source": "IPTV-Org Sports (Global)"
-    },
-    {
-      "name": "TOP Barca (1080p)",
-      "category": "Football",
-      "latency_ms": 315,
-      "source": "Free-TV Curated IPTV"
-    },
-    {
-      "name": "FIFA+ German (720p)",
-      "category": "Football",
-      "latency_ms": 319,
-      "source": "IPTV-Org Sports (Global)"
-    },
-    {
-      "name": "Real Madrid TV English",
-      "category": "Football",
-      "latency_ms": 336,
+      "latency_ms": 31,
       "source": "IPTV-Org Sports (Global)"
     },
     {
       "name": "FIFA+ French (720p)",
       "category": "Football",
-      "latency_ms": 384,
+      "latency_ms": 31,
       "source": "IPTV-Org Sports (Global)"
     },
     {
       "name": "FIFA+ Women (720p)",
       "category": "Football",
-      "latency_ms": 387,
+      "latency_ms": 33,
       "source": "IPTV-Org Sports (Global)"
     },
     {
-      "name": "FIFA+ Portuguese (720p)",
+      "name": "FIFA+ Italy (720p)",
       "category": "Football",
-      "latency_ms": 392,
+      "latency_ms": 34,
       "source": "IPTV-Org Sports (Global)"
     },
     {
       "name": "FIFA+ Hispanic America (720p)",
       "category": "Football",
-      "latency_ms": 402,
+      "latency_ms": 51,
       "source": "IPTV-Org Sports (Global)"
     },
     {
-      "name": "Futbol (1080p)",
+      "name": "FIFA+ Portuguese (720p)",
       "category": "Football",
-      "latency_ms": 487,
+      "latency_ms": 55,
       "source": "IPTV-Org Sports (Global)"
     },
     {
-      "name": "Real Madrid TV English HD (1080p)",
+      "name": "FIFA+ United States (720p)",
       "category": "Football",
-      "latency_ms": 635,
+      "latency_ms": 78,
+      "source": "IPTV-Org Sports (Global)"
+    },
+    {
+      "name": "TOP Barca (1080p)",
+      "category": "Football",
+      "latency_ms": 85,
+      "source": "Free-TV Curated IPTV"
+    },
+    {
+      "name": "FIFA+ Spain (720p)",
+      "category": "Football",
+      "latency_ms": 114,
+      "source": "IPTV-Org Sports (Global)"
+    },
+    {
+      "name": "MUTV (720p)",
+      "category": "Football",
+      "latency_ms": 137,
       "source": "IPTV-Org Sports (Global)"
     },
     {
       "name": "CBS Sports Golazo Network (720p)",
       "category": "Football",
-      "latency_ms": 681,
+      "latency_ms": 157,
+      "source": "IPTV-Org Sports (Global)"
+    },
+    {
+      "name": "Golazo Network (720p)",
+      "category": "Football",
+      "latency_ms": 163,
+      "source": "IPTV-Org Sports (Global)"
+    },
+    {
+      "name": "FIFA+ German (720p)",
+      "category": "Football",
+      "latency_ms": 173,
+      "source": "IPTV-Org Sports (Global)"
+    },
+    {
+      "name": "Win+ Futbol (1080p)",
+      "category": "Football",
+      "latency_ms": 174,
+      "source": "IPTV-Org Sports (Global)"
+    },
+    {
+      "name": "CCTV-Storm Football (1080p)",
+      "category": "Football",
+      "latency_ms": 185,
+      "source": "IPTV-Org Sports (Global)"
+    },
+    {
+      "name": "Real Madrid TV (1080p)",
+      "category": "Football",
+      "latency_ms": 197,
+      "source": "IPTV-Org Sports (Global)"
+    },
+    {
+      "name": "Real Madrid TV English HD (1080p)",
+      "category": "Football",
+      "latency_ms": 211,
+      "source": "IPTV-Org Sports (Global)"
+    },
+    {
+      "name": "Real Madrid TV English",
+      "category": "Football",
+      "latency_ms": 232,
+      "source": "IPTV-Org Sports (Global)"
+    },
+    {
+      "name": "FIFA+ (United States)",
+      "category": "Football",
+      "latency_ms": 256,
+      "source": "Auto:iqbal8846/sports-iptv"
+    },
+    {
+      "name": "Futbol (1080p)",
+      "category": "Football",
+      "latency_ms": 359,
       "source": "IPTV-Org Sports (Global)"
     },
     {
       "name": "Radio TV Serie A",
       "category": "Football",
-      "latency_ms": 780,
+      "latency_ms": 448,
       "source": "Free-TV Curated IPTV"
     },
     {
-      "name": "Radio TV Serie A",
+      "name": "El Canal del Futbol (576p)",
       "category": "Football",
-      "latency_ms": 1864,
+      "latency_ms": 607,
       "source": "IPTV-Org Sports (Global)"
     },
     {
-      "name": "beIN SPORTS XTRA en Espanol (1080p)",
-      "category": "Multi-Sport",
-      "latency_ms": 86,
+      "name": "Radio TV Serie A",
+      "category": "Football",
+      "latency_ms": 814,
       "source": "IPTV-Org Sports (Global)"
     },
     {
       "name": "ESPN8: The Ocho (1080p)",
       "category": "Multi-Sport",
-      "latency_ms": 95,
+      "latency_ms": 11,
+      "source": "IPTV-Org Sports (Global)"
+    },
+    {
+      "name": "DD Sports (1080p)",
+      "category": "Multi-Sport",
+      "latency_ms": 13,
+      "source": "IPTV-Org Sports (Global)"
+    },
+    {
+      "name": "beIN SPORTS XTRA en Espanol (1080p)",
+      "category": "Multi-Sport",
+      "latency_ms": 19,
       "source": "IPTV-Org Sports (Global)"
     },
     {
       "name": "beIN SPORTS XTRA (1080p)",
       "category": "Multi-Sport",
-      "latency_ms": 116,
-      "source": "IPTV-Org Sports (Global)"
-    },
-    {
-      "name": "DAZN Heldinnen x Pluto TV",
-      "category": "Multi-Sport",
-      "latency_ms": 174,
-      "source": "IPTV-Org Sports (Global)"
-    },
-    {
-      "name": "Premier Sports 2 (1080p)",
-      "category": "Multi-Sport",
-      "latency_ms": 175,
-      "source": "IPTV-Org Sports (Global)"
-    },
-    {
-      "name": "DAZN Combat (684p)",
-      "category": "Multi-Sport",
-      "latency_ms": 199,
-      "source": "IPTV-Org Sports (Global)"
-    },
-    {
-      "name": "TSN The Ocho (1080p)",
-      "category": "Multi-Sport",
-      "latency_ms": 208,
-      "source": "IPTV-Org Sports (Global)"
-    },
-    {
-      "name": "AS3 Sport TV (1080p)",
-      "category": "Multi-Sport",
-      "latency_ms": 211,
+      "latency_ms": 27,
       "source": "IPTV-Org Sports (Global)"
     },
     {
       "name": "Fox Sports News (1080p)",
       "category": "Multi-Sport",
-      "latency_ms": 223,
+      "latency_ms": 40,
       "source": "IPTV-Org Sports (Global)"
     },
     {
-      "name": "ESPN 2 Latin America Colombia (1080p)",
+      "name": "T Sports 7 (240p)",
       "category": "Multi-Sport",
-      "latency_ms": 236,
+      "latency_ms": 59,
       "source": "IPTV-Org Sports (Global)"
     },
     {
-      "name": "ESPN Latin America Colombia (1080p)",
+      "name": "beIN Sports Haber",
       "category": "Multi-Sport",
-      "latency_ms": 237,
+      "latency_ms": 62,
+      "source": "Auto:iqbal8846/sports-iptv"
+    },
+    {
+      "name": "TSN The Ocho (1080p)",
+      "category": "Multi-Sport",
+      "latency_ms": 72,
       "source": "IPTV-Org Sports (Global)"
     },
     {
-      "name": "ESPN 5 Latin America (1080p)",
+      "name": "Premier Sports (1080p)",
       "category": "Multi-Sport",
-      "latency_ms": 245,
+      "latency_ms": 83,
+      "source": "IPTV-Org Sports (Global)"
+    },
+    {
+      "name": "Premier Sports 2 (1080p)",
+      "category": "Multi-Sport",
+      "latency_ms": 92,
+      "source": "IPTV-Org Sports (Global)"
+    },
+    {
+      "name": "CBS Sports HQ (720p)",
+      "category": "Multi-Sport",
+      "latency_ms": 135,
+      "source": "IPTV-Org Sports (Global)"
+    },
+    {
+      "name": "DAZN Darts x Pluto TV",
+      "category": "Multi-Sport",
+      "latency_ms": 150,
       "source": "IPTV-Org Sports (Global)"
     }
   ]

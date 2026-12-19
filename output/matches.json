@@ -12,7 +12,7 @@
     "time": "06:30 AM",
     "start_timestamp_ms": 1797553800000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "108/2 | Australia trail by 276 runs",
+    "description": "224/4 | Australia trail by 160 runs",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -98,6 +98,58 @@
     ]
   },
   {
+    "id": "foot_401938809_20261219",
+    "category": "Football",
+    "event_name": "American MLS",
+    "league_priority": 9,
+    "team1": "Vancouver Whitecaps",
+    "team2": "New England Revolution",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/9727.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/189.png",
+    "date": "2026-12-19",
+    "time": "08:00 AM",
+    "start_timestamp_ms": 1797645600000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "0 : 0 | 55'",
+    "meta_keywords": "LIVE",
+    "official_tv": [
+      "Fox",
+      "Apple TV"
+    ],
+    "stream_ads": [
+      {
+        "title": "Fox Sports 1",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8"
+      },
+      {
+        "title": "Fox Sports 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen7.aynaott.com/foxsports2/index.m3u8?e=1784102513&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=d99d64707b3804bb93d8e2a7dc7c2ec3"
+      },
+      {
+        "title": "FOX Sports (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports.m3u8"
+      },
+      {
+        "title": "TSN 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen7.aynaott.com/tsn1/index.m3u8?e=1784102517&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=875a4be5959340b6ce790a1dcac84130"
+      },
+      {
+        "title": "TSN 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen7.aynaott.com/tsn2/index.m3u8?e=1784102518&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=7cba9240a1b91322266a3f7c57824bb3"
+      }
+    ]
+  },
+  {
     "id": "crick_1528712_20261219",
     "category": "Cricket",
     "event_name": "New Zealand tour of Australia 2026/27",
@@ -110,7 +162,7 @@
     "time": "06:30 AM",
     "start_timestamp_ms": 1797640200000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "108/2 | Australia trail by 276 runs",
+    "description": "224/4 | Australia trail by 160 runs",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -1157,58 +1209,6 @@
     ]
   },
   {
-    "id": "foot_401938809_20261219",
-    "category": "Football",
-    "event_name": "American MLS",
-    "league_priority": 9,
-    "team1": "Vancouver Whitecaps",
-    "team2": "New England Revolution",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/9727.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/189.png",
-    "date": "2026-12-19",
-    "time": "08:00 AM",
-    "start_timestamp_ms": 1797645600000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "BC Place",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [
-      "Fox",
-      "Apple TV"
-    ],
-    "stream_ads": [
-      {
-        "title": "Fox Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8"
-      },
-      {
-        "title": "Fox Sports 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen7.aynaott.com/foxsports2/index.m3u8?e=1784102513&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=d99d64707b3804bb93d8e2a7dc7c2ec3"
-      },
-      {
-        "title": "FOX Sports (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports.m3u8"
-      },
-      {
-        "title": "TSN 1 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen7.aynaott.com/tsn1/index.m3u8?e=1784102517&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=875a4be5959340b6ce790a1dcac84130"
-      },
-      {
-        "title": "TSN 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen7.aynaott.com/tsn2/index.m3u8?e=1784102518&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=7cba9240a1b91322266a3f7c57824bb3"
-      }
-    ]
-  },
-  {
     "id": "crick_1529237_20261219",
     "category": "Cricket",
     "event_name": "Sri Lanka tour of India 2026/27",
@@ -1881,7 +1881,7 @@
     "time": "06:30 AM",
     "start_timestamp_ms": 1797726600000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "108/2 | Australia trail by 276 runs",
+    "description": "224/4 | Australia trail by 160 runs",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -3169,7 +3169,7 @@
     "time": "06:30 AM",
     "start_timestamp_ms": 1797813000000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "108/2 | Australia trail by 276 runs",
+    "description": "224/4 | Australia trail by 160 runs",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [

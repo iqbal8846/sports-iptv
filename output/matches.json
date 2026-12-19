@@ -61,7 +61,7 @@
     "time": "02:00 PM",
     "start_timestamp_ms": 1797580800000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "372 & 173/5 | England lead by 395 runs",
+    "description": "372 & 328/8d | South Africa require 406 runs",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -94,6 +94,613 @@
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://27.124.71.27/T-Sports/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401878740_20261219",
+    "category": "Football",
+    "event_name": "English Premier League",
+    "league_priority": 1,
+    "team1": "AFC Bournemouth",
+    "team2": "Coventry City",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+    "date": "2026-12-19",
+    "time": "09:00 PM",
+    "start_timestamp_ms": 1797692400000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "0 : 0 | 19'",
+    "meta_keywords": "LIVE",
+    "official_tv": [
+      "Peacock"
+    ],
+    "stream_ads": [
+      {
+        "title": "Star Sports Select 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/7.m3u8"
+      },
+      {
+        "title": "Star Sports Select 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/8.m3u8"
+      },
+      {
+        "title": "TNT Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401879201_20261219",
+    "category": "Football",
+    "event_name": "English Premier League",
+    "league_priority": 1,
+    "team1": "Leeds United",
+    "team2": "Fulham",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+    "date": "2026-12-19",
+    "time": "09:00 PM",
+    "start_timestamp_ms": 1797692400000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "0 : 0 | 19'",
+    "meta_keywords": "LIVE",
+    "official_tv": [
+      "USA Net",
+      "Universo"
+    ],
+    "stream_ads": [
+      {
+        "title": "Star Sports Select 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/7.m3u8"
+      },
+      {
+        "title": "Star Sports Select 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/8.m3u8"
+      },
+      {
+        "title": "TNT Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401879199_20261219",
+    "category": "Football",
+    "event_name": "English Premier League",
+    "league_priority": 1,
+    "team1": "Manchester City",
+    "team2": "Hull City",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+    "date": "2026-12-19",
+    "time": "09:00 PM",
+    "start_timestamp_ms": 1797692400000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "0 : 0 | 18'",
+    "meta_keywords": "LIVE",
+    "official_tv": [
+      "Peacock"
+    ],
+    "stream_ads": [
+      {
+        "title": "Star Sports Select 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/7.m3u8"
+      },
+      {
+        "title": "Star Sports Select 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/8.m3u8"
+      },
+      {
+        "title": "TNT Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401880086_20261219",
+    "category": "Football",
+    "event_name": "EFL Championship",
+    "league_priority": 2,
+    "team1": "Burnley",
+    "team2": "Stoke City",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/379.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/336.png",
+    "date": "2026-12-19",
+    "time": "09:00 PM",
+    "start_timestamp_ms": 1797692400000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "0 : 0 | 19'",
+    "meta_keywords": "LIVE",
+    "official_tv": [
+      "Paramount+"
+    ],
+    "stream_ads": [
+      {
+        "title": "CBS Sports Golazo Network",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 2",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 2 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401880085_20261219",
+    "category": "Football",
+    "event_name": "EFL Championship",
+    "league_priority": 2,
+    "team1": "Derby County",
+    "team2": "Lincoln City",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/374.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/314.png",
+    "date": "2026-12-19",
+    "time": "09:00 PM",
+    "start_timestamp_ms": 1797692400000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "0 : 0 | 19'",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "CBS Sports Golazo Network",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 2",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 2 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401880084_20261219",
+    "category": "Football",
+    "event_name": "EFL Championship",
+    "league_priority": 2,
+    "team1": "Middlesbrough",
+    "team2": "Portsmouth",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/369.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/385.png",
+    "date": "2026-12-19",
+    "time": "09:00 PM",
+    "start_timestamp_ms": 1797692400000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "0 : 0 | 19'",
+    "meta_keywords": "LIVE",
+    "official_tv": [
+      "Paramount+"
+    ],
+    "stream_ads": [
+      {
+        "title": "CBS Sports Golazo Network",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 2",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 2 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401880082_20261219",
+    "category": "Football",
+    "event_name": "EFL Championship",
+    "league_priority": 2,
+    "team1": "Norwich City",
+    "team2": "Wolverhampton Wanderers",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/381.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/380.png",
+    "date": "2026-12-19",
+    "time": "09:00 PM",
+    "start_timestamp_ms": 1797692400000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "0 : 1 | 18'",
+    "meta_keywords": "LIVE",
+    "official_tv": [
+      "CBSSN",
+      "Paramount+"
+    ],
+    "stream_ads": [
+      {
+        "title": "CBS Sports Golazo Network",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 2",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 2 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401880081_20261219",
+    "category": "Football",
+    "event_name": "EFL Championship",
+    "league_priority": 2,
+    "team1": "Southampton",
+    "team2": "Blackburn Rovers",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/376.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/365.png",
+    "date": "2026-12-19",
+    "time": "09:00 PM",
+    "start_timestamp_ms": 1797692400000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "1 : 1 | 18'",
+    "meta_keywords": "LIVE",
+    "official_tv": [
+      "Paramount+"
+    ],
+    "stream_ads": [
+      {
+        "title": "CBS Sports Golazo Network",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 2",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 2 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401880077_20261219",
+    "category": "Football",
+    "event_name": "EFL Championship",
+    "league_priority": 2,
+    "team1": "Wrexham",
+    "team2": "Queens Park Rangers",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/352.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/334.png",
+    "date": "2026-12-19",
+    "time": "09:00 PM",
+    "start_timestamp_ms": 1797692400000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "0 : 0 | 19'",
+    "meta_keywords": "LIVE",
+    "official_tv": [
+      "Paramount+"
+    ],
+    "stream_ads": [
+      {
+        "title": "CBS Sports Golazo Network",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 2",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 2 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401878307_20261219",
+    "category": "Football",
+    "event_name": "Scottish Premiership",
+    "league_priority": 6,
+    "team1": "Dundee United",
+    "team2": "Kilmarnock",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/264.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/260.png",
+    "date": "2026-12-19",
+    "time": "09:00 PM",
+    "start_timestamp_ms": 1797692400000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "0 : 0 | 17'",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "CBS Sports Golazo Network",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
+      },
+      {
+        "title": "Premier Sports",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+      },
+      {
+        "title": "Premier Sports 2",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401878306_20261219",
+    "category": "Football",
+    "event_name": "Scottish Premiership",
+    "league_priority": 6,
+    "team1": "Hibernian",
+    "team2": "St Johnstone",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/258.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/267.png",
+    "date": "2026-12-19",
+    "time": "09:00 PM",
+    "start_timestamp_ms": 1797692400000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "0 : 0 | 16'",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "CBS Sports Golazo Network",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
+      },
+      {
+        "title": "Premier Sports",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+      },
+      {
+        "title": "Premier Sports 2",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401878305_20261219",
+    "category": "Football",
+    "event_name": "Scottish Premiership",
+    "league_priority": 6,
+    "team1": "Motherwell",
+    "team2": "Dundee",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/266.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/261.png",
+    "date": "2026-12-19",
+    "time": "09:00 PM",
+    "start_timestamp_ms": 1797692400000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "0 : 0 | 17'",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "CBS Sports Golazo Network",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
+      },
+      {
+        "title": "Premier Sports",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+      },
+      {
+        "title": "Premier Sports 2",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401878303_20261219",
+    "category": "Football",
+    "event_name": "Scottish Premiership",
+    "league_priority": 6,
+    "team1": "St Mirren",
+    "team2": "Falkirk",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/250.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/254.png",
+    "date": "2026-12-19",
+    "time": "09:00 PM",
+    "start_timestamp_ms": 1797692400000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "1 : 0 | 19'",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "CBS Sports Golazo Network",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
+      },
+      {
+        "title": "Premier Sports",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+      },
+      {
+        "title": "Premier Sports 2",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
       }
     ]
   },
@@ -159,7 +766,7 @@
     "time": "02:00 PM",
     "start_timestamp_ms": 1797667200000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "372 & 173/5 | England lead by 395 runs",
+    "description": "372 & 328/8d | South Africa require 406 runs",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -208,7 +815,7 @@
     "time": "02:30 PM",
     "start_timestamp_ms": 1797669000000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "95/1 | India won toss & fielded",
+    "description": "311/5 | India require 60 runs",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -245,19 +852,19 @@
     ]
   },
   {
-    "id": "crick_1545503_20261219",
+    "id": "crick_1543894_20261219",
     "category": "Cricket",
-    "event_name": "Big Bash League",
-    "league_priority": 14,
-    "team1": "Sydney Thunder",
-    "team2": "Sydney Sixers",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/509674.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/509673.png",
+    "event_name": "India Women tour of South Africa 2026/27",
+    "league_priority": 11,
+    "team1": "South Africa Women",
+    "team2": "India Women",
+    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/3328.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/1812.png",
     "date": "2026-12-19",
-    "time": "02:15 PM",
-    "start_timestamp_ms": 1797668100000,
+    "time": "06:00 PM",
+    "start_timestamp_ms": 1797681600000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "132/4 | Sixers won toss & fielded",
+    "description": "341/4 | IND Women won toss & batted",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -274,56 +881,101 @@
         "url": "https://starsportshindiii.pages.dev/index.m3u8"
       },
       {
-        "title": "Star Sports 2",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "http://maxotts.maxdigitaltv.com/x-media/C250/master.m3u8"
-      },
-      {
-        "title": "Star Sports 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/6.m3u8"
-      },
-      {
         "title": "Willow Sports",
         "quality": "Live",
         "type": "m3u8",
         "url": "https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8"
+      },
+      {
+        "title": "Willow Sports 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/24.m3u8"
+      },
+      {
+        "title": "T Sports (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://27.124.71.27/T-Sports/index.m3u8"
       }
     ]
   },
   {
-    "id": "foot_401879203_20261219",
+    "id": "foot_401882757_20261219",
     "category": "Football",
-    "event_name": "English Premier League",
-    "league_priority": 1,
-    "team1": "Brentford",
-    "team2": "Newcastle United",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+    "event_name": "Spanish LaLiga",
+    "league_priority": 16,
+    "team1": "Valencia",
+    "team2": "Espanyol",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
     "date": "2026-12-19",
-    "time": "06:30 PM",
-    "start_timestamp_ms": 1797683400000,
+    "time": "09:15 PM",
+    "start_timestamp_ms": 1797693300000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Gtech Community Stadium",
-    "meta_keywords": "UPCOMING",
+    "description": "0 : 0 | 1'",
+    "meta_keywords": "LIVE",
     "official_tv": [
-      "USA Net",
-      "Universo"
+      "ESPN Deportes",
+      "ESPN+"
     ],
     "stream_ads": [
       {
-        "title": "Star Sports Select 1 (BDIX)",
-        "quality": "BDIX · Live",
+        "title": "ESPN (United States) HD",
+        "quality": "HD",
         "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/7.m3u8"
+        "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
       },
       {
-        "title": "Star Sports Select 2 (BDIX)",
-        "quality": "BDIX · Live",
+        "title": "ESPN 2 (United States)",
+        "quality": "Live",
         "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/8.m3u8"
+        "url": "http://45.188.229.33:8000/play/a1ay/index.m3u8"
+      },
+      {
+        "title": "Premier Sports",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
+      },
+      {
+        "title": "Premier Sports 2",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401874973_20261219",
+    "category": "Football",
+    "event_name": "Italian Serie A",
+    "league_priority": 18,
+    "team1": "Sassuolo",
+    "team2": "Parma",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
+    "date": "2026-12-19",
+    "time": "08:00 PM",
+    "start_timestamp_ms": 1797688800000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "0 : 1 | 61'",
+    "meta_keywords": "LIVE",
+    "official_tv": [
+      "Paramount+"
+    ],
+    "stream_ads": [
+      {
+        "title": "CBS Sports Golazo Network",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
       },
       {
         "title": "TNT Sports 1 (BDIX)",
@@ -342,45 +994,51 @@
         "quality": "HD",
         "type": "m3u8",
         "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
+      },
+      {
+        "title": "Setanta Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://cdntv.online/low/9mlxywika2/1021.m3u8"
       }
     ]
   },
   {
-    "id": "foot_401878740_20261219",
+    "id": "foot_401884698_20261219",
     "category": "Football",
-    "event_name": "English Premier League",
-    "league_priority": 1,
-    "team1": "AFC Bournemouth",
-    "team2": "Coventry City",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+    "event_name": "German Bundesliga",
+    "league_priority": 19,
+    "team1": "Bayer Leverkusen",
+    "team2": "Eintracht Frankfurt",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
     "date": "2026-12-19",
-    "time": "09:00 PM",
-    "start_timestamp_ms": 1797692400000,
+    "time": "08:30 PM",
+    "start_timestamp_ms": 1797690600000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Vitality Stadium",
-    "meta_keywords": "UPCOMING",
+    "description": "1 : 0 | HT",
+    "meta_keywords": "LIVE",
     "official_tv": [
-      "Peacock"
+      "Fandango"
     ],
     "stream_ads": [
       {
-        "title": "Star Sports Select 1 (BDIX)",
-        "quality": "BDIX · Live",
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
         "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/7.m3u8"
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
       },
       {
-        "title": "Star Sports Select 2 (BDIX)",
-        "quality": "BDIX · Live",
+        "title": "Sony Ten Sports 5 HD (BDIX)",
+        "quality": "BDIX · HD",
         "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/8.m3u8"
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "TNT Sports 1 (BDIX)",
-        "quality": "BDIX · Live",
+        "title": "ESPN (United States) HD",
+        "quality": "HD",
         "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+        "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
       },
       {
         "title": "beIN Sports 1 Turk",
@@ -397,42 +1055,41 @@
     ]
   },
   {
-    "id": "foot_401879201_20261219",
+    "id": "foot_401884696_20261219",
     "category": "Football",
-    "event_name": "English Premier League",
-    "league_priority": 1,
-    "team1": "Leeds United",
-    "team2": "Fulham",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+    "event_name": "German Bundesliga",
+    "league_priority": 19,
+    "team1": "FC Augsburg",
+    "team2": "SC Paderborn 07",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
     "date": "2026-12-19",
-    "time": "09:00 PM",
-    "start_timestamp_ms": 1797692400000,
+    "time": "08:30 PM",
+    "start_timestamp_ms": 1797690600000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Elland Road",
-    "meta_keywords": "UPCOMING",
+    "description": "0 : 1 | HT",
+    "meta_keywords": "LIVE",
     "official_tv": [
-      "USA Net",
-      "Universo"
+      "Fandango"
     ],
     "stream_ads": [
       {
-        "title": "Star Sports Select 1 (BDIX)",
-        "quality": "BDIX · Live",
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
         "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/7.m3u8"
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
       },
       {
-        "title": "Star Sports Select 2 (BDIX)",
-        "quality": "BDIX · Live",
+        "title": "Sony Ten Sports 5 HD (BDIX)",
+        "quality": "BDIX · HD",
         "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/8.m3u8"
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "TNT Sports 1 (BDIX)",
-        "quality": "BDIX · Live",
+        "title": "ESPN (United States) HD",
+        "quality": "HD",
         "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+        "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
       },
       {
         "title": "beIN Sports 1 Turk",
@@ -449,41 +1106,92 @@
     ]
   },
   {
-    "id": "foot_401879199_20261219",
+    "id": "foot_401884695_20261219",
     "category": "Football",
-    "event_name": "English Premier League",
-    "league_priority": 1,
-    "team1": "Manchester City",
-    "team2": "Hull City",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+    "event_name": "German Bundesliga",
+    "league_priority": 19,
+    "team1": "Mainz",
+    "team2": "FC Cologne",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
     "date": "2026-12-19",
-    "time": "09:00 PM",
-    "start_timestamp_ms": 1797692400000,
+    "time": "08:30 PM",
+    "start_timestamp_ms": 1797690600000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Etihad Stadium",
-    "meta_keywords": "UPCOMING",
+    "description": "2 : 1 | HT",
+    "meta_keywords": "LIVE",
     "official_tv": [
-      "Peacock"
+      "Fandango"
     ],
     "stream_ads": [
       {
-        "title": "Star Sports Select 1 (BDIX)",
-        "quality": "BDIX · Live",
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
         "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/7.m3u8"
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
       },
       {
-        "title": "Star Sports Select 2 (BDIX)",
-        "quality": "BDIX · Live",
+        "title": "Sony Ten Sports 5 HD (BDIX)",
+        "quality": "BDIX · HD",
         "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/8.m3u8"
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
       },
       {
-        "title": "TNT Sports 1 (BDIX)",
-        "quality": "BDIX · Live",
+        "title": "ESPN (United States) HD",
+        "quality": "HD",
         "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+        "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1 Turk",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
+      },
+      {
+        "title": "beIN Sports 1",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401884692_20261219",
+    "category": "Football",
+    "event_name": "German Bundesliga",
+    "league_priority": 19,
+    "team1": "SV Elversberg",
+    "team2": "Hamburg SV",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
+    "date": "2026-12-19",
+    "time": "08:30 PM",
+    "start_timestamp_ms": 1797690600000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "0 : 0 | HT",
+    "meta_keywords": "LIVE",
+    "official_tv": [
+      "Fandango"
+    ],
+    "stream_ads": [
+      {
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Ten Sports 5 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
+      },
+      {
+        "title": "ESPN (United States) HD",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
       },
       {
         "title": "beIN Sports 1 Turk",
@@ -552,862 +1260,6 @@
     ]
   },
   {
-    "id": "foot_401880088_20261219",
-    "category": "Football",
-    "event_name": "EFL Championship",
-    "league_priority": 2,
-    "team1": "Birmingham City",
-    "team2": "West Ham United",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/392.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
-    "date": "2026-12-19",
-    "time": "06:30 PM",
-    "start_timestamp_ms": 1797683400000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "St. Andrew's Stadium",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [
-      "Paramount+"
-    ],
-    "stream_ads": [
-      {
-        "title": "CBS Sports Golazo Network",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
-      },
-      {
-        "title": "beIN Sports 1 Turk",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
-      },
-      {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      },
-      {
-        "title": "beIN Sports 2",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8"
-      },
-      {
-        "title": "beIN Sports 2 Turk",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401880087_20261219",
-    "category": "Football",
-    "event_name": "EFL Championship",
-    "league_priority": 2,
-    "team1": "Bristol City",
-    "team2": "Cardiff City",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/333.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/347.png",
-    "date": "2026-12-19",
-    "time": "06:30 PM",
-    "start_timestamp_ms": 1797683400000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Ashton Gate",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "CBS Sports Golazo Network",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
-      },
-      {
-        "title": "beIN Sports 1 Turk",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
-      },
-      {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      },
-      {
-        "title": "beIN Sports 2",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8"
-      },
-      {
-        "title": "beIN Sports 2 Turk",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401880083_20261219",
-    "category": "Football",
-    "event_name": "EFL Championship",
-    "league_priority": 2,
-    "team1": "Millwall",
-    "team2": "Charlton Athletic",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/391.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/372.png",
-    "date": "2026-12-19",
-    "time": "06:30 PM",
-    "start_timestamp_ms": 1797683400000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "The Den",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "CBS Sports Golazo Network",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
-      },
-      {
-        "title": "beIN Sports 1 Turk",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
-      },
-      {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      },
-      {
-        "title": "beIN Sports 2",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8"
-      },
-      {
-        "title": "beIN Sports 2 Turk",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401880080_20261219",
-    "category": "Football",
-    "event_name": "EFL Championship",
-    "league_priority": 2,
-    "team1": "Swansea City",
-    "team2": "Preston North End",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/318.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/394.png",
-    "date": "2026-12-19",
-    "time": "06:30 PM",
-    "start_timestamp_ms": 1797683400000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Swansea.com Stadium",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [
-      "CBSSN",
-      "Paramount+"
-    ],
-    "stream_ads": [
-      {
-        "title": "CBS Sports Golazo Network",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
-      },
-      {
-        "title": "beIN Sports 1 Turk",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
-      },
-      {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      },
-      {
-        "title": "beIN Sports 2",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8"
-      },
-      {
-        "title": "beIN Sports 2 Turk",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401880079_20261219",
-    "category": "Football",
-    "event_name": "EFL Championship",
-    "league_priority": 2,
-    "team1": "Watford",
-    "team2": "Bolton Wanderers",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/395.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/358.png",
-    "date": "2026-12-19",
-    "time": "06:30 PM",
-    "start_timestamp_ms": 1797683400000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Vicarage Road",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "CBS Sports Golazo Network",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
-      },
-      {
-        "title": "beIN Sports 1 Turk",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
-      },
-      {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      },
-      {
-        "title": "beIN Sports 2",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8"
-      },
-      {
-        "title": "beIN Sports 2 Turk",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401880086_20261219",
-    "category": "Football",
-    "event_name": "EFL Championship",
-    "league_priority": 2,
-    "team1": "Burnley",
-    "team2": "Stoke City",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/379.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/336.png",
-    "date": "2026-12-19",
-    "time": "09:00 PM",
-    "start_timestamp_ms": 1797692400000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Turf Moor",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [
-      "Paramount+"
-    ],
-    "stream_ads": [
-      {
-        "title": "CBS Sports Golazo Network",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
-      },
-      {
-        "title": "beIN Sports 1 Turk",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
-      },
-      {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      },
-      {
-        "title": "beIN Sports 2",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8"
-      },
-      {
-        "title": "beIN Sports 2 Turk",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401880085_20261219",
-    "category": "Football",
-    "event_name": "EFL Championship",
-    "league_priority": 2,
-    "team1": "Derby County",
-    "team2": "Lincoln City",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/374.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/314.png",
-    "date": "2026-12-19",
-    "time": "09:00 PM",
-    "start_timestamp_ms": 1797692400000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Pride Park",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "CBS Sports Golazo Network",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
-      },
-      {
-        "title": "beIN Sports 1 Turk",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
-      },
-      {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      },
-      {
-        "title": "beIN Sports 2",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8"
-      },
-      {
-        "title": "beIN Sports 2 Turk",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401880084_20261219",
-    "category": "Football",
-    "event_name": "EFL Championship",
-    "league_priority": 2,
-    "team1": "Middlesbrough",
-    "team2": "Portsmouth",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/369.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/385.png",
-    "date": "2026-12-19",
-    "time": "09:00 PM",
-    "start_timestamp_ms": 1797692400000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Riverside Stadium",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [
-      "Paramount+"
-    ],
-    "stream_ads": [
-      {
-        "title": "CBS Sports Golazo Network",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
-      },
-      {
-        "title": "beIN Sports 1 Turk",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
-      },
-      {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      },
-      {
-        "title": "beIN Sports 2",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8"
-      },
-      {
-        "title": "beIN Sports 2 Turk",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401880082_20261219",
-    "category": "Football",
-    "event_name": "EFL Championship",
-    "league_priority": 2,
-    "team1": "Norwich City",
-    "team2": "Wolverhampton Wanderers",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/381.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/380.png",
-    "date": "2026-12-19",
-    "time": "09:00 PM",
-    "start_timestamp_ms": 1797692400000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Carrow Road",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [
-      "CBSSN",
-      "Paramount+"
-    ],
-    "stream_ads": [
-      {
-        "title": "CBS Sports Golazo Network",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
-      },
-      {
-        "title": "beIN Sports 1 Turk",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
-      },
-      {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      },
-      {
-        "title": "beIN Sports 2",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8"
-      },
-      {
-        "title": "beIN Sports 2 Turk",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401880081_20261219",
-    "category": "Football",
-    "event_name": "EFL Championship",
-    "league_priority": 2,
-    "team1": "Southampton",
-    "team2": "Blackburn Rovers",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/376.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/365.png",
-    "date": "2026-12-19",
-    "time": "09:00 PM",
-    "start_timestamp_ms": 1797692400000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "St. Mary's Stadium",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [
-      "Paramount+"
-    ],
-    "stream_ads": [
-      {
-        "title": "CBS Sports Golazo Network",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
-      },
-      {
-        "title": "beIN Sports 1 Turk",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
-      },
-      {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      },
-      {
-        "title": "beIN Sports 2",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8"
-      },
-      {
-        "title": "beIN Sports 2 Turk",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401880077_20261219",
-    "category": "Football",
-    "event_name": "EFL Championship",
-    "league_priority": 2,
-    "team1": "Wrexham",
-    "team2": "Queens Park Rangers",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/352.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/334.png",
-    "date": "2026-12-19",
-    "time": "09:00 PM",
-    "start_timestamp_ms": 1797692400000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "STōK Cae Ras",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [
-      "Paramount+"
-    ],
-    "stream_ads": [
-      {
-        "title": "CBS Sports Golazo Network",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
-      },
-      {
-        "title": "beIN Sports 1 Turk",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
-      },
-      {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      },
-      {
-        "title": "beIN Sports 2",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8"
-      },
-      {
-        "title": "beIN Sports 2 Turk",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401878307_20261219",
-    "category": "Football",
-    "event_name": "Scottish Premiership",
-    "league_priority": 6,
-    "team1": "Dundee United",
-    "team2": "Kilmarnock",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/264.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/260.png",
-    "date": "2026-12-19",
-    "time": "09:00 PM",
-    "start_timestamp_ms": 1797692400000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Tannadice Park",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "CBS Sports Golazo Network",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
-      },
-      {
-        "title": "Premier Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401878306_20261219",
-    "category": "Football",
-    "event_name": "Scottish Premiership",
-    "league_priority": 6,
-    "team1": "Hibernian",
-    "team2": "St Johnstone",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/258.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/267.png",
-    "date": "2026-12-19",
-    "time": "09:00 PM",
-    "start_timestamp_ms": 1797692400000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Easter Road",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "CBS Sports Golazo Network",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
-      },
-      {
-        "title": "Premier Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401878305_20261219",
-    "category": "Football",
-    "event_name": "Scottish Premiership",
-    "league_priority": 6,
-    "team1": "Motherwell",
-    "team2": "Dundee",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/266.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/261.png",
-    "date": "2026-12-19",
-    "time": "09:00 PM",
-    "start_timestamp_ms": 1797692400000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Fir Park",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "CBS Sports Golazo Network",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
-      },
-      {
-        "title": "Premier Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401878303_20261219",
-    "category": "Football",
-    "event_name": "Scottish Premiership",
-    "league_priority": 6,
-    "team1": "St Mirren",
-    "team2": "Falkirk",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/250.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/254.png",
-    "date": "2026-12-19",
-    "time": "09:00 PM",
-    "start_timestamp_ms": 1797692400000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "The SMISA Stadium",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "CBS Sports Golazo Network",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
-      },
-      {
-        "title": "Premier Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "crick_1543894_20261219",
-    "category": "Cricket",
-    "event_name": "India Women tour of South Africa 2026/27",
-    "league_priority": 11,
-    "team1": "South Africa Women",
-    "team2": "India Women",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/3328.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/1812.png",
-    "date": "2026-12-19",
-    "time": "06:00 PM",
-    "start_timestamp_ms": 1797681600000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Newlands, Cape Town",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Star Sports 1 Hindi",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/720p.m3u8"
-      },
-      {
-        "title": "Star Sports 1 Hindi (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/index.m3u8"
-      },
-      {
-        "title": "Willow Sports",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "https://warm-caverns-48629-92fab798385f.herokuapp.com/https://d36r8jifhgsk5j.cloudfront.net/Willow_TV540p.m3u8"
-      },
-      {
-        "title": "Willow Sports 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/24.m3u8"
-      },
-      {
-        "title": "T Sports (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://27.124.71.27/T-Sports/index.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401882758_20261219",
-    "category": "Football",
-    "event_name": "Spanish LaLiga",
-    "league_priority": 16,
-    "team1": "Sevilla",
-    "team2": "Racing Santander",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
-    "date": "2026-12-19",
-    "time": "07:00 PM",
-    "start_timestamp_ms": 1797685200000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Ramón Sánchez Pizjuán Stadium",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [
-      "ESPN Deportes",
-      "ESPN+"
-    ],
-    "stream_ads": [
-      {
-        "title": "ESPN (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
-      },
-      {
-        "title": "ESPN 2 (United States)",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "http://45.188.229.33:8000/play/a1ay/index.m3u8"
-      },
-      {
-        "title": "Premier Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "beIN Sports 1 Turk",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401882757_20261219",
-    "category": "Football",
-    "event_name": "Spanish LaLiga",
-    "league_priority": 16,
-    "team1": "Valencia",
-    "team2": "Espanyol",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
-    "date": "2026-12-19",
-    "time": "09:15 PM",
-    "start_timestamp_ms": 1797693300000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Mestalla Stadium",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [
-      "ESPN Deportes",
-      "ESPN+"
-    ],
-    "stream_ads": [
-      {
-        "title": "ESPN (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
-      },
-      {
-        "title": "ESPN 2 (United States)",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "http://45.188.229.33:8000/play/a1ay/index.m3u8"
-      },
-      {
-        "title": "Premier Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "Premier Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8"
-      },
-      {
-        "title": "beIN Sports 1 Turk",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
-      }
-    ]
-  },
-  {
     "id": "foot_401882760_20261219",
     "category": "Football",
     "event_name": "Spanish LaLiga",
@@ -1460,57 +1312,6 @@
     ]
   },
   {
-    "id": "foot_401874973_20261219",
-    "category": "Football",
-    "event_name": "Italian Serie A",
-    "league_priority": 18,
-    "team1": "Sassuolo",
-    "team2": "Parma",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
-    "date": "2026-12-19",
-    "time": "08:00 PM",
-    "start_timestamp_ms": 1797688800000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Mapei Stadium",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [
-      "Paramount+"
-    ],
-    "stream_ads": [
-      {
-        "title": "CBS Sports Golazo Network",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
-      },
-      {
-        "title": "TNT Sports 1 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
-      },
-      {
-        "title": "beIN Sports 1 Turk",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
-      },
-      {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      },
-      {
-        "title": "Setanta Sports 1 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://cdntv.online/low/9mlxywika2/1021.m3u8"
-      }
-    ]
-  },
-  {
     "id": "foot_401875044_20261219",
     "category": "Football",
     "event_name": "Italian Serie A",
@@ -1558,210 +1359,6 @@
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://cdntv.online/low/9mlxywika2/1021.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401884698_20261219",
-    "category": "Football",
-    "event_name": "German Bundesliga",
-    "league_priority": 19,
-    "team1": "Bayer Leverkusen",
-    "team2": "Eintracht Frankfurt",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
-    "date": "2026-12-19",
-    "time": "08:30 PM",
-    "start_timestamp_ms": 1797690600000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "BayArena",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [
-      "Fandango"
-    ],
-    "stream_ads": [
-      {
-        "title": "Sony Ten Sports 1 HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
-      },
-      {
-        "title": "Sony Ten Sports 5 HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
-      },
-      {
-        "title": "ESPN (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
-      },
-      {
-        "title": "beIN Sports 1 Turk",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
-      },
-      {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401884696_20261219",
-    "category": "Football",
-    "event_name": "German Bundesliga",
-    "league_priority": 19,
-    "team1": "FC Augsburg",
-    "team2": "SC Paderborn 07",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
-    "date": "2026-12-19",
-    "time": "08:30 PM",
-    "start_timestamp_ms": 1797690600000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "WWK Arena",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [
-      "Fandango"
-    ],
-    "stream_ads": [
-      {
-        "title": "Sony Ten Sports 1 HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
-      },
-      {
-        "title": "Sony Ten Sports 5 HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
-      },
-      {
-        "title": "ESPN (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
-      },
-      {
-        "title": "beIN Sports 1 Turk",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
-      },
-      {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401884695_20261219",
-    "category": "Football",
-    "event_name": "German Bundesliga",
-    "league_priority": 19,
-    "team1": "Mainz",
-    "team2": "FC Cologne",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
-    "date": "2026-12-19",
-    "time": "08:30 PM",
-    "start_timestamp_ms": 1797690600000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "MEWA ARENA",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [
-      "Fandango"
-    ],
-    "stream_ads": [
-      {
-        "title": "Sony Ten Sports 1 HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
-      },
-      {
-        "title": "Sony Ten Sports 5 HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
-      },
-      {
-        "title": "ESPN (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
-      },
-      {
-        "title": "beIN Sports 1 Turk",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
-      },
-      {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401884692_20261219",
-    "category": "Football",
-    "event_name": "German Bundesliga",
-    "league_priority": 19,
-    "team1": "SV Elversberg",
-    "team2": "Hamburg SV",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
-    "date": "2026-12-19",
-    "time": "08:30 PM",
-    "start_timestamp_ms": 1797690600000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "URSAPHARM-Arena an der Kaiserlinde",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [
-      "Fandango"
-    ],
-    "stream_ads": [
-      {
-        "title": "Sony Ten Sports 1 HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
-      },
-      {
-        "title": "Sony Ten Sports 5 HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
-      },
-      {
-        "title": "ESPN (United States) HD",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
-      },
-      {
-        "title": "beIN Sports 1 Turk",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
-      },
-      {
-        "title": "beIN Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
       }
     ]
   },
@@ -1878,7 +1475,7 @@
     "time": "02:00 PM",
     "start_timestamp_ms": 1797753600000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "372 & 173/5 | England lead by 395 runs",
+    "description": "372 & 328/8d | South Africa require 406 runs",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -3166,7 +2763,7 @@
     "time": "02:00 PM",
     "start_timestamp_ms": 1797840000000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "372 & 173/5 | England lead by 395 runs",
+    "description": "372 & 328/8d | South Africa require 406 runs",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [

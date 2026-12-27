@@ -12,7 +12,7 @@
     "time": "05:00 AM",
     "start_timestamp_ms": 1798239600000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "112/3 | New Zealand won toss & fielded",
+    "description": "24/0 | New Zealand trail by 204 runs",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -110,7 +110,7 @@
     "time": "05:00 AM",
     "start_timestamp_ms": 1798326000000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "112/3 | New Zealand won toss & fielded",
+    "description": "24/0 | New Zealand trail by 204 runs",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -447,7 +447,7 @@
     "time": "05:00 AM",
     "start_timestamp_ms": 1798412400000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "112/3 | New Zealand won toss & fielded",
+    "description": "24/0 | New Zealand trail by 204 runs",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -646,7 +646,7 @@
     "time": "05:00 AM",
     "start_timestamp_ms": 1798498800000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "110/3 | New Zealand won toss & fielded",
+    "description": "24/0 | New Zealand trail by 204 runs",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -842,7 +842,7 @@
     "time": "05:00 AM",
     "start_timestamp_ms": 1798585200000,
     "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "111/3 | New Zealand won toss & fielded",
+    "description": "24/0 | New Zealand trail by 204 runs",
     "meta_keywords": "LIVE",
     "official_tv": [],
     "stream_ads": [
@@ -5571,55 +5571,6 @@
     ]
   },
   {
-    "id": "crick_1529241_20270103",
-    "category": "Cricket",
-    "event_name": "Zimbabwe tour of India 2026/27",
-    "league_priority": 11,
-    "team1": "India",
-    "team2": "Zimbabwe",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/6.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/9.png",
-    "date": "2027-01-03",
-    "time": "02:30 PM",
-    "start_timestamp_ms": 1798965000000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Eden Gardens, Kolkata",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Star Sports 1 Hindi (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://starsportshindiii.pages.dev/index.m3u8"
-      },
-      {
-        "title": "DD Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8"
-      },
-      {
-        "title": "DD Sports HD",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://cdn.pishow.tv/ott/live/1161/master.m3u8"
-      },
-      {
-        "title": "Willow Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
-      },
-      {
-        "title": "Willow Sports 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/24.m3u8"
-      }
-    ]
-  },
-  {
     "id": "crick_1525673_20270103",
     "category": "Cricket",
     "event_name": "England tour of South Africa 2026/27",
@@ -5665,6 +5616,55 @@
         "quality": "BDIX · HD",
         "type": "m3u8",
         "url": "https://ay-obiram.emonsa4.workers.dev/t-sports-hd.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "crick_1529241_20270103",
+    "category": "Cricket",
+    "event_name": "Zimbabwe tour of India 2026/27",
+    "league_priority": 11,
+    "team1": "India",
+    "team2": "Zimbabwe",
+    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/6.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/9.png",
+    "date": "2027-01-03",
+    "time": "02:30 PM",
+    "start_timestamp_ms": 1798965000000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Eden Gardens, Kolkata",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Star Sports 1 Hindi (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://starsportshindiii.pages.dev/index.m3u8"
+      },
+      {
+        "title": "DD Sports",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8"
+      },
+      {
+        "title": "DD Sports HD",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "https://cdn.pishow.tv/ott/live/1161/master.m3u8"
+      },
+      {
+        "title": "Willow Sports",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
+      },
+      {
+        "title": "Willow Sports 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/24.m3u8"
       }
     ]
   },

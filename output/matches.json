@@ -1,5 +1,54 @@
 [
   {
+    "id": "crick_1545517_20270101",
+    "category": "Cricket",
+    "event_name": "Big Bash League",
+    "league_priority": 14,
+    "team1": "Brisbane Heat",
+    "team2": "Hobart Hurricanes",
+    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/509668.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/509669.png",
+    "date": "2027-01-01",
+    "time": "02:15 PM",
+    "start_timestamp_ms": 1798791300000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "65/3 | Heat won toss & fielded",
+    "meta_keywords": "LIVE",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Fox Cricket HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://gma2.blab.email/fs2.m3u8"
+      },
+      {
+        "title": "155.Star Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://103.205.133.21/hls/chss1.m3u8"
+      },
+      {
+        "title": "Star Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "http://iptv.kitv.live:1935/live/Shari/MTV-P/161.m3u8"
+      },
+      {
+        "title": "Star Sports 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
+      },
+      {
+        "title": "Star Sports 2 Telugu (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://real-vk.proxy.nellaiiptv.com/SDMEDIA/index.m3u8"
+      }
+    ]
+  },
+  {
     "id": "foot_401879660_20270101",
     "category": "Football",
     "event_name": "EFL Championship",
@@ -927,104 +976,6 @@
         "quality": "BDIX · Live",
         "type": "ts",
         "url": "http://xown.site/token/stream.php?id=1363491&token=jzVQIX8Sa8Du818wRZdAH2eDDBHwGaqq"
-      }
-    ]
-  },
-  {
-    "id": "crick_1545516_20270101",
-    "category": "Cricket",
-    "event_name": "Big Bash League",
-    "league_priority": 14,
-    "team1": "Melbourne Renegades",
-    "team2": "Sydney Sixers",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/509671.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/509673.png",
-    "date": "2027-01-01",
-    "time": "11:00 AM",
-    "start_timestamp_ms": 1798779600000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Melbourne Cricket Ground",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Fox Cricket HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "https://gma2.blab.email/fs2.m3u8"
-      },
-      {
-        "title": "155.Star Sports 1 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://103.205.133.21/hls/chss1.m3u8"
-      },
-      {
-        "title": "Star Sports 1 HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "http://iptv.kitv.live:1935/live/Shari/MTV-P/161.m3u8"
-      },
-      {
-        "title": "Star Sports 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
-      },
-      {
-        "title": "Star Sports 2 Telugu (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://real-vk.proxy.nellaiiptv.com/SDMEDIA/index.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "crick_1545517_20270101",
-    "category": "Cricket",
-    "event_name": "Big Bash League",
-    "league_priority": 14,
-    "team1": "Brisbane Heat",
-    "team2": "Hobart Hurricanes",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/509668.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/509669.png",
-    "date": "2027-01-01",
-    "time": "02:15 PM",
-    "start_timestamp_ms": 1798791300000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Brisbane Cricket Ground, Woolloongabba, Brisbane",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Fox Cricket HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "https://gma2.blab.email/fs2.m3u8"
-      },
-      {
-        "title": "155.Star Sports 1 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://103.205.133.21/hls/chss1.m3u8"
-      },
-      {
-        "title": "Star Sports 1 HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "http://iptv.kitv.live:1935/live/Shari/MTV-P/161.m3u8"
-      },
-      {
-        "title": "Star Sports 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
-      },
-      {
-        "title": "Star Sports 2 Telugu (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://real-vk.proxy.nellaiiptv.com/SDMEDIA/index.m3u8"
       }
     ]
   },
@@ -4699,55 +4650,6 @@
     ]
   },
   {
-    "id": "crick_1529242_20270106",
-    "category": "Cricket",
-    "event_name": "Zimbabwe tour of India 2026/27",
-    "league_priority": 11,
-    "team1": "India",
-    "team2": "Zimbabwe",
-    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/6.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/9.png",
-    "date": "2027-01-06",
-    "time": "02:30 PM",
-    "start_timestamp_ms": 1799224200000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Rajiv Gandhi International Stadium, Uppal, Hyderabad",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "155.Star Sports 1 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://103.205.133.21/hls/chss1.m3u8"
-      },
-      {
-        "title": "Star Sports 1 HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "http://iptv.kitv.live:1935/live/Shari/MTV-P/161.m3u8"
-      },
-      {
-        "title": "DD Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8"
-      },
-      {
-        "title": "DD Sports HD",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://cdn.pishow.tv/ott/live/1161/master.m3u8"
-      },
-      {
-        "title": "Willow Sports",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
-      }
-    ]
-  },
-  {
     "id": "crick_1525673_20270106",
     "category": "Cricket",
     "event_name": "England tour of South Africa 2026/27",
@@ -4793,6 +4695,55 @@
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "http://103.102.27.172:6464/Channel-1/tracks-v1a1/mono.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "crick_1529242_20270106",
+    "category": "Cricket",
+    "event_name": "Zimbabwe tour of India 2026/27",
+    "league_priority": 11,
+    "team1": "India",
+    "team2": "Zimbabwe",
+    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/6.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/9.png",
+    "date": "2027-01-06",
+    "time": "02:30 PM",
+    "start_timestamp_ms": 1799224200000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Rajiv Gandhi International Stadium, Uppal, Hyderabad",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "155.Star Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://103.205.133.21/hls/chss1.m3u8"
+      },
+      {
+        "title": "Star Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "http://iptv.kitv.live:1935/live/Shari/MTV-P/161.m3u8"
+      },
+      {
+        "title": "DD Sports",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8"
+      },
+      {
+        "title": "DD Sports HD",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "https://cdn.pishow.tv/ott/live/1161/master.m3u8"
+      },
+      {
+        "title": "Willow Sports",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
       }
     ]
   },

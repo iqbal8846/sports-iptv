@@ -1,155 +1,5 @@
 [
   {
-    "id": "foot_401879663_20270101",
-    "category": "Football",
-    "event_name": "EFL Championship",
-    "league_priority": 2,
-    "team1": "Burnley",
-    "team2": "Sheffield United",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/379.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/398.png",
-    "date": "2027-01-01",
-    "time": "11:30 PM",
-    "start_timestamp_ms": 1798824600000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "0 : 2 | 23'",
-    "meta_keywords": "LIVE",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "CBS Sports Golazo Network",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
-      },
-      {
-        "title": "Bein Sports 1 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
-      },
-      {
-        "title": "beIN SPORTS 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
-      },
-      {
-        "title": "Setanta Sports 1",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "http://45.195.139.56:8000/playlist.m3u8"
-      },
-      {
-        "title": "Setanta Sports 1 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://cdntv.online/low/9mlxywika2/1021.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401900840_20270101",
-    "category": "Football",
-    "event_name": "Saudi Pro League",
-    "league_priority": 21,
-    "team1": "Al Nassr",
-    "team2": "Al Hilal",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/817.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png",
-    "date": "2027-01-01",
-    "time": "10:30 PM",
-    "start_timestamp_ms": 1798821000000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "0 : 1 | 64'",
-    "meta_keywords": "LIVE",
-    "official_tv": [],
-    "stream_ads": [
-      {
-        "title": "Sony Ten Sports 1 HD (BDIX)",
-        "quality": "BDIX · HD",
-        "type": "m3u8",
-        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
-      },
-      {
-        "title": "Fox Sports 1",
-        "quality": "HD",
-        "type": "m3u8",
-        "url": "http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8"
-      },
-      {
-        "title": "Fox Sports 2",
-        "quality": "1080p",
-        "type": "m3u8",
-        "url": "http://23.237.104.27:8080/USA_FS1/index.m3u8"
-      },
-      {
-        "title": "Fox Sports 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen7.aynaott.com/foxsports2/index.m3u8?e=1784102513&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=d99d64707b3804bb93d8e2a7dc7c2ec3"
-      },
-      {
-        "title": "T Sports (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://27.124.71.27/T-Sports/index.m3u8"
-      }
-    ]
-  },
-  {
-    "id": "foot_401879182_20270102",
-    "category": "Football",
-    "event_name": "English Premier League",
-    "league_priority": 1,
-    "team1": "Leeds United",
-    "team2": "Everton",
-    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-    "date": "2027-01-02",
-    "time": "02:00 AM",
-    "start_timestamp_ms": 1798833600000,
-    "timezone": "Asia/Dhaka (UTC+6)",
-    "description": "Elland Road",
-    "meta_keywords": "UPCOMING",
-    "official_tv": [
-      "USA Net",
-      "Universo"
-    ],
-    "stream_ads": [
-      {
-        "title": "Star Sports Select 1 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://103.135.253.32:8080/STAR-SPORTS-SELECT-1/index.m3u8"
-      },
-      {
-        "title": "Star Sports Select 2 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/8.m3u8"
-      },
-      {
-        "title": "TNT Sports 1 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
-      },
-      {
-        "title": "Bein Sports 1 (BDIX)",
-        "quality": "BDIX · Live",
-        "type": "m3u8",
-        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
-      },
-      {
-        "title": "Setanta Sports 1",
-        "quality": "Live",
-        "type": "m3u8",
-        "url": "http://45.195.139.56:8000/playlist.m3u8"
-      }
-    ]
-  },
-  {
     "id": "foot_401878728_20270102",
     "category": "Football",
     "event_name": "English Premier League",
@@ -1377,7 +1227,7 @@
     "description": "Etihad Stadium",
     "meta_keywords": "UPCOMING",
     "official_tv": [
-      "Peacock"
+      "USA Net"
     ],
     "stream_ads": [
       {
@@ -5570,6 +5420,1172 @@
     ]
   },
   {
+    "id": "foot_401938988_20270109",
+    "category": "Football",
+    "event_name": "English FA Cup",
+    "league_priority": 3,
+    "team1": "Bolton Wanderers",
+    "team2": "Burnley",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/358.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/379.png",
+    "date": "2027-01-09",
+    "time": "06:15 PM",
+    "start_timestamp_ms": 1799496900000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Toughsheet Community Stadium",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [
+      "ESPN+"
+    ],
+    "stream_ads": [
+      {
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Ten Sports 5 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8"
+      },
+      {
+        "title": "TNT Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401938979_20270109",
+    "category": "Football",
+    "event_name": "English FA Cup",
+    "league_priority": 3,
+    "team1": "Newport County",
+    "team2": "Swansea City",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/635.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/318.png",
+    "date": "2027-01-09",
+    "time": "06:15 PM",
+    "start_timestamp_ms": 1799496900000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Rodney Parade",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [
+      "ESPN+"
+    ],
+    "stream_ads": [
+      {
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Ten Sports 5 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8"
+      },
+      {
+        "title": "TNT Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401939120_20270109",
+    "category": "Football",
+    "event_name": "English FA Cup",
+    "league_priority": 3,
+    "team1": "Shrewsbury Town",
+    "team2": "Birmingham City",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/302.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/392.png",
+    "date": "2027-01-09",
+    "time": "06:15 PM",
+    "start_timestamp_ms": 1799496900000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "The Croud Meadow",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [
+      "ESPN+"
+    ],
+    "stream_ads": [
+      {
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Ten Sports 5 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8"
+      },
+      {
+        "title": "TNT Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401939115_20270109",
+    "category": "Football",
+    "event_name": "English FA Cup",
+    "league_priority": 3,
+    "team1": "Sunderland",
+    "team2": "Middlesbrough",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/369.png",
+    "date": "2027-01-09",
+    "time": "06:15 PM",
+    "start_timestamp_ms": 1799496900000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Stadium of Light",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [
+      "ESPN+"
+    ],
+    "stream_ads": [
+      {
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Ten Sports 5 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8"
+      },
+      {
+        "title": "TNT Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401939116_20270109",
+    "category": "Football",
+    "event_name": "English FA Cup",
+    "league_priority": 3,
+    "team1": "Barnet",
+    "team2": "York City",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/280.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/315.png",
+    "date": "2027-01-09",
+    "time": "09:00 PM",
+    "start_timestamp_ms": 1799506800000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "The Hive Stadium",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [
+      "ESPN+"
+    ],
+    "stream_ads": [
+      {
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Ten Sports 5 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8"
+      },
+      {
+        "title": "TNT Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401939114_20270109",
+    "category": "Football",
+    "event_name": "English FA Cup",
+    "league_priority": 3,
+    "team1": "Blackpool",
+    "team2": "Queens Park Rangers",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/346.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/334.png",
+    "date": "2027-01-09",
+    "time": "09:00 PM",
+    "start_timestamp_ms": 1799506800000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Bloomfield Road",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [
+      "ESPN+"
+    ],
+    "stream_ads": [
+      {
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Ten Sports 5 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8"
+      },
+      {
+        "title": "TNT Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401939124_20270109",
+    "category": "Football",
+    "event_name": "English FA Cup",
+    "league_priority": 3,
+    "team1": "Charlton Athletic",
+    "team2": "Rotherham United",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/372.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/402.png",
+    "date": "2027-01-09",
+    "time": "09:00 PM",
+    "start_timestamp_ms": 1799506800000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "The Valley",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [
+      "ESPN+"
+    ],
+    "stream_ads": [
+      {
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Ten Sports 5 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8"
+      },
+      {
+        "title": "TNT Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401939123_20270109",
+    "category": "Football",
+    "event_name": "English FA Cup",
+    "league_priority": 3,
+    "team1": "Crewe Alexandra",
+    "team2": "Notts County",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/396.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/340.png",
+    "date": "2027-01-09",
+    "time": "09:00 PM",
+    "start_timestamp_ms": 1799506800000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Mornflake Stadium",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [
+      "ESPN+"
+    ],
+    "stream_ads": [
+      {
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Ten Sports 5 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8"
+      },
+      {
+        "title": "TNT Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401938987_20270109",
+    "category": "Football",
+    "event_name": "English FA Cup",
+    "league_priority": 3,
+    "team1": "Fulham",
+    "team2": "Brighton & Hove Albion",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+    "date": "2027-01-09",
+    "time": "09:00 PM",
+    "start_timestamp_ms": 1799506800000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Craven Cottage",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [
+      "ESPN+"
+    ],
+    "stream_ads": [
+      {
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Ten Sports 5 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8"
+      },
+      {
+        "title": "TNT Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401939113_20270109",
+    "category": "Football",
+    "event_name": "English FA Cup",
+    "league_priority": 3,
+    "team1": "Ipswich Town",
+    "team2": "AFC Bournemouth",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+    "date": "2027-01-09",
+    "time": "09:00 PM",
+    "start_timestamp_ms": 1799506800000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Portman Road",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [
+      "ESPN+"
+    ],
+    "stream_ads": [
+      {
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Ten Sports 5 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8"
+      },
+      {
+        "title": "TNT Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401938985_20270109",
+    "category": "Football",
+    "event_name": "English FA Cup",
+    "league_priority": 3,
+    "team1": "Leyton Orient",
+    "team2": "Chesterfield",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/309.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/343.png",
+    "date": "2027-01-09",
+    "time": "09:00 PM",
+    "start_timestamp_ms": 1799506800000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Gaughan Group Stadium",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [
+      "ESPN+"
+    ],
+    "stream_ads": [
+      {
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Ten Sports 5 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8"
+      },
+      {
+        "title": "TNT Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401939122_20270109",
+    "category": "Football",
+    "event_name": "English FA Cup",
+    "league_priority": 3,
+    "team1": "Luton Town",
+    "team2": "Portsmouth",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/301.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/385.png",
+    "date": "2027-01-09",
+    "time": "09:00 PM",
+    "start_timestamp_ms": 1799506800000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Kenilworth Road",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [
+      "ESPN+"
+    ],
+    "stream_ads": [
+      {
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Ten Sports 5 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8"
+      },
+      {
+        "title": "TNT Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401939125_20270109",
+    "category": "Football",
+    "event_name": "English FA Cup",
+    "league_priority": 3,
+    "team1": "Milton Keynes Dons",
+    "team2": "Cardiff City",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/390.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/347.png",
+    "date": "2027-01-09",
+    "time": "09:00 PM",
+    "start_timestamp_ms": 1799506800000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Stadium MK",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [
+      "ESPN+"
+    ],
+    "stream_ads": [
+      {
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Ten Sports 5 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8"
+      },
+      {
+        "title": "TNT Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401938977_20270109",
+    "category": "Football",
+    "event_name": "English FA Cup",
+    "league_priority": 3,
+    "team1": "Sheffield United",
+    "team2": "Lincoln City",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/398.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/314.png",
+    "date": "2027-01-09",
+    "time": "09:00 PM",
+    "start_timestamp_ms": 1799506800000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Bramall Lane",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [
+      "ESPN+"
+    ],
+    "stream_ads": [
+      {
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Ten Sports 5 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8"
+      },
+      {
+        "title": "TNT Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401939112_20270109",
+    "category": "Football",
+    "event_name": "English FA Cup",
+    "league_priority": 3,
+    "team1": "Nottingham Forest",
+    "team2": "Liverpool",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+    "date": "2027-01-09",
+    "time": "11:15 PM",
+    "start_timestamp_ms": 1799514900000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "The City Ground",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [
+      "ESPN+"
+    ],
+    "stream_ads": [
+      {
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Ten Sports 5 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8"
+      },
+      {
+        "title": "TNT Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401938980_20270109",
+    "category": "Football",
+    "event_name": "English FA Cup",
+    "league_priority": 3,
+    "team1": "Wrexham",
+    "team2": "Watford",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/352.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/395.png",
+    "date": "2027-01-09",
+    "time": "11:15 PM",
+    "start_timestamp_ms": 1799514900000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "STōK Cae Ras",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [
+      "ESPN+"
+    ],
+    "stream_ads": [
+      {
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Ten Sports 5 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8"
+      },
+      {
+        "title": "TNT Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401938976_20270109",
+    "category": "Football",
+    "event_name": "English FA Cup",
+    "league_priority": 3,
+    "team1": "Aston Villa",
+    "team2": "Bristol City",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/333.png",
+    "date": "2027-01-09",
+    "time": "11:45 PM",
+    "start_timestamp_ms": 1799516700000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Villa Park",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [
+      "ESPN+"
+    ],
+    "stream_ads": [
+      {
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Ten Sports 5 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8"
+      },
+      {
+        "title": "TNT Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401939111_20270109",
+    "category": "Football",
+    "event_name": "English FA Cup",
+    "league_priority": 3,
+    "team1": "Leeds United",
+    "team2": "Crystal Palace",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+    "date": "2027-01-09",
+    "time": "11:45 PM",
+    "start_timestamp_ms": 1799516700000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Elland Road",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [
+      "ESPN+"
+    ],
+    "stream_ads": [
+      {
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Ten Sports 5 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8"
+      },
+      {
+        "title": "TNT Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401878284_20270109",
+    "category": "Football",
+    "event_name": "Scottish Premiership",
+    "league_priority": 6,
+    "team1": "Aberdeen",
+    "team2": "Heart of Midlothian",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/263.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png",
+    "date": "2027-01-09",
+    "time": "09:00 PM",
+    "start_timestamp_ms": 1799506800000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Pittodrie Stadium",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "CBS Sports Golazo Network",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401878283_20270109",
+    "category": "Football",
+    "event_name": "Scottish Premiership",
+    "league_priority": 6,
+    "team1": "Celtic",
+    "team2": "Dundee",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/261.png",
+    "date": "2027-01-09",
+    "time": "09:00 PM",
+    "start_timestamp_ms": 1799506800000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Celtic Park",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "CBS Sports Golazo Network",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401878281_20270109",
+    "category": "Football",
+    "event_name": "Scottish Premiership",
+    "league_priority": 6,
+    "team1": "Hibernian",
+    "team2": "Motherwell",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/258.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/266.png",
+    "date": "2027-01-09",
+    "time": "09:00 PM",
+    "start_timestamp_ms": 1799506800000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Easter Road",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "CBS Sports Golazo Network",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401878280_20270109",
+    "category": "Football",
+    "event_name": "Scottish Premiership",
+    "league_priority": 6,
+    "team1": "Kilmarnock",
+    "team2": "St Mirren",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/260.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/250.png",
+    "date": "2027-01-09",
+    "time": "09:00 PM",
+    "start_timestamp_ms": 1799506800000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "The BBSP Stadium",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "CBS Sports Golazo Network",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401878279_20270109",
+    "category": "Football",
+    "event_name": "Scottish Premiership",
+    "league_priority": 6,
+    "team1": "St Johnstone",
+    "team2": "Falkirk",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/267.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/254.png",
+    "date": "2027-01-09",
+    "time": "09:00 PM",
+    "start_timestamp_ms": 1799506800000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "McDiarmid Park",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "CBS Sports Golazo Network",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401878282_20270109",
+    "category": "Football",
+    "event_name": "Scottish Premiership",
+    "league_priority": 6,
+    "team1": "Dundee United",
+    "team2": "Rangers",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/264.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/257.png",
+    "date": "2027-01-09",
+    "time": "11:30 PM",
+    "start_timestamp_ms": 1799515800000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Tannadice Park",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "CBS Sports Golazo Network",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "crick_1529243_20270109",
+    "category": "Cricket",
+    "event_name": "Zimbabwe tour of India 2026/27",
+    "league_priority": 11,
+    "team1": "India",
+    "team2": "Zimbabwe",
+    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/6.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/9.png",
+    "date": "2027-01-09",
+    "time": "02:30 PM",
+    "start_timestamp_ms": 1799483400000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Wankhede Stadium, Mumbai",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Star Sports 1 Hindi (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://starsportshindiii.pages.dev/index.m3u8"
+      },
+      {
+        "title": "DD Sports",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8"
+      },
+      {
+        "title": "DD Sports HD",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "https://cdn.pishow.tv/ott/live/1161/master.m3u8"
+      },
+      {
+        "title": "Willow Sports",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
+      },
+      {
+        "title": "Willow Sports 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/24.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "crick_1545526_20270109",
+    "category": "Cricket",
+    "event_name": "Big Bash League",
+    "league_priority": 14,
+    "team1": "Hobart Hurricanes",
+    "team2": "Adelaide Strikers",
+    "logo1": "https://a.espncdn.com/i/teamlogos/cricket/500/509669.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/cricket/500/509667.png",
+    "date": "2027-01-09",
+    "time": "02:15 PM",
+    "start_timestamp_ms": 1799482500000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "University of Tasmania Stadium, Launceston",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Star Sports 1 Hindi (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://starsportshindiii.pages.dev/index.m3u8"
+      },
+      {
+        "title": "Star Sports 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen7.aynaott.com/ssport2hd/index.m3u8"
+      },
+      {
+        "title": "Star Sports 2 Telugu (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://real-vk.proxy.nellaiiptv.com/SDMEDIA/index.m3u8"
+      },
+      {
+        "title": "Willow Sports",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
+      },
+      {
+        "title": "Willow Sports 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/24.m3u8"
+      }
+    ]
+  },
+  {
     "id": "foot_401882742_20270109",
     "category": "Football",
     "event_name": "Spanish LaLiga",
@@ -5599,6 +6615,212 @@
         "quality": "HD",
         "type": "m3u8",
         "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
+      },
+      {
+        "title": "Setanta Sports 1",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "http://45.195.139.56:8000/playlist.m3u8"
+      },
+      {
+        "title": "Setanta Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://cdntv.online/low/9mlxywika2/1021.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401882744_20270109",
+    "category": "Football",
+    "event_name": "Spanish LaLiga",
+    "league_priority": 16,
+    "team1": "Atlético Madrid",
+    "team2": "Racing Santander",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
+    "date": "2027-01-09",
+    "time": "07:00 PM",
+    "start_timestamp_ms": 1799499600000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Riyadh Air Metropolitano",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [
+      "ESPN Deportes",
+      "ESPN+"
+    ],
+    "stream_ads": [
+      {
+        "title": "ESPN (United States)",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://23.237.104.27:8080/USA_ESPN1/index.m3u8"
+      },
+      {
+        "title": "ESPN (United States) HD",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
+      },
+      {
+        "title": "Setanta Sports 1",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "http://45.195.139.56:8000/playlist.m3u8"
+      },
+      {
+        "title": "Setanta Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://cdntv.online/low/9mlxywika2/1021.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401882743_20270109",
+    "category": "Football",
+    "event_name": "Spanish LaLiga",
+    "league_priority": 16,
+    "team1": "Deportivo",
+    "team2": "Rayo Vallecano",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+    "date": "2027-01-09",
+    "time": "09:15 PM",
+    "start_timestamp_ms": 1799507700000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Riazor",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [
+      "ESPN Deportes",
+      "ESPN+"
+    ],
+    "stream_ads": [
+      {
+        "title": "ESPN (United States)",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://23.237.104.27:8080/USA_ESPN1/index.m3u8"
+      },
+      {
+        "title": "ESPN (United States) HD",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
+      },
+      {
+        "title": "Setanta Sports 1",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "http://45.195.139.56:8000/playlist.m3u8"
+      },
+      {
+        "title": "Setanta Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://cdntv.online/low/9mlxywika2/1021.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401874794_20270109",
+    "category": "Football",
+    "event_name": "Italian Serie A",
+    "league_priority": 18,
+    "team1": "Monza",
+    "team2": "Frosinone",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
+    "date": "2027-01-09",
+    "time": "08:00 PM",
+    "start_timestamp_ms": 1799503200000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "U-Power Stadium",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [
+      "Paramount+"
+    ],
+    "stream_ads": [
+      {
+        "title": "CBS Sports Golazo Network",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
+      },
+      {
+        "title": "TNT Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
+      },
+      {
+        "title": "Setanta Sports 1",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "http://45.195.139.56:8000/playlist.m3u8"
+      },
+      {
+        "title": "Setanta Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://cdntv.online/low/9mlxywika2/1021.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401875089_20270109",
+    "category": "Football",
+    "event_name": "Italian Serie A",
+    "league_priority": 18,
+    "team1": "AS Roma",
+    "team2": "AC Milan",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+    "date": "2027-01-09",
+    "time": "11:00 PM",
+    "start_timestamp_ms": 1799514000000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Olimpico",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [
+      "Paramount+"
+    ],
+    "stream_ads": [
+      {
+        "title": "CBS Sports Golazo Network",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
+      },
+      {
+        "title": "TNT Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
       },
       {
         "title": "Bein Sports 1 (BDIX)",
@@ -5666,6 +6888,600 @@
         "quality": "BDIX · Live",
         "type": "m3u8",
         "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401884688_20270109",
+    "category": "Football",
+    "event_name": "German Bundesliga",
+    "league_priority": 19,
+    "team1": "Eintracht Frankfurt",
+    "team2": "Schalke 04",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
+    "date": "2027-01-09",
+    "time": "08:30 PM",
+    "start_timestamp_ms": 1799505000000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Deutsche Bank Park",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Ten Sports 5 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
+      },
+      {
+        "title": "ESPN (United States)",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://23.237.104.27:8080/USA_ESPN1/index.m3u8"
+      },
+      {
+        "title": "ESPN (United States) HD",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401884685_20270109",
+    "category": "Football",
+    "event_name": "German Bundesliga",
+    "league_priority": 19,
+    "team1": "FC Cologne",
+    "team2": "SC Freiburg",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
+    "date": "2027-01-09",
+    "time": "08:30 PM",
+    "start_timestamp_ms": 1799505000000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "RheinEnergieStadion",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Ten Sports 5 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
+      },
+      {
+        "title": "ESPN (United States)",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://23.237.104.27:8080/USA_ESPN1/index.m3u8"
+      },
+      {
+        "title": "ESPN (United States) HD",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401884683_20270109",
+    "category": "Football",
+    "event_name": "German Bundesliga",
+    "league_priority": 19,
+    "team1": "SC Paderborn 07",
+    "team2": "RB Leipzig",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
+    "date": "2027-01-09",
+    "time": "08:30 PM",
+    "start_timestamp_ms": 1799505000000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Home Deluxe Arena",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Ten Sports 5 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
+      },
+      {
+        "title": "ESPN (United States)",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://23.237.104.27:8080/USA_ESPN1/index.m3u8"
+      },
+      {
+        "title": "ESPN (United States) HD",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401884689_20270109",
+    "category": "Football",
+    "event_name": "German Bundesliga",
+    "league_priority": 19,
+    "team1": "TSG Hoffenheim",
+    "team2": "SV Elversberg",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
+    "date": "2027-01-09",
+    "time": "08:30 PM",
+    "start_timestamp_ms": 1799505000000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "PreZero Arena",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Ten Sports 5 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
+      },
+      {
+        "title": "ESPN (United States)",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://23.237.104.27:8080/USA_ESPN1/index.m3u8"
+      },
+      {
+        "title": "ESPN (United States) HD",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401884690_20270109",
+    "category": "Football",
+    "event_name": "German Bundesliga",
+    "league_priority": 19,
+    "team1": "VfB Stuttgart",
+    "team2": "FC Augsburg",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
+    "date": "2027-01-09",
+    "time": "08:30 PM",
+    "start_timestamp_ms": 1799505000000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "MHPArena",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Ten Sports 5 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
+      },
+      {
+        "title": "ESPN (United States)",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://23.237.104.27:8080/USA_ESPN1/index.m3u8"
+      },
+      {
+        "title": "ESPN (United States) HD",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401884687_20270109",
+    "category": "Football",
+    "event_name": "German Bundesliga",
+    "league_priority": 19,
+    "team1": "Borussia Mönchengladbach",
+    "team2": "Bayern Munich",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+    "date": "2027-01-09",
+    "time": "11:30 PM",
+    "start_timestamp_ms": 1799515800000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "BORUSSIA-PARK",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Ten Sports 5 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
+      },
+      {
+        "title": "ESPN (United States)",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://23.237.104.27:8080/USA_ESPN1/index.m3u8"
+      },
+      {
+        "title": "ESPN (United States) HD",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401900437_20270109",
+    "category": "Football",
+    "event_name": "Saudi Pro League",
+    "league_priority": 21,
+    "team1": "Al Hazem",
+    "team2": "Abha",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/21964.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/21833.png",
+    "date": "2027-01-09",
+    "time": "06:30 PM",
+    "start_timestamp_ms": 1799497800000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Al-Hazm Club Stadium",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
+      },
+      {
+        "title": "Fox Sports 1",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8"
+      },
+      {
+        "title": "Fox Sports 2",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://23.237.104.27:8080/USA_FS1/index.m3u8"
+      },
+      {
+        "title": "Fox Sports 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen7.aynaott.com/foxsports2/index.m3u8?e=1784102513&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=d99d64707b3804bb93d8e2a7dc7c2ec3"
+      },
+      {
+        "title": "T Sports (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://27.124.71.27/T-Sports/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401900830_20270109",
+    "category": "Football",
+    "event_name": "Saudi Pro League",
+    "league_priority": 21,
+    "team1": "Al Riyadh",
+    "team2": "Al Ettifaq",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/21965.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/8363.png",
+    "date": "2027-01-09",
+    "time": "09:00 PM",
+    "start_timestamp_ms": 1799506800000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Prince Faisal bin Fahd Stadium",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
+      },
+      {
+        "title": "Fox Sports 1",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8"
+      },
+      {
+        "title": "Fox Sports 2",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://23.237.104.27:8080/USA_FS1/index.m3u8"
+      },
+      {
+        "title": "Fox Sports 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen7.aynaott.com/foxsports2/index.m3u8?e=1784102513&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=d99d64707b3804bb93d8e2a7dc7c2ec3"
+      },
+      {
+        "title": "T Sports (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://27.124.71.27/T-Sports/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401900831_20270109",
+    "category": "Football",
+    "event_name": "Saudi Pro League",
+    "league_priority": 21,
+    "team1": "Al Qadsiah",
+    "team2": "Al Shabab",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/22022.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/793.png",
+    "date": "2027-01-09",
+    "time": "10:30 PM",
+    "start_timestamp_ms": 1799512200000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Aramco Stadium",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [],
+    "stream_ads": [
+      {
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
+      },
+      {
+        "title": "Fox Sports 1",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8"
+      },
+      {
+        "title": "Fox Sports 2",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://23.237.104.27:8080/USA_FS1/index.m3u8"
+      },
+      {
+        "title": "Fox Sports 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen7.aynaott.com/foxsports2/index.m3u8?e=1784102513&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=d99d64707b3804bb93d8e2a7dc7c2ec3"
+      },
+      {
+        "title": "T Sports (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://27.124.71.27/T-Sports/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401938981_20270110",
+    "category": "Football",
+    "event_name": "English FA Cup",
+    "league_priority": 3,
+    "team1": "Exeter City",
+    "team2": "Manchester City",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/324.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+    "date": "2027-01-10",
+    "time": "02:00 AM",
+    "start_timestamp_ms": 1799524800000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "St James Park",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [
+      "ESPN+"
+    ],
+    "stream_ads": [
+      {
+        "title": "Sony Ten Sports 1 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_1_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Ten Sports 5 HD (BDIX)",
+        "quality": "BDIX · HD",
+        "type": "m3u8",
+        "url": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sony_sports_5_hd/playlist.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8"
+      },
+      {
+        "title": "Sony Sports Ten 2 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8"
+      },
+      {
+        "title": "TNT Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401882739_20270110",
+    "category": "Football",
+    "event_name": "Spanish LaLiga",
+    "league_priority": 16,
+    "team1": "Real Madrid",
+    "team2": "Levante",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+    "date": "2027-01-10",
+    "time": "02:00 AM",
+    "start_timestamp_ms": 1799524800000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Santiago Bernabéu",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [
+      "ESPN+"
+    ],
+    "stream_ads": [
+      {
+        "title": "ESPN (United States)",
+        "quality": "1080p",
+        "type": "m3u8",
+        "url": "http://23.237.104.27:8080/USA_ESPN1/index.m3u8"
+      },
+      {
+        "title": "ESPN (United States) HD",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
+      },
+      {
+        "title": "Setanta Sports 1",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "http://45.195.139.56:8000/playlist.m3u8"
+      },
+      {
+        "title": "Setanta Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://cdntv.online/low/9mlxywika2/1021.m3u8"
+      }
+    ]
+  },
+  {
+    "id": "foot_401874997_20270110",
+    "category": "Football",
+    "event_name": "Italian Serie A",
+    "league_priority": 18,
+    "team1": "Bologna",
+    "team2": "Genoa",
+    "logo1": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
+    "logo2": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
+    "date": "2027-01-10",
+    "time": "01:45 AM",
+    "start_timestamp_ms": 1799523900000,
+    "timezone": "Asia/Dhaka (UTC+6)",
+    "description": "Renato Dall'Ara",
+    "meta_keywords": "UPCOMING",
+    "official_tv": [
+      "Paramount+"
+    ],
+    "stream_ads": [
+      {
+        "title": "CBS Sports Golazo Network",
+        "quality": "HD",
+        "type": "m3u8",
+        "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
+      },
+      {
+        "title": "TNT Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
+      },
+      {
+        "title": "Bein Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "https://1nyaler.streamhostingcdn.top/stream/23/index.m3u8"
+      },
+      {
+        "title": "Setanta Sports 1",
+        "quality": "Live",
+        "type": "m3u8",
+        "url": "http://45.195.139.56:8000/playlist.m3u8"
+      },
+      {
+        "title": "Setanta Sports 1 (BDIX)",
+        "quality": "BDIX · Live",
+        "type": "m3u8",
+        "url": "http://cdntv.online/low/9mlxywika2/1021.m3u8"
       }
     ]
   }
